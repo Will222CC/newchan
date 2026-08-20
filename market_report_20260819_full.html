@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
+<title>A股首席策略复盘 · 2026年08月19日</title>
+<style>
+:root {
+    --bg: #000000; --bg-elevated: #1C1C1E; --bg-secondary: #2C2C2E; --bg-tertiary: #3A3A3C;
+    --separator: #38383A; --label: #FFFFFF; --label-secondary: rgba(235,235,245,0.60);
+    --label-tertiary: rgba(235,235,245,0.30); --system-blue: #0A84FF; --system-green: #30D158;
+    --system-red: #FF453A; --system-orange: #FF9F0A; --system-yellow: #FFD60A;
+    --system-purple: #BF5AF2; --glass-bg: rgba(28,28,30,0.72); --glass-border: rgba(255,255,255,0.08);
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.3); --radius-lg: 16px; --radius-md: 12px; --radius-full: 9999px;
+    --spring: cubic-bezier(0.32,0.72,0,1); --ease-out: cubic-bezier(0.16,1,0.3,1);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; -webkit-font-smoothing: antialiased; }
+body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif;
+    background: var(--bg); color: var(--label); max-width: 430px; margin: 0 auto; min-height: 100vh; }
+.nav-blur { position: sticky; top: 0; z-index: 100; background: var(--glass-bg);
+    backdrop-filter: blur(20px); border-bottom: 0.5px solid var(--glass-border); padding: 12px 20px; }
+.nav-title { font-size: 17px; font-weight: 600; text-align: center; }
+.nav-subtitle { font-size: 13px; color: var(--label-secondary); text-align: center; margin-top: 2px; }
+.card { background: var(--bg-elevated); border-radius: var(--radius-lg); margin: 12px 16px; padding: 16px;
+    border: 0.5px solid var(--separator); box-shadow: var(--shadow-sm); }
+.card-title { font-size: 20px; font-weight: 700; margin-bottom: 12px; }
+.card-subtitle { font-size: 13px; color: var(--label-secondary); margin-bottom: 12px; }
+.hero-value { font-size: 34px; font-weight: 700; }
+.hero-change { font-size: 17px; font-weight: 600; }
+.change-negative { color: var(--system-red); }
+.change-positive { color: var(--system-green); }
+.data-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.data-table th { text-align: left; color: var(--label-secondary); font-weight: 400; padding: 8px 0;
+    border-bottom: 0.5px solid var(--separator); font-size: 12px; }
+.data-table td { padding: 8px 0; border-bottom: 0.5px solid var(--separator); }
+.data-table tr:last-child td { border-bottom: none; }
+.cell-right { text-align: right; }
+.tag { display: inline-flex; padding: 3px 8px; border-radius: var(--radius-full); font-size: 12px; font-weight: 500; }
+.tag-red { background: rgba(255,69,58,0.15); color: var(--system-red); }
+.tag-green { background: rgba(48,209,88,0.15); color: var(--system-green); }
+.tag-orange { background: rgba(255,159,10,0.15); color: var(--system-orange); }
+.tag-blue { background: rgba(10,132,255,0.15); color: var(--system-blue); }
+.tag-purple { background: rgba(191,90,242,0.15); color: var(--system-purple); }
+.strategy-item { display: flex; gap: 10px; padding: 10px 0; border-bottom: 0.5px solid var(--separator); }
+.strategy-item:last-child { border-bottom: none; }
+.strategy-num { width: 24px; height: 24px; border-radius: 50%; background: var(--bg-tertiary);
+    display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600;
+    flex-shrink: 0; margin-top: 2px; }
+.strategy-text { font-size: 14px; line-height: 1.5; color: var(--label-secondary); flex: 1; }
+.strategy-text strong { color: var(--label); }
+.stat-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; margin: 12px 0; }
+.stat-item { text-align: center; }
+.stat-value { font-size: 20px; font-weight: 700; }
+.stat-label { font-size: 11px; color: var(--label-secondary); margin-top: 2px; }
+.index-bar { display: flex; align-items: center; gap: 8px; padding: 5px 0; font-size: 13px; }
+.index-name { width: 65px; }
+.index-pct { width: 55px; text-align: right; font-weight: 600; }
+.index-visual { flex: 1; height: 6px; background: var(--bg-tertiary); border-radius: var(--radius-full); overflow: hidden; }
+.index-fill { height: 100%; border-radius: var(--radius-full); }
+.quote-box { background: var(--bg-secondary); border-radius: var(--radius-md); padding: 12px 14px;
+    margin: 10px 0; border-left: 3px solid var(--system-orange); }
+.quote-text { font-size: 14px; font-weight: 500; font-style: italic; }
+.scenario-box { background: var(--bg-secondary); border-radius: var(--radius-md); padding: 10px 12px; margin: 6px 0; }
+.scenario-title { font-size: 13px; font-weight: 600; }
+.scenario-prob { font-size: 11px; color: var(--label-tertiary); }
+.gauge-container { text-align: center; padding: 12px 0; }
+.gauge-value { font-size: 32px; font-weight: 700; }
+.gauge-label { font-size: 12px; color: var(--label-secondary); }
+.watch-grid { display: grid; grid-template-columns: repeat(1, 1fr); gap: 8px; }
+.watch-item { background: var(--bg-secondary); border-radius: var(--radius-md); padding: 10px 12px;
+    display: flex; align-items: flex-start; gap: 10px; }
+.watch-badge { width: 28px; height: 28px; border-radius: 8px; display: flex; align-items: center;
+    justify-content: center; font-size: 11px; font-weight: 700; flex-shrink: 0; }
+.watch-badge.up { background: rgba(48,209,88,0.2); color: var(--system-green); }
+.watch-badge.down { background: rgba(255,69,58,0.2); color: var(--system-red); }
+.watch-info { flex: 1; }
+.watch-name { font-size: 14px; font-weight: 600; }
+.watch-code { font-size: 11px; color: var(--label-tertiary); }
+.watch-logic { font-size: 12px; color: var(--label-secondary); margin-top: 2px; }
+.watch-point { font-size: 11px; color: var(--label-tertiary); margin-top: 2px; }
+.safe-bottom { height: 30px; }
+</style>
+</head>
+<body>
+
+<div class="nav-blur">
+<div class="nav-title">A股首席策略复盘</div>
+<div class="nav-subtitle">2026年08月19日 周三 · 全量快照分析</div>
+</div>
+
+<!-- 一、大盘定性 -->
+<div class="card">
+<div style="display:flex; justify-content:space-between; align-items:baseline;">
+<div>
+<div style="font-size:13px; color:var(--label-secondary);">上证指数</div>
+<div class="hero-value">3,894.42</div>
+</div>
+<div class="hero-change change-negative">▼ -2.40%</div>
+</div>
+<div style="font-size:13px; color:var(--label-secondary); margin-top:4px;">成交额 12,181亿 · 全市场 25,133亿</div>
+<div class="quote-box">
+<div class="quote-text">"恐慌性放量杀跌，大小盘极端分化（背离-3.9%），机构赎回引发成长股流动性危机，高股息防御独涨。"</div>
+</div>
+<div class="stat-grid">
+<div class="stat-item"><div class="stat-value change-negative">-3.76%</div><div class="stat-label">平均涨跌</div></div>
+<div class="stat-item"><div class="stat-value change-negative">-3.65%</div><div class="stat-label">中位数</div></div>
+<div class="stat-item"><div class="stat-value" style="color:var(--system-orange)">7.32%</div><div class="stat-label">标准差</div></div>
+</div>
+</div>
+
+<!-- 二、资金面解码 -->
+<div class="card">
+<div class="card-title">二、资金面解码</div>
+
+<div style="font-size:14px; font-weight:600; margin:10px 0 6px;">成交额</div>
+<div style="font-size:13px; color:var(--label-secondary); line-height:1.6;">
+全市场成交 <strong style="color:var(--label)">25,133亿</strong>，放量下跌确认空头趋势。恐慌盘涌出但承接资金不足，实际流动性萎缩。ETF整体<strong class="change-negative">净流出约1,700亿</strong>。
+</div>
+
+<div style="font-size:14px; font-weight:600; margin:14px 0 6px;">指数背离矩阵</div>
+<div class="index-bar"><span class="index-name">上证50</span><span class="index-pct change-negative">-1.53%</span><div class="index-visual"><div class="index-fill" style="width:15%; background:var(--system-red);"></div></div></div>
+<div class="index-bar"><span class="index-name">上证</span><span class="index-pct change-negative">-2.40%</span><div class="index-visual"><div class="index-fill" style="width:24%; background:var(--system-red);"></div></div></div>
+<div class="index-bar"><span class="index-name">沪深300</span><span class="index-pct change-negative">-2.90%</span><div class="index-visual"><div class="index-fill" style="width:29%; background:var(--system-red);"></div></div></div>
+<div class="index-bar"><span class="index-name">中证500</span><span class="index-pct change-negative">-4.81%</span><div class="index-visual"><div class="index-fill" style="width:48%; background:var(--system-red);"></div></div></div>
+<div class="index-bar"><span class="index-name">中证1000</span><span class="index-pct change-negative">-5.39%</span><div class="index-visual"><div class="index-fill" style="width:54%; background:var(--system-red);"></div></div></div>
+<div class="index-bar"><span class="index-name">创业板</span><span class="index-pct change-negative">-6.26%</span><div class="index-visual"><div class="index-fill" style="width:63%; background:var(--system-red);"></div></div></div>
+<div class="index-bar"><span class="index-name">科创50</span><span class="index-pct change-negative">-6.89%</span><div class="index-visual"><div class="index-fill" style="width:69%; background:var(--system-red);"></div></div></div>
+<div style="font-size:12px; color:var(--label-tertiary); margin-top:6px;">上证50 vs 科创50差距 <strong style="color:var(--system-red)">5.36%</strong>，机构砍仓成长抱团高股息</div>
+</div>
+
+<!-- 三、板块热力图 -->
+<div class="card">
+<div class="card-title">三、板块热力图</div>
+<table class="data-table">
+<tr><th>板块</th><th class="cell-right">家数</th><th class="cell-right">平均涨跌</th><th class="cell-right">成交额</th></tr>
+<tr><td>银行</td><td class="cell-right">38</td><td class="cell-right change-positive">+1.47%</td><td class="cell-right" style="color:var(--label-secondary)">371亿</td></tr>
+<tr><td>煤炭</td><td class="cell-right">3</td><td class="cell-right change-positive">+0.35%</td><td class="cell-right" style="color:var(--label-secondary)">34亿</td></tr>
+<tr><td>石油</td><td class="cell-right">19</td><td class="cell-right change-negative">-0.44%</td><td class="cell-right" style="color:var(--label-secondary)">144亿</td></tr>
+<tr><td>建材</td><td class="cell-right">8</td><td class="cell-right change-negative">-0.70%</td><td class="cell-right" style="color:var(--label-secondary)">29亿</td></tr>
+<tr><td>交通运输</td><td class="cell-right">32</td><td class="cell-right change-negative">-0.73%</td><td class="cell-right" style="color:var(--label-secondary)">36亿</td></tr>
+<tr><td>...</td><td class="cell-right">...</td><td class="cell-right">...</td><td class="cell-right">...</td></tr>
+<tr><td>电子</td><td class="cell-right">121</td><td class="cell-right change-negative">-6.47%</td><td class="cell-right" style="color:var(--label-secondary)">1,016亿</td></tr>
+<tr><td>通信</td><td class="cell-right">26</td><td class="cell-right change-negative">-6.10%</td><td class="cell-right" style="color:var(--label-secondary)">540亿</td></tr>
+<tr><td>半导体</td><td class="cell-right">6</td><td class="cell-right change-negative">-7.13%</td><td class="cell-right" style="color:var(--label-secondary)">545亿</td></tr>
+</table>
+<div style="font-size:12px; color:var(--label-secondary); margin-top:8px;">
+<strong>领涨逻辑</strong>：银行高股息避险+神秘资金护盘，36家上涨0家下跌<br>
+<strong>领跌原因</strong>：半导体美国制裁预期+机构赎回被动卖出+中报业绩不及预期<br>
+<strong>轮动判断</strong>：恐慌性杀跌阶段，无有效轮动，涨幅榜以新股+微盘随机题材为主
+</div>
+</div>
+
+<!-- 四、情绪量化 -->
+<div class="card">
+<div class="card-title">四、情绪量化</div>
+<div class="stat-grid">
+<div class="stat-item"><div class="stat-value change-negative">7.6%</div><div class="stat-label">赚钱效应</div></div>
+<div class="stat-item"><div class="stat-value change-negative">1:11</div><div class="stat-label">涨跌比</div></div>
+<div class="stat-item"><div class="stat-value" style="color:var(--system-orange)">35:113</div><div class="stat-label">涨跌停</div></div>
+</div>
+<div class="gauge-container">
+<div class="gauge-value" style="color:var(--system-red)">1.2<span style="font-size:16px; color:var(--label-tertiary)">/10</span></div>
+<div class="gauge-label">极度恐慌 · 低于95%交易日</div>
+</div>
+<div style="font-size:12px; color:var(--label-secondary); margin-top:8px;">
+<strong>短线情绪</strong>：极度恐慌。113家跌停，游资蜷缩微盘股，涨幅榜无板块效应。<br>
+<strong>波动率</strong>：7.32%，34.9%个股波动超5%。<br>
+<strong>极值对比</strong>：接近2024年2月5日（情绪0.8，千股跌停）。
+</div>
+</div>
+
+<!-- 五、关键异常信号 -->
+<div class="card">
+<div class="card-title">五、关键异常信号</div>
+<div class="strategy-item"><div class="strategy-num" style="background:rgba(255,69,58,0.2); color:var(--system-red);">1</div><div class="strategy-text"><strong style="color:var(--system-red)">机构重仓踩踏</strong><br>53只个股成交>50亿且跌幅>5%，中际旭创(-9.36%,328亿)、兆易创新(-7.56%,269亿)等机构票不计成本出货，赎回负反馈循环确认。</div></div>
+<div class="strategy-item"><div class="strategy-num" style="background:rgba(255,159,10,0.2); color:var(--system-orange);">2</div><div class="strategy-text"><strong style="color:var(--system-orange)">大小盘极端背离</strong><br>上证50(-1.53%) vs 科创50(-6.89%)差距5.36%，机构砍仓成长股、抱团高股息防御，风格切换极端化。</div></div>
+<div class="strategy-item"><div class="strategy-num" style="background:rgba(191,90,242,0.2); color:var(--system-purple);">3</div><div class="strategy-text"><strong style="color:var(--system-purple)">无承接盘</strong><br>487家（8.5%）收于日内最低点，38.3%个股全天无反弹，承接资金枯竭，恐慌未释放完毕。</div></div>
+</div>
+
+<!-- 六、明日策略 -->
+<div class="card">
+<div class="card-title">六、明日策略（8月20日）</div>
+<div style="margin-bottom:10px;"><span class="tag tag-red">极度恐慌 · 轻仓观望</span></div>
+
+<div style="font-size:14px; font-weight:600; margin:12px 0 6px;">大盘预判</div>
+<div class="scenario-box"><div class="scenario-title change-negative">悲观 40%</div><div class="scenario-prob">低开低走，跌停>80家，考验3778</div></div>
+<div class="scenario-box"><div class="scenario-title" style="color:var(--system-orange)">中性 45%</div><div class="scenario-prob">低开震荡，收十字星，区间3836-3933</div></div>
+<div class="scenario-box"><div class="scenario-title change-positive">乐观 15%</div><div class="scenario-prob">深V反弹，长下影，收复3933</div></div>
+
+<div style="font-size:14px; font-weight:600; margin:14px 0 6px;">板块配置</div>
+<div class="strategy-item"><div class="strategy-dot" style="background:var(--system-green); width:8px; height:8px; border-radius:50%; margin-top:6px; flex-shrink:0;"></div><div class="strategy-text"><strong>主攻① 银行</strong>：中信601998、农业601288、南京601009 — 高股息+护盘</div></div>
+<div class="strategy-item"><div class="strategy-dot" style="background:var(--system-green); width:8px; height:8px; border-radius:50%; margin-top:6px; flex-shrink:0;"></div><div class="strategy-text"><strong>主攻② 水电</strong>：长江600900、国投600886、川投600674 — 避险核心</div></div>
+<div class="strategy-item"><div class="strategy-dot" style="background:var(--system-blue); width:8px; height:8px; border-radius:50%; margin-top:6px; flex-shrink:0;"></div><div class="strategy-text"><strong>防御 黄金</strong>：山东600547、赤峰600988 — 恐慌避风港</div></div>
+<div class="strategy-item"><div class="strategy-dot" style="background:var(--system-red); width:8px; height:8px; border-radius:50%; margin-top:6px; flex-shrink:0;"></div><div class="strategy-text"><strong>回避① 半导体/CPO</strong>：中际300308、兆易603986、寒武纪688256</div></div>
+<div class="strategy-item"><div class="strategy-dot" style="background:var(--system-red); width:8px; height:8px; border-radius:50%; margin-top:6px; flex-shrink:0;"></div><div class="strategy-text"><strong>回避② 微盘新股</strong>：N宇树688836、N双英920059 — 无基本面</div></div>
+
+<div style="font-size:14px; font-weight:600; margin:14px 0 6px;">仓位纪律</div>
+<div style="font-size:13px; color:var(--label-secondary); line-height:1.6;">
+总仓位 <strong style="color:var(--label)">20%-30%</strong>。<br>
+开仓条件：①跌停&lt;30家 ②成交TOP100红盘&gt;30家 ③上证30分钟MACD底背离。<br>
+止损信号：跌破3778点或个股亏损超-5%无条件减仓。
+</div>
+</div>
+
+<!-- 七、观察清单（20只） -->
+<div class="card">
+<div class="card-title">七、观察清单（20只核心标的）</div>
+<div class="card-subtitle">按防御→逆势→错杀→撬板分类</div>
+
+<div style="font-size:13px; font-weight:600; color:var(--system-green); margin:10px 0 6px;">🛡️ 防御型（银行+水电+黄金）</div>
+<div class="watch-grid">
+<div class="watch-item"><div class="watch-badge up">01</div><div class="watch-info"><div class="watch-name">中信银行 <span class="watch-code">601998</span></div><div class="watch-logic">高股息防御龙头</div><div class="watch-point">今日+4.48%，两日涨6.04%，回调-2%内可试仓</div></div></div>
+<div class="watch-item"><div class="watch-badge up">02</div><div class="watch-info"><div class="watch-name">农业银行 <span class="watch-code">601288</span></div><div class="watch-logic">高股息中军</div><div class="watch-point">今日+2.58%，成交40亿，观察5日线支撑</div></div></div>
+<div class="watch-item"><div class="watch-badge up">03</div><div class="watch-info"><div class="watch-name">南京银行 <span class="watch-code">601009</span></div><div class="watch-logic">城商行弹性</div><div class="watch-point">今日+2.53%，两日涨4.30%，城商行龙头</div></div></div>
+<div class="watch-item"><div class="watch-badge up">04</div><div class="watch-info"><div class="watch-name">青岛银行 <span class="watch-code">002948</span></div><div class="watch-logic">中小银行补涨</div><div class="watch-point">今日+2.43%，换手率1.77%，活跃度提升</div></div></div>
+<div class="watch-item"><div class="watch-badge up">05</div><div class="watch-info"><div class="watch-name">上海银行 <span class="watch-code">601229</span></div><div class="watch-logic">长三角核心</div><div class="watch-point">今日+2.41%，成交12亿，机构偏好</div></div></div>
+<div class="watch-item"><div class="watch-badge up">06</div><div class="watch-info"><div class="watch-name">长江电力 <span class="watch-code">600900</span></div><div class="watch-logic">水电标杆</div><div class="watch-point">今日+1.07%，成交36亿，守5日线</div></div></div>
+<div class="watch-item"><div class="watch-badge up">07</div><div class="watch-info"><div class="watch-name">国投电力 <span class="watch-code">600886</span></div><div class="watch-logic">水电+新能源</div><div class="watch-point">今日+2.33%，成交5.2亿，弹性较好</div></div></div>
+<div class="watch-item"><div class="watch-badge up">08</div><div class="watch-info"><div class="watch-name">国电电力 <span class="watch-code">600795</span></div><div class="watch-logic">火电转型</div><div class="watch-point">今日+1.99%，成交12.5亿，中军地位</div></div></div>
+<div class="watch-item"><div class="watch-badge up">09</div><div class="watch-info"><div class="watch-name">川投能源 <span class="watch-code">600674</span></div><div class="watch-logic">雅砻江水电</div><div class="watch-point">今日+1.44%，成交5.1亿，高股息稳定</div></div></div>
+<div class="watch-item"><div class="watch-badge up">10</div><div class="watch-info"><div class="watch-name">华能水电 <span class="watch-code">600025</span></div><div class="watch-logic">澜沧江水电</div><div class="watch-point">今日+1.14%，成交3.5亿，防御属性强</div></div></div>
+<div class="watch-item"><div class="watch-badge up">11</div><div class="watch-info"><div class="watch-name">山东黄金 <span class="watch-code">600547</span></div><div class="watch-logic">黄金避险龙头</div><div class="watch-point">今日+6.50%，成交57亿，恐慌资金避风港</div></div></div>
+<div class="watch-item"><div class="watch-badge up">12</div><div class="watch-info"><div class="watch-name">赤峰黄金 <span class="watch-code">600988</span></div><div class="watch-logic">黄金弹性标的</div><div class="watch-point">今日+1.21%，成交26亿，观察跟随山东</div></div></div>
+</div>
+
+<div style="font-size:13px; font-weight:600; color:var(--system-blue); margin:14px 0 6px;">📈 逆势型（资金真金白银买入）</div>
+<div class="watch-grid">
+<div class="watch-item"><div class="watch-badge up">13</div><div class="watch-info"><div class="watch-name">有研新材 <span class="watch-code">600206</span></div><div class="watch-logic">成交TOP100红盘</div><div class="watch-point">今日+1.99%，成交106亿，若补跌则无安全区</div></div></div>
+<div class="watch-item"><div class="watch-badge up">14</div><div class="watch-info"><div class="watch-name">金风科技 <span class="watch-code">002202</span></div><div class="watch-logic">风电龙头抗跌</div><div class="watch-point">今日+0.09%，成交95亿，观察能否持续</div></div></div>
+<div class="watch-item"><div class="watch-badge up">15</div><div class="watch-info"><div class="watch-name">N宇树-W <span class="watch-code">688836</span></div><div class="watch-logic">新股情绪标杆</div><div class="watch-point">今日+460%，成交232亿，观察次日溢价</div></div></div>
+</div>
+
+<div style="font-size:13px; font-weight:600; color:var(--system-orange); margin:14px 0 6px;">⚖️ 错杀型（权重跌幅可控）</div>
+<div class="watch-grid">
+<div class="watch-item"><div class="watch-badge down">16</div><div class="watch-info"><div class="watch-name">长鑫科技 <span class="watch-code">688825</span></div><div class="watch-logic">半导体设备中军</div><div class="watch-point">今日-2.77%，成交263亿，相对抗跌观察企稳</div></div></div>
+<div class="watch-item"><div class="watch-badge down">17</div><div class="watch-info"><div class="watch-name">药明康德 <span class="watch-code">603259</span></div><div class="watch-logic">CXO龙头</div><div class="watch-point">今日-1.90%，成交92亿，跌幅可控观察反弹</div></div></div>
+<div class="watch-item"><div class="watch-badge up">18</div><div class="watch-info"><div class="watch-name">大有能源 <span class="watch-code">600403</span></div><div class="watch-logic">电力+煤炭双属性</div><div class="watch-point">今日涨停，观察次日溢价及板块联动</div></div></div>
+</div>
+
+<div style="font-size:13px; font-weight:600; color:var(--system-red); margin:14px 0 6px;">🔥 撬板型（跌停放量）</div>
+<div class="watch-grid">
+<div class="watch-item"><div class="watch-badge down">19</div><div class="watch-info"><div class="watch-name">生益科技 <span class="watch-code">600183</span></div><div class="watch-logic">PCB龙头跌停</div><div class="watch-point">今日跌停，成交101亿，观察明日是否开板</div></div></div>
+<div class="watch-item"><div class="watch-badge down">20</div><div class="watch-info"><div class="watch-name">通富微电 <span class="watch-code">002156</span></div><div class="watch-logic">封测龙头跌停</div><div class="watch-point">今日跌停，成交99亿，观察撬板资金</div></div></div>
+</div>
+</div>
+
+<div style="text-align:center; padding:16px; color:var(--label-tertiary); font-size:11px;">
+<p>数据基于腾讯实时行情全量快照 · 7-8月36日时间序列串联</p>
+<p style="margin-top:4px;">本报告不构成投资建议 · 首席策略师观点仅供参考</p>
+</div>
+<div class="safe-bottom"></div>
+
+</body>
+</html>

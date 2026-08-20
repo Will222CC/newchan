@@ -1,0 +1,14 @@
+{
+  "snapshot_time": "11:07",
+  "timestamp": "2026-08-20 11:08:10",
+  "total_records": 4956,
+  "index_count": 9,
+  "etf_count": 9,
+  "stock_count": 4938,
+  "valid_stocks": 4934,
+  "up_count": 3469,
+  "down_count": 979,
+  "limit_up": 106,
+  "limit_down": 16,
+  "total_amount_yi": 10644.69
+}

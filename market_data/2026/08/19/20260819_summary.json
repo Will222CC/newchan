@@ -1,0 +1,42 @@
+{
+  "trade_date": "20260819",
+  "snapshot_time": "11:46:36",
+  "total_records": 9269,
+  "stocks": 5729,
+  "indexes": 12,
+  "funds": 2346,
+  "bonds": 1047,
+  "others": 135,
+  "up_count": 438,
+  "down_count": 4913,
+  "flat_count": 378,
+  "limit_up": 35,
+  "limit_up_by_board": {
+    "主板": 29,
+    "创业板": 4,
+    "北交所": 1,
+    "科创板": 1
+  },
+  "limit_down": 113,
+  "limit_down_by_board": {
+    "主板": 113
+  },
+  "avg_change_pct": -3.757,
+  "median_change_pct": -3.65,
+  "std_change_pct": 7.318,
+  "total_amount_yi": 25133.2,
+  "index_changes": {
+    "上证指数": -2.4,
+    "深证成指": -5.01,
+    "创业板指": -6.26,
+    "科创50": -6.89,
+    "北证50": -4.9,
+    "上证50": -1.53,
+    "沪深300": -2.9,
+    "中证500": -4.81,
+    "中证1000": -5.39,
+    "上证180": -2.16,
+    "中小板指": -4.85,
+    "创业板50": -6.3
+  }
+}
