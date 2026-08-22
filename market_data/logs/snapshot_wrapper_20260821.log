@@ -1,0 +1,564 @@
+2026-08-21 02:10:24,887 [INFO] ============================================================
+2026-08-21 02:10:24,887 [INFO] A股盘中快照采集器 v2.1 启动
+2026-08-21 02:10:24,887 [INFO] 北京时间: 2026-08-21 10:10:24
+2026-08-21 02:10:24,888 [INFO] 日志文件: /mnt/agents/output/market_data/logs/snapshot_wrapper_20260821.log
+2026-08-21 02:10:24,888 [INFO] ============================================================
+2026-08-21 02:10:24,888 [INFO] 当前时间 10:10 正好在快照点，立即执行
+2026-08-21 02:10:24,888 [INFO] >>> [Snapshot] 开始执行
+2026-08-21 02:10:50,201 [INFO] [Snapshot STDOUT]
+[CLI] 手动触发一次采集...
+
+======================================================================
+[Snapshot] 20260821_0210 开始采集全市场快照
+======================================================================
+[Snapshot] 采集核心指数...
+  → 指数: 62 个
+[Snapshot] 采集重点ETF...
+  → ETF: 9 只
+[Snapshot] 采集板块指数...
+  → 板块: 36 个
+[Snapshot] 扫描全市场个股 (8999 只)...
+  → 个股: 4938 只
+[Snapshot] 数据实际时间: 10:10 (从API time字段提取)
+
+[Snapshot] 采集完成: 5045 条数据
+2026-08-21 02:10:50,201 [WARNING] [Snapshot STDERR]
+y_snapshot_scheduler.py", line 405, in <module>
+    main()
+  File "/mnt/agents/output/intraday_snapshot_scheduler.py", line 387, in main
+    collector.run_once(args.date)
+  File "/mnt/agents/output/intraday_snapshot_scheduler.py", line 246, in run_once
+    return self.collect_snapshot(date_str)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/agents/output/intraday_snapshot_scheduler.py", line 212, in collect_snapshot
+    import pyarrow as pa
+ModuleNotFoundError: No module named 'pyarrow'
+2026-08-21 02:10:50,201 [ERROR] [Snapshot] 执行失败，返回码: 1
+2026-08-21 02:10:50,202 [INFO] 等待下一次快照: 10:25 (约 14.2 分钟后)
+2026-08-21 02:15:11,163 [INFO] ============================================================
+2026-08-21 02:15:11,189 [INFO] A股盘中快照采集器 v2.1 启动
+2026-08-21 02:15:11,189 [INFO] 北京时间: 2026-08-21 10:15:11
+2026-08-21 02:15:11,189 [INFO] 日志文件: /mnt/agents/output/market_data/logs/snapshot_wrapper_20260821.log
+2026-08-21 02:15:11,189 [INFO] ============================================================
+2026-08-21 02:15:11,190 [INFO] 等待下一次快照: 10:25 (约 9.8 分钟后)
+2026-08-21 02:17:54,039 [INFO] ============================================================
+2026-08-21 02:17:54,039 [INFO] A股盘中快照采集器 v2.2 启动
+2026-08-21 02:17:54,039 [INFO] 北京时间: 2026-08-21 10:17:54
+2026-08-21 02:17:54,039 [INFO] 日志文件: /mnt/agents/output/market_data/logs/snapshot_wrapper_20260821.log
+2026-08-21 02:17:54,040 [INFO] ============================================================
+2026-08-21 02:17:54,040 [INFO] 等待下一次快照: 10:25 (约 7.1 分钟后)
+2026-08-21 02:18:50,205 [INFO] ============================================================
+2026-08-21 02:18:50,205 [INFO] A股盘中快照采集器 v2.2 启动
+2026-08-21 02:18:50,205 [INFO] 北京时间: 2026-08-21 10:18:50
+2026-08-21 02:18:50,205 [INFO] 日志文件: /mnt/agents/output/market_data/logs/snapshot_wrapper_20260821.log
+2026-08-21 02:18:50,205 [INFO] ============================================================
+2026-08-21 02:18:50,206 [INFO] 等待下一次快照: 10:25 (约 6.2 分钟后)
+2026-08-21 02:33:04,791 [INFO] ============================================================
+2026-08-21 02:33:04,801 [INFO] A股盘中快照采集器 v3.0 [常驻守护模式] 启动
+2026-08-21 02:33:04,801 [INFO] 北京时间: 2026-08-21 10:33:04
+2026-08-21 02:33:04,801 [INFO] 按 Ctrl+C 停止
+2026-08-21 02:33:04,801 [INFO] ============================================================
+2026-08-21 02:33:04,866 [INFO] ============================================================
+2026-08-21 02:33:04,866 [INFO] 交易日 2026-08-21 开始执行
+2026-08-21 02:33:04,867 [INFO] ============================================================
+2026-08-21 02:33:04,867 [INFO] 等待下一次快照: 10:40 (约 6.9 分钟后)
+2026-08-21 02:40:00,001 [ERROR] 主循环异常: cannot access local variable 'importlib' where it is not associated with a value
+2026-08-21 02:40:00,002 [INFO] 5分钟后重试...
+2026-08-21 02:45:00,064 [INFO] ============================================================
+2026-08-21 02:45:00,064 [INFO] 交易日 2026-08-21 开始执行
+2026-08-21 02:45:00,064 [INFO] ============================================================
+2026-08-21 02:45:00,064 [INFO] 等待下一次快照: 10:55 (约 10.0 分钟后)
+2026-08-21 02:55:00,001 [ERROR] 主循环异常: cannot access local variable 'importlib' where it is not associated with a value
+2026-08-21 02:55:00,001 [INFO] 5分钟后重试...
+2026-08-21 03:00:00,108 [INFO] ============================================================
+2026-08-21 03:00:00,108 [INFO] 交易日 2026-08-21 开始执行
+2026-08-21 03:00:00,108 [INFO] ============================================================
+2026-08-21 03:00:00,108 [INFO] 等待下一次快照: 11:10 (约 10.0 分钟后)
+2026-08-21 03:04:44,286 [INFO] ============================================================
+2026-08-21 03:04:44,287 [INFO] A股盘中快照采集器 v3.0 [常驻守护模式] 启动
+2026-08-21 03:04:44,287 [INFO] 北京时间: 2026-08-21 11:04:44
+2026-08-21 03:04:44,287 [INFO] 按 Ctrl+C 停止
+2026-08-21 03:04:44,287 [INFO] ============================================================
+2026-08-21 03:04:44,358 [INFO] ============================================================
+2026-08-21 03:04:44,358 [INFO] 交易日 2026-08-21 开始执行
+2026-08-21 03:04:44,359 [INFO] ============================================================
+2026-08-21 03:04:44,359 [INFO] 等待下一次快照: 11:10 (约 5.3 分钟后)
+2026-08-21 03:10:00,375 [INFO] >>> [Snapshot] 开始执行
+2026-08-21 03:10:25,221 [INFO] [Snapshot STDOUT]
+[CLI] 手动触发一次采集...
+
+======================================================================
+[Snapshot] 20260821_0310 开始采集全市场快照
+======================================================================
+[Snapshot] 采集核心指数...
+  → 指数: 62 个
+[Snapshot] 采集重点ETF...
+  → ETF: 9 只
+[Snapshot] 采集板块指数...
+  → 板块: 36 个
+[Snapshot] 扫描全市场个股 (8999 只)...
+  → 个股: 4938 只
+[Snapshot] 数据实际时间: 11:10 (从API time字段提取)
+
+[Snapshot] 采集完成: 5045 条数据
+[Snapshot] Parquet已保存: /mnt/agents/output/market_data/2026/08/21/snapshots/snapshot_202608211110.parquet
+[Snapshot] 检测异常信号...
+[AlertDetector] 异常信号已保存: /mnt/agents/output/market_data/2026/08/21/snapshots/alerts_202608211110.json
+
+[Snapshot] ⚠️ 检测到 2 个异常信号:
+【异常信号检测】11:10
+  高优先级: 1 条
+  中优先级: 1 条
+  低优先级: 0 条
+  ⚠️ 高优先级信号:
+    - [sector] 板块极端集中：其他板块涨停30只，占全部涨停56%
+2026-08-21 03:10:25,221 [WARNING] [Snapshot STDERR]
+/alert_detector.py:184: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  indices = df[df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False)]
+/mnt/agents/output/market_analyzer/modules/alert_detector.py:185: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  stocks = df[~df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False) |
+2026-08-21 03:10:25,221 [INFO] [Snapshot] 执行成功 (returncode=0)
+2026-08-21 03:10:25,222 [INFO] >>> [Analyzer] 开始执行
+2026-08-21 03:10:27,015 [INFO] [Analyzer STDOUT]
+============================================================
+IntradayAnalyzer v1.0
+============================================================
+
+分析完成!
+  交易日期: 20260820
+  快照时间: 1500
+  交易时段: closed
+  总耗时:   0.525s
+  活跃池:   633只
+  信号数:   9
+
+报告已保存: /mnt/agents/output/market_data/intraday_reports/intraday_report_20260820_1500.md
+2026-08-21 03:10:27,015 [INFO] [Analyzer] 执行成功 (returncode=0)
+2026-08-21 03:10:27,016 [INFO] 等待下一次快照: 11:25 (约 14.5 分钟后)
+2026-08-21 03:25:00,023 [INFO] >>> [Snapshot] 开始执行
+2026-08-21 03:25:26,516 [INFO] [Snapshot STDOUT]
+[CLI] 手动触发一次采集...
+
+======================================================================
+[Snapshot] 20260821_0325 开始采集全市场快照
+======================================================================
+[Snapshot] 采集核心指数...
+  → 指数: 62 个
+[Snapshot] 采集重点ETF...
+  → ETF: 9 只
+[Snapshot] 采集板块指数...
+  → 板块: 36 个
+[Snapshot] 扫描全市场个股 (8999 只)...
+  → 个股: 4938 只
+[Snapshot] 数据实际时间: 11:25 (从API time字段提取)
+
+[Snapshot] 采集完成: 5045 条数据
+[Snapshot] Parquet已保存: /mnt/agents/output/market_data/2026/08/21/snapshots/snapshot_202608211125.parquet
+[Snapshot] 检测异常信号...
+[AlertDetector] 异常信号已保存: /mnt/agents/output/market_data/2026/08/21/snapshots/alerts_202608211125.json
+
+[Snapshot] ⚠️ 检测到 2 个异常信号:
+【异常信号检测】11:25
+  高优先级: 1 条
+  中优先级: 1 条
+  低优先级: 0 条
+  ⚠️ 高优先级信号:
+    - [sector] 板块极端集中：其他板块涨停29只，占全部涨停54%
+2026-08-21 03:25:26,517 [WARNING] [Snapshot STDERR]
+/alert_detector.py:184: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  indices = df[df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False)]
+/mnt/agents/output/market_analyzer/modules/alert_detector.py:185: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  stocks = df[~df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False) |
+2026-08-21 03:25:26,517 [INFO] [Snapshot] 执行成功 (returncode=0)
+2026-08-21 03:25:26,517 [INFO] >>> [Analyzer] 开始执行
+2026-08-21 03:25:28,117 [INFO] [Analyzer STDOUT]
+============================================================
+IntradayAnalyzer v1.0
+============================================================
+
+分析完成!
+  交易日期: 20260820
+  快照时间: 1500
+  交易时段: closed
+  总耗时:   0.41s
+  活跃池:   633只
+  信号数:   9
+
+报告已保存: /mnt/agents/output/market_data/intraday_reports/intraday_report_20260820_1500.md
+2026-08-21 03:25:28,118 [INFO] [Analyzer] 执行成功 (returncode=0)
+2026-08-21 03:25:28,118 [INFO] 等待下一次快照: 11:31 (约 5.5 分钟后)
+2026-08-21 03:31:00,001 [INFO] >>> [Snapshot] 开始执行
+2026-08-21 03:31:27,184 [INFO] [Snapshot STDOUT]
+[CLI] 手动触发一次采集...
+
+======================================================================
+[Snapshot] 20260821_0331 开始采集全市场快照
+======================================================================
+[Snapshot] 采集核心指数...
+  → 指数: 62 个
+[Snapshot] 采集重点ETF...
+  → ETF: 9 只
+[Snapshot] 采集板块指数...
+  → 板块: 36 个
+[Snapshot] 扫描全市场个股 (8999 只)...
+  → 个股: 4938 只
+[Snapshot] 数据实际时间: 11:31 (从API time字段提取)
+
+[Snapshot] 采集完成: 5045 条数据
+[Snapshot] Parquet已保存: /mnt/agents/output/market_data/2026/08/21/snapshots/snapshot_202608211131.parquet
+[Snapshot] 检测异常信号...
+[AlertDetector] 异常信号已保存: /mnt/agents/output/market_data/2026/08/21/snapshots/alerts_202608211131.json
+
+[Snapshot] ⚠️ 检测到 2 个异常信号:
+【异常信号检测】11:31
+  高优先级: 1 条
+  中优先级: 1 条
+  低优先级: 0 条
+  ⚠️ 高优先级信号:
+    - [sector] 板块极端集中：其他板块涨停29只，占全部涨停52%
+2026-08-21 03:31:27,185 [WARNING] [Snapshot STDERR]
+/alert_detector.py:184: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  indices = df[df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False)]
+/mnt/agents/output/market_analyzer/modules/alert_detector.py:185: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  stocks = df[~df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False) |
+2026-08-21 03:31:27,185 [INFO] [Snapshot] 执行成功 (returncode=0)
+2026-08-21 03:31:27,185 [INFO] >>> [Analyzer] 开始执行
+2026-08-21 03:31:28,829 [INFO] [Analyzer STDOUT]
+============================================================
+IntradayAnalyzer v1.0
+============================================================
+
+分析完成!
+  交易日期: 20260820
+  快照时间: 1500
+  交易时段: closed
+  总耗时:   0.397s
+  活跃池:   633只
+  信号数:   9
+
+报告已保存: /mnt/agents/output/market_data/intraday_reports/intraday_report_20260820_1500.md
+2026-08-21 03:31:28,829 [INFO] [Analyzer] 执行成功 (returncode=0)
+2026-08-21 03:31:28,830 [INFO] 等待下一次快照: 13:05 (约 93.5 分钟后)
+2026-08-21 05:05:00,044 [INFO] >>> [Snapshot] 开始执行
+2026-08-21 05:05:38,775 [INFO] [Snapshot STDOUT]
+[CLI] 手动触发一次采集...
+
+======================================================================
+[Snapshot] 20260821_0505 开始采集全市场快照
+======================================================================
+[Snapshot] 采集核心指数...
+  → 指数: 62 个
+[Snapshot] 采集重点ETF...
+  → ETF: 9 只
+[Snapshot] 采集板块指数...
+  → 板块: 36 个
+[Snapshot] 扫描全市场个股 (8999 只)...
+  → 个股: 4938 只
+[Snapshot] 数据实际时间: 13:05 (从API time字段提取)
+
+[Snapshot] 采集完成: 5045 条数据
+[Snapshot] Parquet已保存: /mnt/agents/output/market_data/2026/08/21/snapshots/snapshot_202608211305.parquet
+[Snapshot] 检测异常信号...
+[AlertDetector] 异常信号已保存: /mnt/agents/output/market_data/2026/08/21/snapshots/alerts_202608211305.json
+
+[Snapshot] ⚠️ 检测到 2 个异常信号:
+【异常信号检测】13:05
+  高优先级: 1 条
+  中优先级: 1 条
+  低优先级: 0 条
+  ⚠️ 高优先级信号:
+    - [sector] 板块极端集中：其他板块涨停30只，占全部涨停57%
+2026-08-21 05:05:38,775 [WARNING] [Snapshot STDERR]
+/alert_detector.py:184: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  indices = df[df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False)]
+/mnt/agents/output/market_analyzer/modules/alert_detector.py:185: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  stocks = df[~df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False) |
+2026-08-21 05:05:38,775 [INFO] [Snapshot] 执行成功 (returncode=0)
+2026-08-21 05:05:38,775 [INFO] >>> [Analyzer] 开始执行
+2026-08-21 05:05:40,296 [INFO] [Analyzer STDOUT]
+============================================================
+IntradayAnalyzer v1.0
+============================================================
+
+分析完成!
+  交易日期: 20260820
+  快照时间: 1500
+  交易时段: closed
+  总耗时:   0.393s
+  活跃池:   633只
+  信号数:   9
+
+报告已保存: /mnt/agents/output/market_data/intraday_reports/intraday_report_20260820_1500.md
+2026-08-21 05:05:40,297 [INFO] [Analyzer] 执行成功 (returncode=0)
+2026-08-21 05:05:40,297 [INFO] 等待下一次快照: 13:20 (约 14.3 分钟后)
+2026-08-21 05:20:00,022 [INFO] >>> [Snapshot] 开始执行
+2026-08-21 05:20:39,914 [INFO] [Snapshot STDOUT]
+[CLI] 手动触发一次采集...
+
+======================================================================
+[Snapshot] 20260821_0520 开始采集全市场快照
+======================================================================
+[Snapshot] 采集核心指数...
+  → 指数: 62 个
+[Snapshot] 采集重点ETF...
+  → ETF: 9 只
+[Snapshot] 采集板块指数...
+  → 板块: 36 个
+[Snapshot] 扫描全市场个股 (8999 只)...
+  → 个股: 4938 只
+[Snapshot] 数据实际时间: 13:20 (从API time字段提取)
+
+[Snapshot] 采集完成: 5045 条数据
+[Snapshot] Parquet已保存: /mnt/agents/output/market_data/2026/08/21/snapshots/snapshot_202608211320.parquet
+[Snapshot] 检测异常信号...
+[AlertDetector] 异常信号已保存: /mnt/agents/output/market_data/2026/08/21/snapshots/alerts_202608211320.json
+
+[Snapshot] ⚠️ 检测到 2 个异常信号:
+【异常信号检测】13:20
+  高优先级: 1 条
+  中优先级: 1 条
+  低优先级: 0 条
+  ⚠️ 高优先级信号:
+    - [sector] 板块极端集中：其他板块涨停31只，占全部涨停57%
+2026-08-21 05:20:39,914 [WARNING] [Snapshot STDERR]
+/alert_detector.py:184: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  indices = df[df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False)]
+/mnt/agents/output/market_analyzer/modules/alert_detector.py:185: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  stocks = df[~df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False) |
+2026-08-21 05:20:39,914 [INFO] [Snapshot] 执行成功 (returncode=0)
+2026-08-21 05:20:39,915 [INFO] >>> [Analyzer] 开始执行
+2026-08-21 06:30:27,238 [INFO] ============================================================
+2026-08-21 06:30:27,264 [INFO] A股盘中快照采集器 v3.0 [常驻守护模式] 启动
+2026-08-21 06:30:27,264 [INFO] 北京时间: 2026-08-21 14:30:27
+2026-08-21 06:30:27,264 [INFO] 按 Ctrl+C 停止
+2026-08-21 06:30:27,265 [INFO] ============================================================
+2026-08-21 06:30:27,369 [INFO] ============================================================
+2026-08-21 06:30:27,369 [INFO] 交易日 2026-08-21 开始执行
+2026-08-21 06:30:27,370 [INFO] ============================================================
+2026-08-21 06:30:27,370 [INFO] 等待下一次快照: 14:35 (约 4.5 分钟后)
+2026-08-21 06:35:00,025 [INFO] >>> [Snapshot] 开始执行
+2026-08-21 06:35:30,629 [INFO] [Snapshot STDOUT]
+[CLI] 手动触发一次采集...
+
+======================================================================
+[Snapshot] 20260821_0635 开始采集全市场快照
+======================================================================
+[Snapshot] 采集核心指数...
+  → 指数: 62 个
+[Snapshot] 采集重点ETF...
+  → ETF: 9 只
+[Snapshot] 采集板块指数...
+  → 板块: 36 个
+[Snapshot] 扫描全市场个股 (8999 只)...
+  → 个股: 4938 只
+[Snapshot] 数据实际时间: 14:35 (从API time字段提取)
+
+[Snapshot] 采集完成: 5045 条数据
+[Snapshot] Parquet已保存: /mnt/agents/output/market_data/2026/08/21/snapshots/snapshot_202608211435.parquet
+[Snapshot] 检测异常信号...
+[AlertDetector] 异常信号已保存: /mnt/agents/output/market_data/2026/08/21/snapshots/alerts_202608211435.json
+
+[Snapshot] ⚠️ 检测到 2 个异常信号:
+【异常信号检测】14:35
+  高优先级: 1 条
+  中优先级: 1 条
+  低优先级: 0 条
+  ⚠️ 高优先级信号:
+    - [sector] 板块极端集中：其他板块涨停40只，占全部涨停61%
+2026-08-21 06:35:30,630 [WARNING] [Snapshot STDERR]
+/alert_detector.py:184: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  indices = df[df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False)]
+/mnt/agents/output/market_analyzer/modules/alert_detector.py:185: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  stocks = df[~df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False) |
+2026-08-21 06:35:30,630 [INFO] [Snapshot] 执行成功 (returncode=0)
+2026-08-21 06:35:30,630 [INFO] >>> [Analyzer] 开始执行
+2026-08-21 06:35:31,709 [INFO] [Analyzer STDOUT]
+[SectorRadar] 缓存加载失败: No module named 'numpy._core.numeric'
+
+============================================================
+IntradayAnalyzer v1.0
+============================================================
+2026-08-21 06:35:31,710 [WARNING] [Analyzer STDERR]
+thon3.12/pickle.py", line 1581, in load_stack_global
+    self.append(self.find_class(module, name))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/pandas/compat/pickle_compat.py", line 162, in find_class
+    return super().find_class(module, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/pickle.py", line 1622, in find_class
+    __import__(module, level=0)
+ModuleNotFoundError: No module named 'numpy._core.numeric'
+2026-08-21 06:35:31,711 [ERROR] [Analyzer] 执行失败，返回码: 1
+2026-08-21 06:35:31,711 [INFO] 等待下一次快照: 14:50 (约 14.5 分钟后)
+2026-08-21 06:50:00,023 [INFO] >>> [Snapshot] 开始执行
+2026-08-21 06:50:29,815 [INFO] [Snapshot STDOUT]
+[CLI] 手动触发一次采集...
+
+======================================================================
+[Snapshot] 20260821_0650 开始采集全市场快照
+======================================================================
+[Snapshot] 采集核心指数...
+  → 指数: 62 个
+[Snapshot] 采集重点ETF...
+  → ETF: 9 只
+[Snapshot] 采集板块指数...
+  → 板块: 36 个
+[Snapshot] 扫描全市场个股 (8999 只)...
+  → 个股: 4938 只
+[Snapshot] 数据实际时间: 14:50 (从API time字段提取)
+
+[Snapshot] 采集完成: 5045 条数据
+[Snapshot] Parquet已保存: /mnt/agents/output/market_data/2026/08/21/snapshots/snapshot_202608211450.parquet
+[Snapshot] 检测异常信号...
+[AlertDetector] 异常信号已保存: /mnt/agents/output/market_data/2026/08/21/snapshots/alerts_202608211450.json
+
+[Snapshot] ⚠️ 检测到 2 个异常信号:
+【异常信号检测】14:50
+  高优先级: 1 条
+  中优先级: 1 条
+  低优先级: 0 条
+  ⚠️ 高优先级信号:
+    - [sector] 板块极端集中：其他板块涨停41只，占全部涨停62%
+2026-08-21 06:50:29,815 [WARNING] [Snapshot STDERR]
+/alert_detector.py:184: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  indices = df[df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False)]
+/mnt/agents/output/market_analyzer/modules/alert_detector.py:185: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  stocks = df[~df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False) |
+2026-08-21 06:50:29,815 [INFO] [Snapshot] 执行成功 (returncode=0)
+2026-08-21 06:50:29,815 [INFO] >>> [Analyzer] 开始执行
+2026-08-21 06:50:30,835 [INFO] [Analyzer STDOUT]
+[SectorRadar] 缓存加载失败: No module named 'numpy._core.numeric'
+
+============================================================
+IntradayAnalyzer v1.0
+============================================================
+2026-08-21 06:50:30,835 [WARNING] [Analyzer STDERR]
+thon3.12/pickle.py", line 1581, in load_stack_global
+    self.append(self.find_class(module, name))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/pandas/compat/pickle_compat.py", line 162, in find_class
+    return super().find_class(module, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/pickle.py", line 1622, in find_class
+    __import__(module, level=0)
+ModuleNotFoundError: No module named 'numpy._core.numeric'
+2026-08-21 06:50:30,835 [ERROR] [Analyzer] 执行失败，返回码: 1
+2026-08-21 06:50:30,836 [INFO] 等待下一次快照: 15:01 (约 10.5 分钟后)
+2026-08-21 07:01:00,001 [INFO] >>> [Snapshot] 开始执行
+2026-08-21 07:01:36,199 [INFO] [Snapshot STDOUT]
+[CLI] 手动触发一次采集...
+
+======================================================================
+[Snapshot] 20260821_0701 开始采集全市场快照
+======================================================================
+[Snapshot] 采集核心指数...
+  → 指数: 62 个
+[Snapshot] 采集重点ETF...
+  → ETF: 9 只
+[Snapshot] 采集板块指数...
+  → 板块: 36 个
+[Snapshot] 扫描全市场个股 (8999 只)...
+  → 个股: 4938 只
+[Snapshot] 数据实际时间: 15:01 (从API time字段提取)
+
+[Snapshot] 采集完成: 5045 条数据
+[Snapshot] Parquet已保存: /mnt/agents/output/market_data/2026/08/21/snapshots/snapshot_202608211501.parquet
+[Snapshot] 检测异常信号...
+[AlertDetector] 异常信号已保存: /mnt/agents/output/market_data/2026/08/21/snapshots/alerts_202608211501.json
+
+[Snapshot] ⚠️ 检测到 2 个异常信号:
+【异常信号检测】15:01
+  高优先级: 1 条
+  中优先级: 1 条
+  低优先级: 0 条
+  ⚠️ 高优先级信号:
+    - [sector] 板块极端集中：其他板块涨停41只，占全部涨停61%
+2026-08-21 07:01:36,199 [WARNING] [Snapshot STDERR]
+/alert_detector.py:184: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  indices = df[df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False)]
+/mnt/agents/output/market_analyzer/modules/alert_detector.py:185: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  stocks = df[~df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False) |
+2026-08-21 07:01:36,200 [INFO] [Snapshot] 执行成功 (returncode=0)
+2026-08-21 07:01:36,200 [INFO] >>> [Analyzer] 开始执行
+2026-08-21 07:01:37,231 [INFO] [Analyzer STDOUT]
+[SectorRadar] 缓存加载失败: No module named 'numpy._core.numeric'
+
+============================================================
+IntradayAnalyzer v1.0
+============================================================
+2026-08-21 07:01:37,231 [WARNING] [Analyzer STDERR]
+thon3.12/pickle.py", line 1581, in load_stack_global
+    self.append(self.find_class(module, name))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/pandas/compat/pickle_compat.py", line 162, in find_class
+    return super().find_class(module, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/pickle.py", line 1622, in find_class
+    __import__(module, level=0)
+ModuleNotFoundError: No module named 'numpy._core.numeric'
+2026-08-21 07:01:37,232 [ERROR] [Analyzer] 执行失败，返回码: 1
+2026-08-21 07:01:37,232 [INFO] 今日盘中快照采集与分析全部完成
+2026-08-21 07:01:37,232 [INFO] ============================================================
+2026-08-21 07:01:37,232 [INFO] 交易日结束，进入等待...
+2026-08-21 07:01:37,232 [INFO] ============================================================
+2026-08-21 07:01:37,319 [INFO] ============================================================
+2026-08-21 07:01:37,319 [INFO] 交易日 2026-08-21 开始执行
+2026-08-21 07:01:37,319 [INFO] ============================================================
+2026-08-21 07:01:37,319 [INFO] 当前时间 15:01 正好在快照点，立即执行
+2026-08-21 07:01:37,320 [INFO] >>> [Snapshot] 开始执行
+2026-08-21 07:02:12,026 [INFO] [Snapshot STDOUT]
+[CLI] 手动触发一次采集...
+
+======================================================================
+[Snapshot] 20260821_0701 开始采集全市场快照
+======================================================================
+[Snapshot] 采集核心指数...
+  → 指数: 62 个
+[Snapshot] 采集重点ETF...
+  → ETF: 9 只
+[Snapshot] 采集板块指数...
+  → 板块: 36 个
+[Snapshot] 扫描全市场个股 (8999 只)...
+  → 个股: 4938 只
+[Snapshot] 数据实际时间: 15:01 (从API time字段提取)
+
+[Snapshot] 采集完成: 5045 条数据
+[Snapshot] Parquet已保存: /mnt/agents/output/market_data/2026/08/21/snapshots/snapshot_202608211501.parquet
+[Snapshot] 检测异常信号...
+[AlertDetector] 异常信号已保存: /mnt/agents/output/market_data/2026/08/21/snapshots/alerts_202608211501.json
+
+[Snapshot] ⚠️ 检测到 2 个异常信号:
+【异常信号检测】15:01
+  高优先级: 1 条
+  中优先级: 1 条
+  低优先级: 0 条
+  ⚠️ 高优先级信号:
+    - [sector] 板块极端集中：其他板块涨停41只，占全部涨停61%
+2026-08-21 07:02:12,026 [WARNING] [Snapshot STDERR]
+/alert_detector.py:184: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  indices = df[df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False)]
+/mnt/agents/output/market_analyzer/modules/alert_detector.py:185: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  stocks = df[~df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False) |
+2026-08-21 07:02:12,026 [INFO] [Snapshot] 执行成功 (returncode=0)
+2026-08-21 07:02:12,027 [INFO] >>> [Analyzer] 开始执行
+2026-08-21 07:02:12,989 [INFO] [Analyzer STDOUT]
+[SectorRadar] 缓存加载失败: No module named 'numpy._core.numeric'
+
+============================================================
+IntradayAnalyzer v1.0
+============================================================
+2026-08-21 07:02:12,989 [WARNING] [Analyzer STDERR]
+thon3.12/pickle.py", line 1581, in load_stack_global
+    self.append(self.find_class(module, name))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/pandas/compat/pickle_compat.py", line 162, in find_class
+    return super().find_class(module, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/pickle.py", line 1622, in find_class
+    __import__(module, level=0)
+ModuleNotFoundError: No module named 'numpy._core.numeric'
+2026-08-21 07:02:12,989 [ERROR] [Analyzer] 执行失败，返回码: 1
+2026-08-21 07:02:12,989 [INFO] 今日盘中快照采集与分析全部完成
+2026-08-21 07:02:12,989 [INFO] ============================================================
+2026-08-21 07:02:12,990 [INFO] 交易日结束，进入等待...
+2026-08-21 07:02:12,990 [INFO] ============================================================

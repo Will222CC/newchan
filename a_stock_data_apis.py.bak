@@ -1,0 +1,776 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+A股三数据源统一API接口模块
+================================
+整合：腾讯实时行情 | 新浪历史K线 | 东财1分钟分时
+版本：v1.0
+日期：2026-08-19
+
+【接口定位】
+- 腾讯 qt.gtimg.cn  : 盘前全市场快照扫描（400只/批次，88字段）
+- 新浪 getKLineData : 收盘后历史K线回溯（日线，上限10000条）
+- 东财 trends2      : 盘中1分钟实时走势（当日256条，可聚合多周期）
+
+【使用示例】
+    from a_stock_data_apis import TencentQuoteAPI, SinaKLineAPI, EastMoneyTrendsAPI
+
+    # 腾讯：批量获取实时行情
+    tencent = TencentQuoteAPI()
+    df = tencent.get_batch_quotes(['sh600519', 'sz000001', 'sz300750'])
+
+    # 新浪：获取历史K线
+    sina = SinaKLineAPI()
+    df_kline = sina.get_daily_kline('sh600519', num=500)
+
+    # 东财：获取1分钟分时
+    em = EastMoneyTrendsAPI()
+    df_trend = em.get_minute_trends('1.600519', num=240)
+"""
+
+import re
+import json
+import time
+import random
+import urllib.parse
+from typing import List, Dict, Optional, Union
+from datetime import datetime
+
+import requests
+import pandas as pd
+
+# =============================================================================
+# 常量配置
+# =============================================================================
+
+TENCENT_API_URL = "http://qt.gtimg.cn/q={codes}"
+SINA_KLINE_URL = "https://quotes.sina.cn/cn/api/quotes.php"
+EASTMONEY_TRENDS_URL = "https://push2.eastmoney.com/api/qt/stock/trends2/get"
+
+# 腾讯88字段映射（关键字段）
+TENCENT_FIELD_MAP = {
+    0:  "market",           # 市场标识
+    1:  "name",             # 股票名称
+    2:  "code",             # 股票代码
+    3:  "price",            # 现价
+    4:  "close_yesterday",  # 昨收
+    5:  "open",             # 今开
+    6:  "volume",           # 成交量（手）
+    7:  "bid_volume",       # 外盘
+    8:  "ask_volume",       # 内盘
+    9:  "bid1_price",       # 买一价
+    10: "bid1_volume",      # 买一量
+    11: "bid2_price",       # 买二价
+    12: "bid2_volume",      # 买二量
+    13: "bid3_price",       # 买三价
+    14: "bid3_volume",      # 买三量
+    15: "bid4_price",       # 买四价
+    16: "bid4_volume",      # 买四量
+    17: "bid5_price",       # 买五价
+    18: "bid5_volume",      # 买五量
+    19: "ask1_price",       # 卖一价
+    20: "ask1_volume",      # 卖一量
+    21: "ask2_price",       # 卖二价
+    22: "ask2_volume",      # 卖二量
+    23: "ask3_price",       # 卖三价
+    24: "ask3_volume",      # 卖三量
+    25: "ask4_price",       # 卖四价
+    26: "ask4_volume",      # 卖四量
+    27: "ask5_price",       # 卖五价
+    28: "ask5_volume",      # 卖五量
+    29: "recent_trade",     # 最近逐笔成交
+    30: "time",             # 时间
+    31: "change",           # 涨跌额
+    32: "change_pct",       # 涨跌幅%
+    33: "high",             # 最高
+    34: "low",              # 最低
+    35: "price_volume",     # 价格/成交量（手）/成交额
+    36: "volume_hand",      # 成交量（手）
+    37: "amount",           # 成交额（万）
+    38: "turnover",         # 换手率%
+    39: "pe_ttm",           # 市盈率（TTM）
+    40: "unknown_40",
+    41: "high_52w",         # 52周最高
+    42: "low_52w",          # 52周最低
+    43: "unknown_43",
+    44: "pb",               # 市净率
+    45: "mkt_cap_float",    # 流通市值（万）
+    46: "mkt_cap_total",    # 总市值（万）
+    47: "mkt_cap",          # 总市值
+    48: "limit_up",         # 涨停价
+    49: "limit_down",       # 跌停价
+    50: "unknown_50",
+    51: "avg_cost",         # 均价
+    52: "pe_dynamic",       # 市盈率（动态）
+    53: "pe_static",        # 市盈率（静态）
+    54: "unknown_54",
+    55: "unknown_55",
+    56: "unknown_56",
+    57: "volume_ratio",     # 量比
+    58: "unknown_58",
+    59: "unknown_59",
+    60: "committee",        # 委比%
+    61: "amplitude",        # 振幅%
+    62: "current_volume",   # 当前成交量
+    63: "current_amount",   # 当前成交额
+    64: "post_volume",      # 盘后成交量
+    65: "post_amount",      # 盘后成交额
+    66: "unknown_66",
+    67: "unknown_67",
+    68: "unknown_68",
+    69: "unknown_69",
+    70: "unknown_70",
+    71: "unknown_71",
+    72: "unknown_72",
+    73: "unknown_73",
+    74: "unknown_74",
+    75: "unknown_75",
+    76: "unknown_76",
+    77: "unknown_77",
+    78: "unknown_78",
+    79: "unknown_79",
+    80: "unknown_80",
+    81: "unknown_81",
+    82: "unknown_82",
+    83: "unknown_83",
+    84: "unknown_84",
+    85: "unknown_85",
+    86: "unknown_86",
+    87: "unknown_87",
+}
+
+# 指数代码映射（腾讯格式）
+INDEX_CODES_TENCENT = {
+    "sh000001": "上证指数",
+    "sz399001": "深证成指",
+    "sz399006": "创业板指",
+    "sh000688": "科创50",
+    "bj899050": "北证50",
+    "sh000016": "上证50",
+    "sh000300": "沪深300",
+    "sh000905": "中证500",
+    "sh000852": "中证1000",
+}
+
+
+# =============================================================================
+# 一、腾讯实时行情API
+# =============================================================================
+
+class TencentQuoteAPI:
+    """
+    腾讯实时行情接口封装
+
+    接口特点：
+    - 批量上限：400只/请求（保守值）
+    - 返回格式：JS变量赋值 v_代码="字段1~字段2~..."
+    - 字段数量：88个字段，含买卖5档、PE/PB、市值、涨跌停价等
+    - 时效性：秒级实时
+
+    适用场景：
+    - 盘前全市场快照扫描（4000+只需10轮）
+    - 快速获取买卖5档与估值指标
+    - 个股深度基本面快照
+    """
+
+    def __init__(self, batch_size: int = 400, timeout: int = 30):
+        """
+        Args:
+            batch_size: 每批次请求代码数，建议<=400
+            timeout: 请求超时秒数
+        """
+        self.batch_size = min(batch_size, 400)
+        self.timeout = timeout
+        self.session = requests.Session()
+        self.session.headers.update({
+            "User-Agent": (
+                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                "AppleWebKit/537.0"
+            ),
+            "Referer": "https://finance.qq.com/",
+        })
+
+    def _format_code(self, code: str) -> str:
+        """统一代码格式为腾讯接口格式"""
+        code = code.strip().lower()
+        # 若已是标准格式如 sh600519 / sz000001
+        if code.startswith(("sh", "sz", "bj")):
+            return code
+        # 纯数字代码，根据规则推断市场
+        if code.startswith(("6", "68", "51", "52", "53")):
+            return f"sh{code}"
+        elif code.startswith(("0", "3", "12", "13", "15", "16", "18")):
+            return f"sz{code}"
+        elif code.startswith(("8", "4", "43")):
+            return f"bj{code}"
+        return code
+
+    def _parse_quote_line(self, line: str) -> Optional[Dict]:
+        """解析单条行情数据"""
+        match = re.match(r'v_([a-zA-Z0-9]+)="(.*)"', line.strip())
+        if not match:
+            return None
+
+        code_key = match.group(1)
+        data_str = match.group(2)
+        fields = data_str.split("~")
+
+        result = {"_raw_code": code_key, "_field_count": len(fields)}
+        for i, val in enumerate(fields):
+            field_name = TENCENT_FIELD_MAP.get(i, f"field_{i}")
+            result[field_name] = val
+
+        return result
+
+    def get_batch_quotes(
+        self,
+        codes: List[str],
+        as_dataframe: bool = True,
+        numeric_fields: Optional[List[str]] = None,
+    ) -> Union[pd.DataFrame, List[Dict]]:
+        """
+        批量获取实时行情
+
+        Args:
+            codes: 股票代码列表，如 ['sh600519', 'sz000001', '300750']
+            as_dataframe: 是否返回DataFrame
+            numeric_fields: 需要转为数值的字段列表，None则使用默认关键字段
+
+        Returns:
+            DataFrame 或 字典列表
+        """
+        if not codes:
+            return pd.DataFrame() if as_dataframe else []
+
+        # 格式化代码
+        formatted_codes = [self._format_code(c) for c in codes]
+        all_results = []
+
+        # 分批请求
+        for i in range(0, len(formatted_codes), self.batch_size):
+            batch = formatted_codes[i : i + self.batch_size]
+            codes_str = ",".join(batch)
+            url = TENCENT_API_URL.format(codes=codes_str)
+
+            try:
+                resp = self.session.get(url, timeout=self.timeout)
+                resp.encoding = "gbk"
+
+                for line in resp.text.strip().splitlines():
+                    line = line.strip()
+                    if not line or not line.startswith("v_"):
+                        continue
+                    parsed = self._parse_quote_line(line)
+                    if parsed:
+                        all_results.append(parsed)
+
+                # 礼貌延迟，避免触发风控
+                if i + self.batch_size < len(formatted_codes):
+                    time.sleep(random.uniform(0.15, 0.35))
+
+            except Exception as e:
+                print(f"[腾讯API] 批次 {i//self.batch_size + 1} 请求异常: {e}")
+                continue
+
+        if not as_dataframe:
+            return all_results
+
+        df = pd.DataFrame(all_results)
+        if df.empty:
+            return df
+
+        # 数值转换
+        default_numeric = [
+            "price", "close_yesterday", "open", "volume", "high", "low",
+            "change", "change_pct", "amount", "turnover", "pe_ttm", "pb",
+            "mkt_cap_float", "mkt_cap_total", "limit_up", "limit_down",
+            "volume_ratio", "amplitude", "pe_dynamic", "pe_static",
+            "bid1_price", "bid2_price", "bid3_price", "bid4_price", "bid5_price",
+            "ask1_price", "ask2_price", "ask3_price", "ask4_price", "ask5_price",
+            "bid1_volume", "bid2_volume", "bid3_volume", "bid4_volume", "bid5_volume",
+            "ask1_volume", "ask2_volume", "ask3_volume", "ask4_volume", "ask5_volume",
+        ]
+        numeric_fields = numeric_fields or default_numeric
+
+        for col in numeric_fields:
+            if col in df.columns:
+                df[col] = pd.to_numeric(df[col], errors="coerce")
+
+        # 计算额外字段
+        if "price" in df.columns and "close_yesterday" in df.columns:
+            df["change_calc"] = df["price"] - df["close_yesterday"]
+            df["change_pct_calc"] = (df["change_calc"] / df["close_yesterday"] * 100).round(2)
+
+        # 流通市值/总市值转亿
+        for cap_col in ["mkt_cap_float", "mkt_cap_total"]:
+            if cap_col in df.columns:
+                df[f"{cap_col}_yi"] = (df[cap_col] / 10000).round(2)
+
+        return df
+
+    def get_index_quotes(self) -> pd.DataFrame:
+        """获取核心指数快照"""
+        codes = list(INDEX_CODES_TENCENT.keys())
+        df = self.get_batch_quotes(codes)
+        if not df.empty and "name" in df.columns:
+            # 按预设顺序排列
+            order_map = {v: k for k, v in INDEX_CODES_TENCENT.items()}
+            df["_sort"] = df["_raw_code"].map(lambda x: list(INDEX_CODES_TENCENT.keys()).index(x) if x in INDEX_CODES_TENCENT else 999)
+            df = df.sort_values("_sort").drop(columns=["_sort"])
+        return df
+
+    def get_etf_quotes(self, etf_codes: Optional[List[str]] = None) -> pd.DataFrame:
+        """获取重点ETF行情（宽基+行业）"""
+        default_etfs = [
+            "sh510300",  # 沪深300ETF
+            "sh510050",  # 上证50ETF
+            "sh510500",  # 中证500ETF
+            "sh512100",  # 中证1000ETF
+            "sz159915",  # 创业板ETF
+            "sh512480",  # 半导体ETF
+            "sh512000",  # 券商ETF
+            "sh510880",  # 红利ETF
+            "sh518880",  # 黄金ETF
+        ]
+        codes = etf_codes or default_etfs
+        return self.get_batch_quotes(codes)
+
+
+# =============================================================================
+# 二、东财历史K线API（替代已失效的新浪K线）
+# =============================================================================
+
+EASTMONEY_KLINE_URL = "https://push2his.eastmoney.com/api/qt/stock/kline/get"
+
+class SinaKLineAPI:
+    """
+    东财历史K线接口封装（原新浪接口已失效，迁移至东财）
+
+    接口特点：
+    - 数据格式：JSON
+    - 时间范围：日线上限无硬性限制（实测可获取全部历史）
+    - 包含字段：开/高/低/收/成交量/成交额/振幅/涨跌幅/换手率
+    - 支持复权：0=不复权, 1=前复权, 2=后复权
+    - 时效性：日线历史（T+1完整）
+
+    适用场景：
+    - 收盘后历史K线回溯
+    - 长期趋势分析
+    - 技术指标计算（均线、MACD等）
+    """
+
+    def __init__(self, timeout: int = 30):
+        self.timeout = timeout
+        self.session = requests.Session()
+        self.session.headers.update({
+            "User-Agent": (
+                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                "AppleWebKit/537.36 (KHTML, like Gecko) "
+                "Chrome/120.0.0.0 Safari/537.0"
+            ),
+            "Referer": "https://quote.eastmoney.com/",
+        })
+
+    def _format_code(self, code: str) -> str:
+        """统一代码格式为东财接口格式：1.600519（沪A）、0.000001（深A）"""
+        code = code.strip().lower().replace(".", "")
+        if code.startswith(("sh", "sz", "bj")):
+            pure = code[2:]
+            prefix = "1" if code.startswith("sh") else "0"
+            return f"{prefix}.{pure}"
+        if code.startswith(("6", "68", "51", "52", "53")):
+            return f"1.{code}"
+        elif code.startswith(("0", "3", "12", "13", "15", "16", "18")):
+            return f"0.{code}"
+        elif code.startswith(("8", "4", "43")):
+            return f"0.{code}"
+        return f"0.{code}"
+
+    def get_daily_kline(
+        self,
+        code: str,
+        num: int = 500,
+        fq: int = 1,
+        return_df: bool = True,
+    ) -> Union[pd.DataFrame, Dict]:
+        """
+        获取日线K线数据（东财接口）
+
+        Args:
+            code: 股票代码，如 'sh600519' 或 '600519'
+            num: 获取条数
+            fq: 复权方式 0=不复权, 1=前复权, 2=后复权
+            return_df: 是否返回DataFrame
+
+        Returns:
+            DataFrame（含OHLC/成交量/成交额/振幅/涨跌幅/换手率）或原始JSON
+        """
+        secid = self._format_code(code)
+
+        params = {
+            "secid": secid,
+            "fields1": "f1,f2,f3,f4,f5,f6",
+            "fields2": "f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61",
+            "klt": 101,       # 101=日K
+            "fqt": fq,        # 复权
+            "end": "20500101",
+            "lmt": num,
+            "ut": "fa5fd1943c7b386f172d6893dbfba10b",
+        }
+
+        try:
+            resp = self.session.get(
+                EASTMONEY_KLINE_URL,
+                params=params,
+                timeout=self.timeout,
+            )
+            data = resp.json()
+
+            if not return_df:
+                return data
+
+            klines = data.get("data", {}).get("klines", [])
+            if not klines:
+                print(f"[东财K线] {secid} 无数据返回")
+                return pd.DataFrame()
+
+            records = []
+            for item in klines:
+                # 格式: date,open,close,low,high,vol,amount,amplitude,pct_change,change,turnover
+                parts = item.split(",")
+                if len(parts) >= 6:
+                    records.append({
+                        "date": parts[0],
+                        "open": float(parts[1]),
+                        "close": float(parts[2]),
+                        "low": float(parts[3]),
+                        "high": float(parts[4]),
+                        "volume": float(parts[5]),
+                        "amount": float(parts[6]) if len(parts) > 6 else None,
+                        "amplitude": float(parts[7]) if len(parts) > 7 else None,
+                        "pct_change": float(parts[8]) if len(parts) > 8 else None,
+                        "change": float(parts[9]) if len(parts) > 9 else None,
+                        "turnover": float(parts[10]) if len(parts) > 10 else None,
+                    })
+
+            df = pd.DataFrame(records)
+            # 数值转换
+            numeric_cols = ["open", "high", "low", "close", "volume", "amount",
+                           "amplitude", "pct_change", "change", "turnover"]
+            for col in numeric_cols:
+                if col in df.columns:
+                    df[col] = pd.to_numeric(df[col], errors="coerce")
+
+            # 日期排序
+            if "date" in df.columns:
+                df["date"] = pd.to_datetime(df["date"])
+                df = df.sort_values("date").reset_index(drop=True)
+
+            return df
+
+        except Exception as e:
+            print(f"[东财K线] 请求异常: {e}")
+            return pd.DataFrame() if return_df else {}
+
+    def get_multiple_klines(
+        self,
+        codes: List[str],
+        num: int = 250,
+    ) -> Dict[str, pd.DataFrame]:
+        """
+        批量获取多股历史K线
+
+        Args:
+            codes: 股票代码列表
+            num: 每只股获取条数
+
+        Returns:
+            {代码: DataFrame} 字典
+        """
+        results = {}
+        for code in codes:
+            secid = self._format_code(code)
+            df = self.get_daily_kline(secid, num=num)
+            results[code] = df
+            time.sleep(random.uniform(0.2, 0.5))  # 礼貌延迟
+        return results
+
+
+# =============================================================================
+# 三、东财1分钟分时API
+# =============================================================================
+
+class EastMoneyTrendsAPI:
+    """
+    东方财富1分钟分时数据接口封装
+
+    接口特点：
+    - 数据格式：JSON
+    - 时间粒度：1分钟OHLC
+    - 日容量：约256条（4小时交易时间）
+    - 可聚合：1分钟 → 5/15/30/60分钟
+    - 时效性：盘中实时推送
+
+    适用场景：
+    - 盘中实时1分钟走势监控
+    - 缠论结构分析（笔/线段/中枢）
+    - 多周期K线聚合（5/15/30/60分钟）
+    """
+
+    def __init__(self, timeout: int = 30):
+        self.timeout = timeout
+        self.session = requests.Session()
+        self.session.headers.update({
+            "User-Agent": (
+                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                "AppleWebKit/537.36 (KHTML, like Gecko) "
+                "Chrome/120.0.0.0 Safari/537.0"
+            ),
+            "Referer": "https://quote.eastmoney.com/",
+        })
+
+    def _format_code(self, code: str) -> str:
+        """
+        统一代码格式为东财接口格式
+        东财格式：1.600519（沪A）、0.000001（深A）、0.300750（创业板）
+        """
+        code = code.strip().lower().replace(".", "")
+
+        # 若已是东财格式
+        if "." in code and len(code.split(".")) == 2:
+            return code
+
+        # 去除市场前缀
+        if code.startswith(("sh", "sz", "bj")):
+            pure = code[2:]
+        else:
+            pure = code
+
+        # 判断市场
+        if pure.startswith(("6", "68", "51", "52", "53")):
+            return f"1.{pure}"
+        elif pure.startswith(("0", "3", "12", "13", "15", "16", "18")):
+            return f"0.{pure}"
+        elif pure.startswith(("8", "4", "43", "82", "83", "87", "88", "89")):
+            return f"0.{pure}"  # 北交所在东财部分接口也用0.
+        return f"0.{pure}"
+
+    def get_minute_trends(
+        self,
+        code: str,
+        num: int = 256,
+        return_df: bool = True,
+    ) -> Union[pd.DataFrame, Dict]:
+        """
+        获取当日1分钟分时数据（带重试机制）
+
+        Args:
+            code: 股票代码，支持多种格式：600519 / sh600519 / 1.600519
+            num: 获取条数，默认256（约覆盖全天）
+            return_df: 是否返回DataFrame
+
+        Returns:
+            DataFrame（含1分钟OHLC）或 原始JSON字典
+        """
+        secid = self._format_code(code)
+
+        # 备选域名列表（应对主域名连接重置）
+        hosts = [
+            "https://push2.eastmoney.com/api/qt/stock/trends2/get",
+            "https://push2.eastmoney.com/api/qt/stock/trends2/get",
+        ]
+
+        params = {
+            "secid": secid,
+            "fields1": "f1,f2,f3,f4,f5,f6,f7,f8,f9,f10,f11,f12,f13",
+            "fields2": "f51,f52,f53,f54,f55,f56,f57,f58",
+            "ndays": 1,
+            "iscr": 0,
+            "iscca": 0,
+            "ut": "fa5fd1943c7b386f172d6893dbfba10b",
+        }
+
+        last_error = None
+        for url in hosts:
+            try:
+                resp = self.session.get(url, params=params, timeout=self.timeout)
+                data = resp.json()
+
+                if not return_df:
+                    return data
+
+                # 解析趋势数据
+                trend_data = data.get("data", {})
+                if not trend_data:
+                    print(f"[东财分时] {secid} 无数据返回")
+                    return pd.DataFrame()
+
+                trends = trend_data.get("trends", [])
+                if not trends:
+                    return pd.DataFrame()
+
+                records = []
+                for item in trends[-num:]:
+                    # 格式: "时间,均价,现价,涨幅,成交量,成交额,涨跌额,涨跌%"
+                    parts = item.split(",")
+                    if len(parts) < 5:
+                        continue
+
+                    record = {
+                        "time_str": parts[0],           # 如 "09:30"
+                        "avg_price": parts[1] if len(parts) > 1 else None,
+                        "price": parts[2] if len(parts) > 2 else None,
+                        "change_pct": parts[3] if len(parts) > 3 else None,
+                        "volume": parts[4] if len(parts) > 4 else None,
+                        "amount": parts[5] if len(parts) > 5 else None,
+                        "change": parts[6] if len(parts) > 6 else None,
+                        "change_pct2": parts[7] if len(parts) > 7 else None,
+                    }
+                    records.append(record)
+
+                df = pd.DataFrame(records)
+
+                # 数值转换
+                numeric_cols = ["avg_price", "price", "change_pct", "volume", "amount", "change", "change_pct2"]
+                for col in numeric_cols:
+                    if col in df.columns:
+                        df[col] = pd.to_numeric(df[col], errors="coerce")
+
+                # 构建完整时间戳
+                if "time_str" in df.columns and not df.empty:
+                    today = datetime.now().strftime("%Y-%m-%d")
+                    df["datetime"] = pd.to_datetime(today + " " + df["time_str"])
+
+                return df
+
+            except Exception as e:
+                last_error = e
+                print(f"[东财分时] {url} 失败: {e}")
+                continue
+
+        # 所有主机都失败
+        print(f"[东财分时] 所有主机均失败，最后错误: {last_error}")
+        return pd.DataFrame() if return_df else {}
+
+    def resample_to_ohlc(
+        self,
+        df: pd.DataFrame,
+        period: str = "5min",
+        price_col: str = "price",
+    ) -> pd.DataFrame:
+        """
+        将1分钟数据聚合为多周期OHLC
+
+        Args:
+            df: 1分钟DataFrame（需含datetime和price列）
+            period: 聚合周期，如 '5min', '15min', '30min', '60min'
+            price_col: 价格列名
+
+        Returns:
+            OHLC DataFrame
+        """
+        if df.empty or "datetime" not in df.columns:
+            return pd.DataFrame()
+
+        df = df.copy()
+        df.set_index("datetime", inplace=True)
+
+        # 使用price列聚合OHLC
+        ohlc = df[price_col].resample(period).ohlc()
+        ohlc.columns = ["open", "high", "low", "close"]
+
+        # 成交量聚合
+        if "volume" in df.columns:
+            vol = df["volume"].resample(period).sum()
+            ohlc["volume"] = vol
+
+        # 成交额聚合
+        if "amount" in df.columns:
+            amt = df["amount"].resample(period).sum()
+            ohlc["amount"] = amt
+
+        ohlc.dropna(inplace=True)
+        ohlc.reset_index(inplace=True)
+        return ohlc
+
+    def get_multi_period(
+        self,
+        code: str,
+        periods: List[str] = None,
+    ) -> Dict[str, pd.DataFrame]:
+        """
+        获取多周期K线（1分钟 + 聚合周期）
+
+        Args:
+            code: 股票代码
+            periods: 聚合周期列表，默认 ['5min', '15min', '60min']
+
+        Returns:
+            {'1min': df1, '5min': df5, ...}
+        """
+        periods = periods or ["5min", "15min", "60min"]
+        df_1min = self.get_minute_trends(code)
+
+        results = {"1min": df_1min}
+        if df_1min.empty:
+            return results
+
+        for p in periods:
+            df_resampled = self.resample_to_ohlc(df_1min, period=p)
+            results[p] = df_resampled
+
+        return results
+
+
+# =============================================================================
+# 四、统一调用示例
+# =============================================================================
+
+if __name__ == "__main__":
+    print("=" * 70)
+    print("A股三数据源API接口测试")
+    print("=" * 70)
+
+    # ---------- 测试1: 腾讯实时行情 ----------
+    print("\n【测试1】腾讯实时行情 - 核心指数 + 重点ETF")
+    tencent = TencentQuoteAPI(batch_size=400)
+
+    # 获取核心指数
+    df_index = tencent.get_index_quotes()
+    if not df_index.empty:
+        print(f"  成功获取 {len(df_index)} 个指数")
+        display_cols = ["name", "price", "change_pct", "volume", "turnover", "pe_ttm"]
+        print(df_index[[c for c in display_cols if c in df_index.columns]].to_string(index=False))
+
+    # 获取重点ETF
+    df_etf = tencent.get_etf_quotes()
+    if not df_etf.empty:
+        print(f"\n  成功获取 {len(df_etf)} 只ETF")
+        display_cols = ["name", "price", "change_pct", "volume", "amount"]
+        print(df_etf[[c for c in display_cols if c in df_etf.columns]].head().to_string(index=False))
+
+    # ---------- 测试2: 新浪历史K线 ----------
+    print("\n【测试2】新浪历史K线 - 贵州茅台(sh600519)")
+    sina = SinaKLineAPI()
+    df_kline = sina.get_daily_kline("sh600519", num=20)
+    if not df_kline.empty:
+        print(f"  成功获取 {len(df_kline)} 条日线")
+        print(df_kline[["date", "open", "high", "low", "close", "volume", "ma5"]].tail().to_string(index=False))
+
+    # ---------- 测试3: 东财1分钟分时 ----------
+    print("\n【测试3】东财1分钟分时 - 贵州茅台(1.600519)")
+    em = EastMoneyTrendsAPI()
+    df_trend = em.get_minute_trends("1.600519", num=10)
+    if not df_trend.empty:
+        print(f"  成功获取 {len(df_trend)} 条1分钟数据")
+        print(df_trend[["time_str", "price", "change_pct", "volume"]].to_string(index=False))
+
+        # 聚合5分钟
+        df_5min = em.resample_to_ohlc(df_trend, period="5min")
+        if not df_5min.empty:
+            print(f"\n  聚合为5分钟OHLC：")
+            print(df_5min.to_string(index=False))
+
+    print("\n" + "=" * 70)
+    print("测试完成")
+    print("=" * 70)

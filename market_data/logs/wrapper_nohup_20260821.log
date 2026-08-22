@@ -1,0 +1,19 @@
+2026-08-21 02:18:50,205 [INFO] ============================================================
+2026-08-21 02:18:50,205 [INFO] A股盘中快照采集器 v2.2 启动
+2026-08-21 02:18:50,205 [INFO] 北京时间: 2026-08-21 10:18:50
+2026-08-21 02:18:50,205 [INFO] 日志文件: /mnt/agents/output/market_data/logs/snapshot_wrapper_20260821.log
+2026-08-21 02:18:50,205 [INFO] ============================================================
+2026-08-21 02:18:50,206 [INFO] 等待下一次快照: 10:25 (约 6.2 分钟后)
+Traceback (most recent call last):
+  File "/mnt/agents/output/intraday_snapshot_wrapper.py", line 209, in <module>
+    main()
+  File "/mnt/agents/output/intraday_snapshot_wrapper.py", line 199, in main
+    if run_snapshot():
+       ^^^^^^^^^^^^^^
+  File "/mnt/agents/output/intraday_snapshot_wrapper.py", line 128, in run_snapshot
+    if not ensure_pyarrow():
+           ^^^^^^^^^^^^^^^^
+  File "/mnt/agents/output/intraday_snapshot_wrapper.py", line 68, in ensure_pyarrow
+    if importlib.util.find_spec("pyarrow") is None:
+       ^^^^^^^^^
+UnboundLocalError: cannot access local variable 'importlib' where it is not associated with a value

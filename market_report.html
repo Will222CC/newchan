@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#000000">
+<title>A股策略复盘 · 2026年08月19日</title>
+<style>:root {
+    /* Apple iOS 深色模式调色板 */
+    --bg: #000000;
+    --bg-elevated: #1C1C1E;
+    --bg-secondary: #2C2C2E;
+    --bg-tertiary: #3A3A3C;
+    --separator: #38383A;
+    --separator-light: #48484A;
+    --label: #FFFFFF;
+    --label-secondary: rgba(235, 235, 245, 0.60);
+    --label-tertiary: rgba(235, 235, 245, 0.30);
+    --label-quaternary: rgba(235, 235, 245, 0.18);
+    --system-blue: #0A84FF;
+    --system-green: #30D158;
+    --system-red: #FF453A;
+    --system-orange: #FF9F0A;
+    --system-yellow: #FFD60A;
+    --system-teal: #64D2FF;
+    --system-indigo: #5E5CE6;
+    --system-purple: #BF5AF2;
+    --system-pink: #FF375F;
+    --system-gray: #8E8E93;
+    --system-gray2: #636366;
+    --system-gray3: #48484A;
+    --system-gray4: #3A3A3C;
+    --system-gray5: #2C2C2E;
+    --system-gray6: #1C1C1E;
+    --glass-bg: rgba(28, 28, 30, 0.72);
+    --glass-border: rgba(255, 255, 255, 0.08);
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
+    --shadow-md: 0 4px 12px rgba(0,0,0,0.4);
+    --shadow-lg: 0 8px 24px rgba(0,0,0,0.5);
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 20px;
+    --radius-full: 9999px;
+    --spring: cubic-bezier(0.32, 0.72, 0, 1);
+    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+        --bg: #F2F2F7;
+        --bg-elevated: #FFFFFF;
+        --bg-secondary: #FFFFFF;
+        --bg-tertiary: #F2F2F7;
+        --separator: #E5E5EA;
+        --separator-light: #D1D1D6;
+        --label: #000000;
+        --label-secondary: rgba(60, 60, 67, 0.60);
+        --label-tertiary: rgba(60, 60, 67, 0.30);
+        --label-quaternary: rgba(60, 60, 67, 0.18);
+        --glass-bg: rgba(255, 255, 255, 0.72);
+        --glass-border: rgba(0, 0, 0, 0.06);
+        --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+        --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+        --shadow-lg: 0 8px 24px rgba(0,0,0,0.12);
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--label);
+    width: 100%;
+    max-width: 430px;
+    margin: 0 auto;
+    min-height: 100vh;
+    padding-bottom: env(safe-area-inset-bottom);
+    letter-spacing: -0.01em;
+    line-height: 1.5;
+    overflow-x: hidden;
+}
+
+/* ===== 导航栏毛玻璃 ===== */
+.nav-blur {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border-bottom: 0.5px solid var(--glass-border);
+    padding: 12px 20px;
+    padding-top: max(12px, env(safe-area-inset-top));
+    transition: all 0.3s var(--spring);
+}
+
+.nav-title {
+    font-size: 17px;
+    font-weight: 600;
+    text-align: center;
+    letter-spacing: -0.02em;
+}
+
+.nav-subtitle {
+    font-size: 13px;
+    color: var(--label-secondary);
+    text-align: center;
+    margin-top: 2px;
+    font-weight: 400;
+}
+
+/* ===== 卡片系统 ===== */
+.card {
+    background: var(--bg-elevated);
+    border-radius: var(--radius-lg);
+    margin: 12px 16px;
+    padding: 16px;
+    border: 0.5px solid var(--separator);
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.3s var(--spring), box-shadow 0.3s var(--spring);
+    position: relative;
+    overflow: hidden;
+}
+
+.card:active {
+    transform: scale(0.98);
+    box-shadow: var(--shadow-md);
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+}
+
+.card-title {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    margin-bottom: 12px;
+    line-height: 1.2;
+}
+
+.card-subtitle {
+    font-size: 13px;
+    color: var(--label-secondary);
+    margin-bottom: 12px;
+    font-weight: 400;
+}
+
+/* ===== Hero 大数字区域 ===== */
+.hero-section {
+    padding: 8px 0 4px;
+}
+
+.hero-label {
+    font-size: 13px;
+    color: var(--label-secondary);
+    font-weight: 500;
+    margin-bottom: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+}
+
+.hero-index {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 4px;
+}
+
+.hero-value {
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.1;
+}
+
+.hero-change {
+    font-size: 17px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.hero-desc {
+    font-size: 15px;
+    color: var(--label-secondary);
+    font-weight: 400;
+}
+
+.change-negative { color: var(--system-red); }
+.change-positive { color: var(--system-green); }
+.change-neutral { color: var(--system-orange); }
+
+/* ===== 数据表格 ===== */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+.data-table th {
+    text-align: left;
+    color: var(--label-secondary);
+    font-weight: 400;
+    padding: 8px 0;
+    border-bottom: 0.5px solid var(--separator);
+    font-size: 13px;
+    letter-spacing: 0.02em;
+}
+
+.data-table td {
+    padding: 10px 0;
+    border-bottom: 0.5px solid var(--separator);
+    font-variant-numeric: tabular-nums;
+    font-weight: 400;
+}
+
+.data-table tr:last-child td { border-bottom: none; }
+
+.data-table .cell-right { text-align: right; }
+.data-table .cell-center { text-align: center; }
+
+/* ===== 标签系统 ===== */
+.tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: var(--radius-full);
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1;
+    gap: 4px;
+}
+
+.tag-blue { background: rgba(10, 132, 255, 0.15); color: var(--system-blue); }
+.tag-green { background: rgba(48, 209, 88, 0.15); color: var(--system-green); }
+.tag-red { background: rgba(255, 69, 58, 0.15); color: var(--system-red); }
+.tag-orange { background: rgba(255, 159, 10, 0.15); color: var(--system-orange); }
+.tag-gray { background: var(--bg-tertiary); color: var(--label-secondary); }
+
+/* ===== 策略列表 ===== */
+.strategy-list { }
+
+.strategy-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 0.5px solid var(--separator);
+    transition: background 0.2s ease;
+}
+
+.strategy-item:last-child { border-bottom: none; }
+
+.strategy-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-top: 7px;
+    flex-shrink: 0;
+    box-shadow: 0 0 6px currentColor;
+}
+
+.strategy-text {
+    font-size: 15px;
+    line-height: 1.55;
+    color: var(--label-secondary);
+    flex: 1;
+}
+
+.strategy-text strong {
+    color: var(--label);
+    font-weight: 600;
+}
+
+/* ===== 情绪仪表盘 ===== */
+.gauge-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px 0;
+}
+
+.gauge-value {
+    font-size: 28px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.02em;
+}
+
+.gauge-label {
+    font-size: 13px;
+    color: var(--label-secondary);
+    text-align: center;
+    margin-top: 4px;
+}
+
+/* ===== 热力图网格 ===== */
+.heatmap-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.heatmap-cell {
+    border-radius: var(--radius-md);
+    padding: 10px 6px;
+    text-align: center;
+    transition: transform 0.2s var(--spring);
+    position: relative;
+    overflow: hidden;
+}
+
+.heatmap-cell:active { transform: scale(0.95); }
+
+.heatmap-name {
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.heatmap-pct {
+    font-size: 15px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+/* ===== 进度条 ===== */
+.progress-bar {
+    height: 4px;
+    border-radius: var(--radius-full);
+    background: var(--bg-tertiary);
+    overflow: hidden;
+    margin: 8px 0;
+}
+
+.progress-fill {
+    height: 100%;
+    border-radius: var(--radius-full);
+    transition: width 0.6s var(--ease-out);
+}
+
+/* ===== 分隔线 ===== */
+.divider {
+    height: 0.5px;
+    background: var(--separator);
+    margin: 8px 0;
+}
+
+/* ===== 底部安全区 ===== */
+.safe-bottom {
+    height: max(20px, env(safe-area-inset-bottom));
+}
+
+/* ===== 动画 ===== */
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.6; }
+}
+
+.animate-in {
+    animation: fadeInUp 0.5s var(--ease-out) forwards;
+}
+
+.animate-delay-1 { animation-delay: 0.1s; }
+.animate-delay-2 { animation-delay: 0.2s; }
+.animate-delay-3 { animation-delay: 0.3s; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 390px) {
+    .card { margin: 10px 12px; padding: 14px; }
+    .hero-value { font-size: 30px; }
+    .heatmap-grid { grid-template-columns: repeat(2, 1fr); }
+}</style>
+</head>
+<body>
+<div class="nav-blur">
+<div class="nav-title">A股策略复盘</div>
+<div class="nav-subtitle">2026年08月19日 周三</div>
+</div>
+
+<div class="card animate-in">
+<div class="hero-section">
+<div class="hero-label">上证指数</div>
+<div class="hero-index">
+<div class="hero-value">3894.42</div>
+<div class="hero-change change-negative">▼ -2.40%</div>
+</div>
+<div class="hero-desc">放量下跌 · 成交额 12181亿</div>
+</div>
+<svg viewBox="0 0 380 130" style="width:100%;"><text x="190.0" y="65.0" text-anchor="middle" fill="#8E8E93" font-size="14">暂无数据</text></svg>
+</div>
+
+<div class="card animate-in animate-delay-1">
+<div class="card-title">核心指数</div>
+<table class="data-table">
+<tr><th>指数</th><th class="cell-right">点位</th><th class="cell-right">涨跌</th><th class="cell-right">成交额</th></tr>
+<tr><td>上证指数</td><td class="cell-right">3,894.42</td><td class="cell-right change-negative">-2.40%</td><td class="cell-right" style="color:var(--label-secondary)">12181亿</td></tr><tr><td>深证成指</td><td class="cell-right">13,890.15</td><td class="cell-right change-negative">-5.01%</td><td class="cell-right" style="color:var(--label-secondary)">12929亿</td></tr><tr><td>创业板指</td><td class="cell-right">3,473.49</td><td class="cell-right change-negative">-6.26%</td><td class="cell-right" style="color:var(--label-secondary)">6336亿</td></tr><tr><td>科创50</td><td class="cell-right">1,667.52</td><td class="cell-right change-negative">-6.89%</td><td class="cell-right" style="color:var(--label-secondary)">1325亿</td></tr><tr><td>北证50</td><td class="cell-right">1,082.19</td><td class="cell-right change-negative">-4.90%</td><td class="cell-right" style="color:var(--label-secondary)">191亿</td></tr><tr><td>上证50</td><td class="cell-right">2,895.57</td><td class="cell-right change-negative">-1.53%</td><td class="cell-right" style="color:var(--label-secondary)">1936亿</td></tr><tr><td>沪深300</td><td class="cell-right">4,588.70</td><td class="cell-right change-negative">-2.90%</td><td class="cell-right" style="color:var(--label-secondary)">7053亿</td></tr><tr><td>中证500</td><td class="cell-right">7,783.46</td><td class="cell-right change-negative">-4.81%</td><td class="cell-right" style="color:var(--label-secondary)">4783亿</td></tr><tr><td>中证1000</td><td class="cell-right">7,517.77</td><td class="cell-right change-negative">-5.39%</td><td class="cell-right" style="color:var(--label-secondary)">5348亿</td></tr>
+</table>
+</div>
+
+<div class="card animate-in animate-delay-1">
+<div class="card-title">板块热力</div>
+<svg viewBox="0 0 380 200" style="width:100%;"><g><rect x="3" y="3" width="121" height="61" rx="8" fill="#30D158" fill-opacity="0.10"/><text x="63" y="29" text-anchor="middle" fill="#30D158" font-size="13" font-weight="600">电力</text><text x="63" y="45" text-anchor="middle" fill="#30D158" font-size="12" font-weight="500">+1.07%</text></g><g><rect x="130" y="3" width="121" height="61" rx="8" fill="#30D158" fill-opacity="0.10"/><text x="190" y="29" text-anchor="middle" fill="#30D158" font-size="13" font-weight="600">白酒</text><text x="190" y="45" text-anchor="middle" fill="#30D158" font-size="12" font-weight="500">+0.76%</text></g><g><rect x="256" y="3" width="121" height="61" rx="8" fill="#FF453A" fill-opacity="0.10"/><text x="317" y="29" text-anchor="middle" fill="#FF453A" font-size="13" font-weight="600">银行</text><text x="317" y="45" text-anchor="middle" fill="#FF453A" font-size="12" font-weight="500">-0.79%</text></g><g><rect x="3" y="70" width="121" height="61" rx="8" fill="#FF453A" fill-opacity="0.11"/><text x="63" y="96" text-anchor="middle" fill="#FF453A" font-size="13" font-weight="600">券商</text><text x="63" y="112" text-anchor="middle" fill="#FF453A" font-size="12" font-weight="500">-1.17%</text></g><g><rect x="130" y="70" width="121" height="61" rx="8" fill="#FF453A" fill-opacity="0.11"/><text x="190" y="96" text-anchor="middle" fill="#FF453A" font-size="13" font-weight="600">新能源</text><text x="190" y="112" text-anchor="middle" fill="#FF453A" font-size="12" font-weight="500">-1.40%</text></g><g><rect x="256" y="70" width="121" height="61" rx="8" fill="#FF453A" fill-opacity="0.21"/><text x="317" y="96" text-anchor="middle" fill="#FF453A" font-size="13" font-weight="600">创业板</text><text x="317" y="112" text-anchor="middle" fill="#FF453A" font-size="12" font-weight="500">-6.04%</text></g><g><rect x="3" y="136" width="121" height="61" rx="8" fill="#FF453A" fill-opacity="0.23"/><text x="63" y="163" text-anchor="middle" fill="#FF453A" font-size="13" font-weight="600">科创</text><text x="63" y="179" text-anchor="middle" fill="#FF453A" font-size="12" font-weight="500">-6.73%</text></g><g><rect x="130" y="136" width="121" height="61" rx="8" fill="#FF453A" fill-opacity="0.25"/><text x="190" y="163" text-anchor="middle" fill="#FF453A" font-size="13" font-weight="600">半导体</text><text x="190" y="179" text-anchor="middle" fill="#FF453A" font-size="12" font-weight="500">-7.69%</text></g></svg>
+</div>
+
+<div class="card animate-in animate-delay-2">
+<div class="card-title">宽基ETF</div>
+<table class="data-table">
+<tr><th>ETF</th><th class="cell-right">净值</th><th class="cell-right">涨跌</th><th class="cell-right">成交额</th></tr>
+<tr><td>沪深300ETF华泰柏瑞</td><td class="cell-right">4.654</td><td class="cell-right change-negative">-2.78%</td><td class="cell-right" style="color:var(--label-secondary)">71.5亿</td></tr><tr><td>上证50ETF华夏</td><td class="cell-right">2.999</td><td class="cell-right change-negative">-1.58%</td><td class="cell-right" style="color:var(--label-secondary)">17.9亿</td></tr><tr><td>中证500ETF南方</td><td class="cell-right">7.804</td><td class="cell-right change-negative">-4.65%</td><td class="cell-right" style="color:var(--label-secondary)">38.1亿</td></tr><tr><td>中证1000ETF南方</td><td class="cell-right">3.048</td><td class="cell-right change-negative">-5.14%</td><td class="cell-right" style="color:var(--label-secondary)">55.6亿</td></tr><tr><td>创业板ETF易方达</td><td class="cell-right">3.498</td><td class="cell-right change-negative">-6.04%</td><td class="cell-right" style="color:var(--label-secondary)">106.1亿</td></tr><tr><td>半导体ETF国联安</td><td class="cell-right">1.045</td><td class="cell-right change-negative">-7.69%</td><td class="cell-right" style="color:var(--label-secondary)">22.9亿</td></tr><tr><td>券商ETF华宝</td><td class="cell-right">0.509</td><td class="cell-right change-negative">-1.17%</td><td class="cell-right" style="color:var(--label-secondary)">10.0亿</td></tr><tr><td>红利ETF华泰柏瑞</td><td class="cell-right">3.360</td><td class="cell-right change-positive">+0.60%</td><td class="cell-right" style="color:var(--label-secondary)">6.8亿</td></tr><tr><td>黄金ETF华安</td><td class="cell-right">8.974</td><td class="cell-right change-negative">-1.15%</td><td class="cell-right" style="color:var(--label-secondary)">35.9亿</td></tr><tr><td>科创50ETF华夏</td><td class="cell-right">1.761</td><td class="cell-right change-negative">-6.73%</td><td class="cell-right" style="color:var(--label-secondary)">108.9亿</td></tr>
+</table>
+</div>
+
+<div class="card animate-in animate-delay-2">
+<div class="card-title">情绪量化</div>
+<div style="display:flex; justify-content:space-between; margin-bottom:12px;">
+<div style="text-align:center; flex:1;">
+<div style="font-size:13px; color:var(--label-secondary);">赚钱效应</div>
+<div style="font-size:24px; font-weight:700; color:var(--system-orange);">32%</div>
+</div>
+<div style="text-align:center; flex:1;">
+<div style="font-size:13px; color:var(--label-secondary);">涨跌比</div>
+<div style="font-size:24px; font-weight:700; color:var(--system-red);">1:2.4</div>
+</div>
+<div style="text-align:center; flex:1;">
+<div style="font-size:13px; color:var(--label-secondary);">恐慌贪婪</div>
+<div style="font-size:24px; font-weight:700; color:var(--system-blue);">1</div>
+</div>
+</div>
+<div class="gauge-container"><svg viewBox="0 0 200 110" style="width:180px;"><path d="M 20 100 A 80 80 0 0 1 180 100" fill="none" stroke="#2C2C2E" stroke-width="12" stroke-linecap="round"/><path d="M 20 100 A 80 80 0 0 1 100 20" fill="none" stroke="#FF453A" stroke-width="12" stroke-linecap="round" stroke-dasharray="126" stroke-dashoffset="0"/><path d="M 100 20 A 80 80 0 0 1 180 100" fill="none" stroke="#30D158" stroke-width="12" stroke-linecap="round" stroke-dasharray="126" stroke-dashoffset="0"/><circle cx="100" cy="100" r="6" fill="#FFD60A"/><line x1="100" y1="100" x2="145" y2="70" stroke="#FFD60A" stroke-width="3" stroke-linecap="round"/><text x="100" y="125" text-anchor="middle" fill="#8E8E93" font-size="11">恐慌</text></svg></div>
+</div>
+
+<div class="card animate-in animate-delay-2">
+<div class="card-title">关键异常信号</div>
+<div class="strategy-item"><div class="strategy-dot" style="background:var(--system-red);"></div><div class="strategy-text"><strong>指数破位</strong>：沪指大跌2.40%，短期均线失守，技术形态走坏。</div></div><div class="strategy-item"><div class="strategy-dot" style="background:var(--system-orange);"></div><div class="strategy-text"><strong>板块分化</strong>：高股息防御板块逆势走强，成长股承压，市场风格切换明显。</div></div>
+</div>
+
+<div class="card animate-in animate-delay-3">
+<div class="card-title">明日策略</div>
+<div style="margin-bottom:12px;"><span class="tag tag-red">谨慎</span></div>
+<table class="data-table" style="font-size:14px; margin-bottom:12px;">
+<tr><td style="color:var(--label-secondary); border:none; padding:6px 0;">支撑</td>
+<td style="text-align:right; border:none; padding:6px 0; font-weight:600;">2,865 / 2,840</td></tr>
+<tr><td style="color:var(--label-secondary); border:none; padding:6px 0;">压力</td>
+<td style="text-align:right; border:none; padding:6px 0; font-weight:600;">2,915 / 2,945</td></tr>
+</table>
+<div style="font-size:15px; font-weight:600; margin:12px 0 8px;">板块配置</div>
+<div class="strategy-item"><div class="strategy-dot" style="background:var(--system-green);"></div><div class="strategy-text"><strong>主攻</strong>：高股息防御（银行、电力、煤炭）+ 黄金ETF避险</div></div><div class="strategy-item"><div class="strategy-dot" style="background:var(--system-blue);"></div><div class="strategy-text"><strong>防御</strong>：国债逆回购、货币基金、红利ETF</div></div><div class="strategy-item"><div class="strategy-dot" style="background:var(--system-red);"></div><div class="strategy-text"><strong>回避</strong>：券商、半导体、新能源、地产链</div></div>
+<div style="font-size:15px; font-weight:600; margin:16px 0 8px;">仓位纪律</div>
+<div class="strategy-text" style="margin-bottom:8px;">
+总仓位控制在 <strong>20%-30%</strong>；开仓条件：沪指放量站稳2,915点且涨跌比修复至1:1.2以上；止损信号：跌破2,840点或个股亏损超-5%。
+</div>
+</div>
+
+<div class="card animate-in animate-delay-3">
+<div class="card-title">观察清单</div>
+<table class="data-table">
+<tr><th>标的</th><th class="cell-right">逻辑</th><th class="cell-right">观察要点</th></tr>
+<tr><td><strong>农业银行</strong></td><td class="cell-right" style="color:var(--system-blue)">高股息防御</td><td class="cell-right" style="color:var(--label-secondary)">5日线支撑</td></tr><tr><td><strong>长江电力</strong></td><td class="cell-right" style="color:var(--system-blue)">避险核心</td><td class="cell-right" style="color:var(--label-secondary)">量能配合</td></tr><tr><td><strong>招商银行</strong></td><td class="cell-right" style="color:var(--system-blue)">银行龙头</td><td class="cell-right" style="color:var(--label-secondary)">突破前高</td></tr>
+</table>
+</div>
+
+<div class="safe-bottom"></div>
+</body>
+</html>

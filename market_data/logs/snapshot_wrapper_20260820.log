@@ -1,0 +1,283 @@
+2026-08-20 05:12:10,408 [INFO] ============================================================
+2026-08-20 05:12:10,408 [INFO] A股盘中快照采集器启动
+2026-08-20 05:12:10,408 [INFO] 北京时间: 2026-08-20 13:12:10
+2026-08-20 05:12:10,408 [INFO] 日志文件: /mnt/agents/output/market_data/logs/snapshot_wrapper_20260820.log
+2026-08-20 05:12:10,409 [INFO] ============================================================
+2026-08-20 05:12:10,409 [INFO] 等待下一次快照: 13:15 (约 2.8 分钟后)
+2026-08-20 05:15:00,001 [INFO] >>> [13:15:00] 执行盘中快照采集
+2026-08-20 05:15:29,715 [INFO] [STDOUT]
+[CLI] 手动触发一次采集...
+
+======================================================================
+[Snapshot] 20260820_0515 开始采集全市场快照
+======================================================================
+[Snapshot] 采集核心指数...
+  → 指数: 9 个
+[Snapshot] 采集重点ETF...
+  → ETF: 9 只
+[Snapshot] 采集板块指数...
+  → 板块: 36 个
+[Snapshot] 扫描全市场个股 (8999 只)...
+  → 个股: 4938 只
+[Snapshot] 数据实际时间: 13:15 (从API time字段提取)
+
+[Snapshot] 采集完成: 4992 条数据
+[Snapshot] Parquet已保存: /mnt/agents/output/market_data/2026/08/20/snapshots/snapshot_1315.parquet
+[Snapshot] 检测异常信号...
+[AlertDetector] 异常信号已保存: /mnt/agents/output/market_data/2026/08/20/snapshots/alerts_1315.json
+
+[Snapshot] ⚠️ 检测到 3 个异常信号:
+【异常信号检测】13:15
+  高优先级: 1 条
+  中优先级: 2 条
+  低优先级: 0 条
+  ⚠️ 高优先级信号:
+    - [stock] 20cm涨停激增：23 只
+
+2026-08-20 05:15:29,715 [WARNING] [STDERR]
+/mnt/agents/output/market_analyzer/modules/alert_detector.py:184: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  indices = df[df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False)]
+/mnt/agents/output/market_analyzer/modules/alert_detector.py:185: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  stocks = df[~df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False) |
+
+2026-08-20 05:15:29,715 [INFO] [13:15:00] 快照采集成功 (returncode=0)
+2026-08-20 05:15:29,716 [INFO] 等待下一次快照: 13:30 (约 14.5 分钟后)
+2026-08-20 05:30:00,000 [INFO] >>> [13:30:00] 执行盘中快照采集
+2026-08-20 05:30:01,282 [WARNING] [STDERR]
+Traceback (most recent call last):
+  File "/mnt/agents/output/intraday_snapshot_scheduler.py", line 40, in <module>
+    from market_analyzer.data.a_stock_data_apis import TencentQuoteAPI
+  File "/mnt/agents/output/market_analyzer/data/__init__.py", line 3, in <module>
+    from .a_stock_data_apis import (
+  File "/mnt/agents/output/market_analyzer/data/a_stock_data_apis.py", line 71, in <module>
+    from market_analyzer.data import tencent_field_map
+ImportError: cannot import name 'tencent_field_map' from partially initialized module 'market_analyzer.data' (most likely due to a circular import) (/mnt/agents/output/market_analyzer/data/__init__.py)
+
+2026-08-20 05:30:01,283 [ERROR] [13:30:00] 快照采集失败，返回码: 1
+2026-08-20 05:30:01,284 [INFO] 等待下一次快照: 13:45 (约 15.0 分钟后)
+2026-08-20 05:45:00,000 [INFO] >>> [13:45:00] 执行盘中快照采集
+2026-08-20 05:45:28,191 [INFO] [STDOUT]
+[CLI] 手动触发一次采集...
+
+======================================================================
+[Snapshot] 20260820_0545 开始采集全市场快照
+======================================================================
+[Snapshot] 采集核心指数...
+  → 指数: 9 个
+[Snapshot] 采集重点ETF...
+  → ETF: 9 只
+[Snapshot] 采集板块指数...
+  → 板块: 36 个
+[Snapshot] 扫描全市场个股 (8999 只)...
+  → 个股: 4938 只
+[Snapshot] 数据实际时间: 13:45 (从API time字段提取)
+
+[Snapshot] 采集完成: 4992 条数据
+[Snapshot] Parquet已保存: /mnt/agents/output/market_data/2026/08/20/snapshots/snapshot_1345.parquet
+[Snapshot] 检测异常信号...
+[AlertDetector] 异常信号已保存: /mnt/agents/output/market_data/2026/08/20/snapshots/alerts_1345.json
+
+[Snapshot] ⚠️ 检测到 2 个异常信号:
+【异常信号检测】13:45
+  高优先级: 1 条
+  中优先级: 1 条
+  低优先级: 0 条
+  ⚠️ 高优先级信号:
+    - [stock] 20cm涨停激增：21 只
+
+2026-08-20 05:45:28,192 [WARNING] [STDERR]
+/mnt/agents/output/market_analyzer/modules/alert_detector.py:184: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  indices = df[df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False)]
+/mnt/agents/output/market_analyzer/modules/alert_detector.py:185: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  stocks = df[~df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False) |
+
+2026-08-20 05:45:28,193 [INFO] [13:45:00] 快照采集成功 (returncode=0)
+2026-08-20 05:45:28,193 [INFO] 等待下一次快照: 14:00 (约 14.5 分钟后)
+2026-08-20 06:00:00,000 [INFO] >>> [14:00:00] 执行盘中快照采集
+2026-08-20 06:00:29,396 [INFO] [STDOUT]
+[CLI] 手动触发一次采集...
+
+======================================================================
+[Snapshot] 20260820_0600 开始采集全市场快照
+======================================================================
+[Snapshot] 采集核心指数...
+  → 指数: 9 个
+[Snapshot] 采集重点ETF...
+  → ETF: 9 只
+[Snapshot] 采集板块指数...
+  → 板块: 36 个
+[Snapshot] 扫描全市场个股 (8999 只)...
+  → 个股: 4938 只
+[Snapshot] 数据实际时间: 14:00 (从API time字段提取)
+
+[Snapshot] 采集完成: 4992 条数据
+[Snapshot] Parquet已保存: /mnt/agents/output/market_data/2026/08/20/snapshots/snapshot_1400.parquet
+[Snapshot] 检测异常信号...
+[AlertDetector] 异常信号已保存: /mnt/agents/output/market_data/2026/08/20/snapshots/alerts_1400.json
+
+[Snapshot] ⚠️ 检测到 3 个异常信号:
+【异常信号检测】14:00
+  高优先级: 1 条
+  中优先级: 2 条
+  低优先级: 0 条
+  ⚠️ 高优先级信号:
+    - [stock] 20cm涨停激增：20 只
+
+2026-08-20 06:00:29,396 [WARNING] [STDERR]
+/mnt/agents/output/market_analyzer/modules/alert_detector.py:184: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  indices = df[df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False)]
+/mnt/agents/output/market_analyzer/modules/alert_detector.py:185: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  stocks = df[~df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False) |
+
+2026-08-20 06:00:29,397 [INFO] [14:00:00] 快照采集成功 (returncode=0)
+2026-08-20 06:00:29,397 [INFO] 等待下一次快照: 14:15 (约 14.5 分钟后)
+2026-08-20 06:15:00,000 [INFO] >>> [14:15:00] 执行盘中快照采集
+2026-08-20 06:15:20,801 [INFO] [STDOUT]
+[CLI] 手动触发一次采集...
+
+======================================================================
+[Snapshot] 20260820_0615 开始采集全市场快照
+======================================================================
+[Snapshot] 采集核心指数...
+  → 指数: 9 个
+[Snapshot] 采集重点ETF...
+  → ETF: 9 只
+[Snapshot] 采集板块指数...
+  → 板块: 36 个
+[Snapshot] 扫描全市场个股 (8999 只)...
+  → 个股: 4938 只
+[Snapshot] 数据实际时间: 14:15 (从API time字段提取)
+
+[Snapshot] 采集完成: 4992 条数据
+[Snapshot] Parquet已保存: /mnt/agents/output/market_data/2026/08/20/snapshots/snapshot_1415.parquet
+[Snapshot] 检测异常信号...
+[AlertDetector] 异常信号已保存: /mnt/agents/output/market_data/2026/08/20/snapshots/alerts_1415.json
+
+[Snapshot] ⚠️ 检测到 3 个异常信号:
+【异常信号检测】14:15
+  高优先级: 1 条
+  中优先级: 2 条
+  低优先级: 0 条
+  ⚠️ 高优先级信号:
+    - [stock] 20cm涨停激增：20 只
+
+2026-08-20 06:15:20,801 [WARNING] [STDERR]
+/mnt/agents/output/market_analyzer/modules/alert_detector.py:184: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  indices = df[df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False)]
+/mnt/agents/output/market_analyzer/modules/alert_detector.py:185: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  stocks = df[~df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False) |
+
+2026-08-20 06:15:20,802 [INFO] [14:15:00] 快照采集成功 (returncode=0)
+2026-08-20 06:15:20,802 [INFO] 等待下一次快照: 14:30 (约 14.7 分钟后)
+2026-08-20 06:30:00,000 [INFO] >>> [14:30:00] 执行盘中快照采集
+2026-08-20 06:30:31,434 [INFO] [STDOUT]
+[CLI] 手动触发一次采集...
+
+======================================================================
+[Snapshot] 20260820_0630 开始采集全市场快照
+======================================================================
+[Snapshot] 采集核心指数...
+  → 指数: 9 个
+[Snapshot] 采集重点ETF...
+  → ETF: 9 只
+[Snapshot] 采集板块指数...
+  → 板块: 36 个
+[Snapshot] 扫描全市场个股 (8999 只)...
+  → 个股: 4938 只
+[Snapshot] 数据实际时间: 14:30 (从API time字段提取)
+
+[Snapshot] 采集完成: 4992 条数据
+[Snapshot] Parquet已保存: /mnt/agents/output/market_data/2026/08/20/snapshots/snapshot_1430.parquet
+[Snapshot] 检测异常信号...
+[AlertDetector] 异常信号已保存: /mnt/agents/output/market_data/2026/08/20/snapshots/alerts_1430.json
+
+[Snapshot] ⚠️ 检测到 3 个异常信号:
+【异常信号检测】14:30
+  高优先级: 1 条
+  中优先级: 2 条
+  低优先级: 0 条
+  ⚠️ 高优先级信号:
+    - [stock] 20cm涨停激增：20 只
+
+2026-08-20 06:30:31,434 [WARNING] [STDERR]
+/mnt/agents/output/market_analyzer/modules/alert_detector.py:184: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  indices = df[df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False)]
+/mnt/agents/output/market_analyzer/modules/alert_detector.py:185: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  stocks = df[~df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False) |
+
+2026-08-20 06:30:31,434 [INFO] [14:30:00] 快照采集成功 (returncode=0)
+2026-08-20 06:30:31,435 [INFO] 等待下一次快照: 14:45 (约 14.5 分钟后)
+2026-08-20 06:45:00,000 [INFO] >>> [14:45:00] 执行盘中快照采集
+2026-08-20 06:45:29,941 [INFO] [STDOUT]
+[CLI] 手动触发一次采集...
+
+======================================================================
+[Snapshot] 20260820_0645 开始采集全市场快照
+======================================================================
+[Snapshot] 采集核心指数...
+  → 指数: 9 个
+[Snapshot] 采集重点ETF...
+  → ETF: 9 只
+[Snapshot] 采集板块指数...
+  → 板块: 36 个
+[Snapshot] 扫描全市场个股 (8999 只)...
+  → 个股: 4938 只
+[Snapshot] 数据实际时间: 14:45 (从API time字段提取)
+
+[Snapshot] 采集完成: 4992 条数据
+[Snapshot] Parquet已保存: /mnt/agents/output/market_data/2026/08/20/snapshots/snapshot_1445.parquet
+[Snapshot] 检测异常信号...
+[AlertDetector] 异常信号已保存: /mnt/agents/output/market_data/2026/08/20/snapshots/alerts_1445.json
+
+[Snapshot] ⚠️ 检测到 3 个异常信号:
+【异常信号检测】14:45
+  高优先级: 0 条
+  中优先级: 3 条
+  低优先级: 0 条
+
+2026-08-20 06:45:29,942 [WARNING] [STDERR]
+/mnt/agents/output/market_analyzer/modules/alert_detector.py:184: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  indices = df[df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False)]
+/mnt/agents/output/market_analyzer/modules/alert_detector.py:185: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  stocks = df[~df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False) |
+
+2026-08-20 06:45:29,943 [INFO] [14:45:00] 快照采集成功 (returncode=0)
+2026-08-20 06:45:29,943 [INFO] 等待下一次快照: 15:00 (约 14.5 分钟后)
+2026-08-20 07:00:00,000 [INFO] >>> [15:00:00] 执行盘中快照采集
+2026-08-20 07:00:32,266 [INFO] [STDOUT]
+[CLI] 手动触发一次采集...
+
+======================================================================
+[Snapshot] 20260820_0700 开始采集全市场快照
+======================================================================
+[Snapshot] 采集核心指数...
+  → 指数: 9 个
+[Snapshot] 采集重点ETF...
+  → ETF: 9 只
+[Snapshot] 采集板块指数...
+  → 板块: 36 个
+[Snapshot] 扫描全市场个股 (8999 只)...
+  → 个股: 4938 只
+[Snapshot] 数据实际时间: 15:00 (从API time字段提取)
+
+[Snapshot] 采集完成: 4992 条数据
+[Snapshot] Parquet已保存: /mnt/agents/output/market_data/2026/08/20/snapshots/snapshot_1500.parquet
+[Snapshot] 检测异常信号...
+[AlertDetector] 异常信号已保存: /mnt/agents/output/market_data/2026/08/20/snapshots/alerts_1500.json
+
+[Snapshot] ⚠️ 检测到 3 个异常信号:
+【异常信号检测】15:00
+  高优先级: 0 条
+  中优先级: 3 条
+  低优先级: 0 条
+
+2026-08-20 07:00:32,266 [WARNING] [STDERR]
+/mnt/agents/output/market_analyzer/modules/alert_detector.py:184: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  indices = df[df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False)]
+/mnt/agents/output/market_analyzer/modules/alert_detector.py:185: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  stocks = df[~df['code'].str.contains(r'^(sh|sz|bj)\d{6}$', na=False) |
+
+2026-08-20 07:00:32,266 [INFO] [15:00:00] 快照采集成功 (returncode=0)
+2026-08-20 07:00:32,267 [INFO] ============================================================
+2026-08-20 07:00:32,267 [INFO] 今日盘中快照采集全部完成，退出
+2026-08-20 07:00:32,267 [INFO] ============================================================

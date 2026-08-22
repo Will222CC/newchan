@@ -1,0 +1,5453 @@
+{
+  "trade_date": "20260821",
+  "snapshot_time": "11:57:25",
+  "total_records": 5915,
+  "stocks": 5557,
+  "indexes": 65,
+  "funds": 61,
+  "bonds": 0,
+  "global": 114,
+  "commodity": 4,
+  "others": 114,
+  "up_count": 2504,
+  "down_count": 2848,
+  "flat_count": 205,
+  "limit_up": 53,
+  "limit_up_by_board": {
+    "主板": 44,
+    "创业板": 5,
+    "科创板": 4
+  },
+  "limit_down": 14,
+  "limit_down_by_board": {
+    "主板": 13,
+    "创业板": 1
+  },
+  "avg_change_pct": -0.076,
+  "median_change_pct": -0.1,
+  "std_change_pct": 2.825,
+  "total_amount_yi": 18923.69,
+  "index_changes": {
+    "上证指数": 0.04,
+    "深证成指": 0.87,
+    "创业板指": 1.43,
+    "科创50": 0.04,
+    "北证50": -0.57,
+    "上证50": 0.07,
+    "沪深300": 0.57,
+    "中证500": 0.05,
+    "中证1000": 0.16,
+    "上证180": -0.0,
+    "中小板指": 0.68,
+    "创业板50": 1.87,
+    "上证380": -0.11,
+    "新综指": 0.04,
+    "上证全指": 0.05,
+    "上证流通": 0.04,
+    "深证300": 0.98,
+    "中小300": 0.72,
+    "深证200": 0.27,
+    "深证700": 0.27,
+    "深证1000": 0.78,
+    "A股指数": 0.04,
+    "深证A指": 0.49,
+    "超大盘": -0.13,
+    "上证中盘": 0.11,
+    "上证小盘": -0.05,
+    "上证中小": 0.03,
+    "红利指数": 0.12,
+    "中证红利": -0.1,
+    "央企红利": -0.09,
+    "中证能源": 0.69,
+    "800材料": 1.61,
+    "800工业": 0.57,
+    "800可选": -0.54,
+    "中证消费": -1.6,
+    "中证医药": -3.4,
+    "中证金融": 0.07,
+    "中证信息": 0.99,
+    "800通信": 1.37,
+    "800公用": -0.77,
+    "食品饮料": -1.32,
+    "医药生物": -3.61,
+    "细分有色": 2.68,
+    "细分机械": 0.84,
+    "细分化工": 0.52,
+    "细分医药": -3.82,
+    "细分地产": 0.0,
+    "兴证海西": 0.0,
+    "细分金融": 0.0,
+    "有色金属": 2.9,
+    "煤炭指数": 0.98,
+    "医药100": -3.77,
+    "全指医药": -3.5,
+    "全指金融": 0.06,
+    "全指信息": 1.06,
+    "全指通信": 1.37,
+    "全指公用": -0.67,
+    "领先行业": 0.0,
+    "大消费": 0.0,
+    "中证TMT": 0.71,
+    "两岸三地": 0.0,
+    "国证钢铁": 0.18,
+    "生物医药": -4.32,
+    "TMT50": 1.6,
+    "国企改革": 0.28
+  },
+  "global_changes": {
+    "道琼斯": -1.32,
+    "纳斯达克": -1.0,
+    "标普500": -0.87,
+    "恒生指数": 1.21,
+    "恒生科技指数": 1.4,
+    "苹果": -1.75,
+    "微软": -0.47,
+    "谷歌-A": -1.17,
+    "亚马逊": -2.16,
+    "英伟达": -0.33,
+    "Meta": -0.04,
+    "特斯拉": -1.71,
+    "台积电": 0.95,
+    "博通": 0.43,
+    "AMD": 0.65,
+    "高通": -0.72,
+    "英特尔": -0.72,
+    "美光科技": 3.97,
+    "迈威尔科技": 5.79,
+    "西部数据": 1.51,
+    "ASML": -0.08,
+    "应用材料": 0.12,
+    "泛林集团": 1.09,
+    "KLA": -0.75,
+    "德州仪器": -0.69,
+    "Lumentum": 6.24,
+    "Coherent": 0.89,
+    "Fabrinet": -2.13,
+    "Arista": -1.45,
+    "Ciena": -1.75,
+    "康宁": -0.66,
+    "费城半导体ETF": 0.52,
+    "甲骨文": -1.21,
+    "Palantir": -0.7,
+    "Salesforce": -0.32,
+    "ServiceNow": 2.0,
+    "Snowflake": -1.14,
+    "Adobe": -0.09,
+    "MongoDB": -4.58,
+    "CrowdStrike": -5.6,
+    "摩根大通": -1.6,
+    "高盛": -1.93,
+    "美国银行": -2.07,
+    "维萨": 0.05,
+    "万事达": 0.02,
+    "埃克森美孚": 0.84,
+    "雪佛龙": 0.0,
+    "康菲石油": 3.3,
+    "斯伦贝谢": 0.0,
+    "沃尔玛": -9.15,
+    "可口可乐": 0.17,
+    "宝洁": -0.98,
+    "家得宝": -2.85,
+    "麦当劳": 0.63,
+    "开市客": -2.45,
+    "强生": -2.21,
+    "礼来": -2.81,
+    "诺和诺德": -0.73,
+    "辉瑞": -1.59,
+    "默克": -2.11,
+    "艾伯维": -1.56,
+    "波音": -3.2,
+    "卡特彼勒": -0.09,
+    "洛克希德马丁": -3.0,
+    "奈飞": -0.1,
+    "Uber": 0.65,
+    "迪士尼": 0.36,
+    "思科": -0.87,
+    "应用光电": 5.66,
+    "安森美": -2.44,
+    "微芯科技": -1.65,
+    "格芯": -2.57,
+    "日月光": 2.38,
+    "联电": -0.66,
+    "腾讯控股": 1.24,
+    "阿里巴巴-W": -2.54,
+    "美团-W": -0.99,
+    "小米集团-W": 4.54,
+    "快手-W": 2.32,
+    "京东集团-SW": 0.61,
+    "网易-S": 4.45,
+    "百度集团-SW": 1.14,
+    "中芯国际": 0.55,
+    "华虹半导体": 2.59,
+    "上海复旦": 1.44,
+    "长飞光纤光缆": 5.5,
+    "中兴通讯": 0.25,
+    "比亚迪股份": 1.47,
+    "吉利汽车": 1.13,
+    "小鹏汽车-W": 0.59,
+    "蔚来-SW": -1.87,
+    "理想汽车-W": 1.29,
+    "长城汽车": -0.24,
+    "汇丰控股": 1.62,
+    "友邦保险": 3.3,
+    "港交所": 0.77,
+    "建设银行": 0.49,
+    "中国平安": 3.88,
+    "中国海洋石油": 2.11,
+    "中国石油股份": 1.0,
+    "中国神华": 1.31,
+    "紫金矿业": 4.9,
+    "泡泡玛特": -3.06,
+    "安踏体育": -1.07,
+    "李宁": -1.45,
+    "药明康德": -0.39,
+    "药明生物": 2.74,
+    "哔哩哔哩-W": 2.46,
+    "联想集团": 0.2,
+    "金蝶国际": -0.72,
+    "商汤-W": 2.02,
+    "零跑汽车": 2.15,
+    "百济神州": 0.09,
+    "农夫山泉": 0.71
+  },
+  "commodity_changes": {
+    "纽约黄金": 4654.4,
+    "纽约白银": 70.65,
+    "纽约原油": 86.87,
+    "伦敦金": 4597.96
+  },
+  "block_perf_top50": [
+    {
+      "name": "5G概念",
+      "amount_yi": 3783.24,
+      "change_pct": 1.08,
+      "up_count": 257,
+      "down_count": 132,
+      "member_count": 400,
+      "active_members": 400,
+      "limit_up_count": 8
+    },
+    {
+      "name": "CPO概念",
+      "amount_yi": 3642.62,
+      "change_pct": 1.46,
+      "up_count": 151,
+      "down_count": 51,
+      "member_count": 203,
+      "active_members": 203,
+      "limit_up_count": 7
+    },
+    {
+      "name": "芯片",
+      "amount_yi": 3353.59,
+      "change_pct": 0.82,
+      "up_count": 245,
+      "down_count": 144,
+      "member_count": 400,
+      "active_members": 400,
+      "limit_up_count": 7
+    },
+    {
+      "name": "数据中心",
+      "amount_yi": 2980.21,
+      "change_pct": 0.71,
+      "up_count": 242,
+      "down_count": 147,
+      "member_count": 400,
+      "active_members": 400,
+      "limit_up_count": 5
+    },
+    {
+      "name": "汽车电子",
+      "amount_yi": 2883.81,
+      "change_pct": 0.86,
+      "up_count": 246,
+      "down_count": 144,
+      "member_count": 400,
+      "active_members": 400,
+      "limit_up_count": 7
+    },
+    {
+      "name": "光通信",
+      "amount_yi": 2704.15,
+      "change_pct": 0.96,
+      "up_count": 96,
+      "down_count": 55,
+      "member_count": 152,
+      "active_members": 152,
+      "limit_up_count": 3
+    },
+    {
+      "name": "存储芯片",
+      "amount_yi": 2574.89,
+      "change_pct": 0.61,
+      "up_count": 129,
+      "down_count": 70,
+      "member_count": 201,
+      "active_members": 201,
+      "limit_up_count": 1
+    },
+    {
+      "name": "含H股",
+      "amount_yi": 2534.38,
+      "change_pct": -0.28,
+      "up_count": 80,
+      "down_count": 112,
+      "member_count": 202,
+      "active_members": 202,
+      "limit_up_count": 1
+    },
+    {
+      "name": "东数西算",
+      "amount_yi": 2337.45,
+      "change_pct": 0.51,
+      "up_count": 214,
+      "down_count": 171,
+      "member_count": 400,
+      "active_members": 400,
+      "limit_up_count": 5
+    },
+    {
+      "name": "消费电子",
+      "amount_yi": 2303.39,
+      "change_pct": 1.18,
+      "up_count": 275,
+      "down_count": 113,
+      "member_count": 400,
+      "active_members": 400,
+      "limit_up_count": 11
+    },
+    {
+      "name": "先进封装",
+      "amount_yi": 2268.81,
+      "change_pct": 0.63,
+      "up_count": 121,
+      "down_count": 77,
+      "member_count": 201,
+      "active_members": 201,
+      "limit_up_count": 3
+    },
+    {
+      "name": "小米概念",
+      "amount_yi": 2208.86,
+      "change_pct": 0.73,
+      "up_count": 189,
+      "down_count": 133,
+      "member_count": 341,
+      "active_members": 340,
+      "limit_up_count": 5
+    },
+    {
+      "name": "通达信88",
+      "amount_yi": 2119.88,
+      "change_pct": 0.29,
+      "up_count": 42,
+      "down_count": 46,
+      "member_count": 88,
+      "active_members": 88,
+      "limit_up_count": 0
+    },
+    {
+      "name": "锂电池",
+      "amount_yi": 2012.46,
+      "change_pct": 1.13,
+      "up_count": 271,
+      "down_count": 118,
+      "member_count": 400,
+      "active_members": 400,
+      "limit_up_count": 6
+    },
+    {
+      "name": "商业航天",
+      "amount_yi": 1993.08,
+      "change_pct": 0.75,
+      "up_count": 255,
+      "down_count": 131,
+      "member_count": 400,
+      "active_members": 399,
+      "limit_up_count": 6
+    },
+    {
+      "name": "液冷服务",
+      "amount_yi": 1975.51,
+      "change_pct": 1.24,
+      "up_count": 156,
+      "down_count": 66,
+      "member_count": 227,
+      "active_members": 227,
+      "limit_up_count": 5
+    },
+    {
+      "name": "无人驾驶",
+      "amount_yi": 1974.31,
+      "change_pct": 0.22,
+      "up_count": 193,
+      "down_count": 197,
+      "member_count": 400,
+      "active_members": 400,
+      "limit_up_count": 1
+    },
+    {
+      "name": "PCB概念",
+      "amount_yi": 1923.76,
+      "change_pct": 1.22,
+      "up_count": 154,
+      "down_count": 77,
+      "member_count": 233,
+      "active_members": 233,
+      "limit_up_count": 4
+    },
+    {
+      "name": "人形机器",
+      "amount_yi": 1910.59,
+      "change_pct": 0.83,
+      "up_count": 252,
+      "down_count": 134,
+      "member_count": 400,
+      "active_members": 399,
+      "limit_up_count": 5
+    },
+    {
+      "name": "储能",
+      "amount_yi": 1899.17,
+      "change_pct": 0.95,
+      "up_count": 256,
+      "down_count": 132,
+      "member_count": 400,
+      "active_members": 400,
+      "limit_up_count": 8
+    },
+    {
+      "name": "新能源车",
+      "amount_yi": 1889.28,
+      "change_pct": 0.97,
+      "up_count": 254,
+      "down_count": 131,
+      "member_count": 400,
+      "active_members": 400,
+      "limit_up_count": 9
+    },
+    {
+      "name": "光伏",
+      "amount_yi": 1808.79,
+      "change_pct": 0.91,
+      "up_count": 254,
+      "down_count": 128,
+      "member_count": 400,
+      "active_members": 400,
+      "limit_up_count": 7
+    },
+    {
+      "name": "阿里概念",
+      "amount_yi": 1774.63,
+      "change_pct": -0.13,
+      "up_count": 138,
+      "down_count": 199,
+      "member_count": 349,
+      "active_members": 349,
+      "limit_up_count": 2
+    },
+    {
+      "name": "创投概念",
+      "amount_yi": 1739.88,
+      "change_pct": -0.01,
+      "up_count": 169,
+      "down_count": 217,
+      "member_count": 400,
+      "active_members": 400,
+      "limit_up_count": 3
+    },
+    {
+      "name": "新材料",
+      "amount_yi": 1709.86,
+      "change_pct": 0.73,
+      "up_count": 255,
+      "down_count": 130,
+      "member_count": 395,
+      "active_members": 395,
+      "limit_up_count": 7
+    },
+    {
+      "name": "固态电池",
+      "amount_yi": 1699.44,
+      "change_pct": 1.21,
+      "up_count": 207,
+      "down_count": 85,
+      "member_count": 295,
+      "active_members": 295,
+      "limit_up_count": 5
+    },
+    {
+      "name": "物联网",
+      "amount_yi": 1676.56,
+      "change_pct": 0.32,
+      "up_count": 202,
+      "down_count": 180,
+      "member_count": 400,
+      "active_members": 400,
+      "limit_up_count": 3
+    },
+    {
+      "name": "智能穿戴",
+      "amount_yi": 1661.07,
+      "change_pct": 0.58,
+      "up_count": 144,
+      "down_count": 103,
+      "member_count": 255,
+      "active_members": 254,
+      "limit_up_count": 7
+    },
+    {
+      "name": "智能机器",
+      "amount_yi": 1633.36,
+      "change_pct": 0.69,
+      "up_count": 226,
+      "down_count": 159,
+      "member_count": 400,
+      "active_members": 400,
+      "limit_up_count": 6
+    },
+    {
+      "name": "工业互联",
+      "amount_yi": 1617.96,
+      "change_pct": 0.31,
+      "up_count": 184,
+      "down_count": 173,
+      "member_count": 376,
+      "active_members": 376,
+      "limit_up_count": 8
+    },
+    {
+      "name": "国防军工",
+      "amount_yi": 1586.71,
+      "change_pct": 0.9,
+      "up_count": 255,
+      "down_count": 131,
+      "member_count": 400,
+      "active_members": 399,
+      "limit_up_count": 6
+    },
+    {
+      "name": "三代半导",
+      "amount_yi": 1545.65,
+      "change_pct": 0.96,
+      "up_count": 114,
+      "down_count": 69,
+      "member_count": 186,
+      "active_members": 186,
+      "limit_up_count": 5
+    },
+    {
+      "name": "无人机",
+      "amount_yi": 1498.17,
+      "change_pct": 0.79,
+      "up_count": 246,
+      "down_count": 144,
+      "member_count": 400,
+      "active_members": 399,
+      "limit_up_count": 8
+    },
+    {
+      "name": "创新药",
+      "amount_yi": 1455.17,
+      "change_pct": -3.76,
+      "up_count": 13,
+      "down_count": 261,
+      "member_count": 279,
+      "active_members": 279,
+      "limit_up_count": 3
+    },
+    {
+      "name": "特斯拉",
+      "amount_yi": 1454.06,
+      "change_pct": 1.11,
+      "up_count": 184,
+      "down_count": 76,
+      "member_count": 268,
+      "active_members": 268,
+      "limit_up_count": 4
+    },
+    {
+      "name": "风电",
+      "amount_yi": 1450.62,
+      "change_pct": 0.46,
+      "up_count": 220,
+      "down_count": 154,
+      "member_count": 400,
+      "active_members": 400,
+      "limit_up_count": 5
+    },
+    {
+      "name": "充电桩",
+      "amount_yi": 1409.27,
+      "change_pct": 0.45,
+      "up_count": 212,
+      "down_count": 156,
+      "member_count": 386,
+      "active_members": 386,
+      "limit_up_count": 4
+    },
+    {
+      "name": "氢能源",
+      "amount_yi": 1370.64,
+      "change_pct": 0.66,
+      "up_count": 238,
+      "down_count": 143,
+      "member_count": 400,
+      "active_members": 400,
+      "limit_up_count": 4
+    },
+    {
+      "name": "低空经济",
+      "amount_yi": 1348.17,
+      "change_pct": 0.41,
+      "up_count": 212,
+      "down_count": 169,
+      "member_count": 400,
+      "active_members": 399,
+      "limit_up_count": 3
+    },
+    {
+      "name": "人工智能",
+      "amount_yi": 1345.39,
+      "change_pct": 0.01,
+      "up_count": 181,
+      "down_count": 208,
+      "member_count": 400,
+      "active_members": 400,
+      "limit_up_count": 4
+    },
+    {
+      "name": "腾讯概念",
+      "amount_yi": 1308.85,
+      "change_pct": 0.15,
+      "up_count": 130,
+      "down_count": 156,
+      "member_count": 301,
+      "active_members": 301,
+      "limit_up_count": 2
+    },
+    {
+      "name": "OLED概念",
+      "amount_yi": 1307.75,
+      "change_pct": 0.57,
+      "up_count": 85,
+      "down_count": 64,
+      "member_count": 155,
+      "active_members": 155,
+      "limit_up_count": 3
+    },
+    {
+      "name": "AI眼镜",
+      "amount_yi": 1297.46,
+      "change_pct": 0.62,
+      "up_count": 114,
+      "down_count": 74,
+      "member_count": 193,
+      "active_members": 193,
+      "limit_up_count": 2
+    },
+    {
+      "name": "高端装备",
+      "amount_yi": 1291.51,
+      "change_pct": 0.64,
+      "up_count": 231,
+      "down_count": 150,
+      "member_count": 393,
+      "active_members": 393,
+      "limit_up_count": 2
+    },
+    {
+      "name": "DeepSeek",
+      "amount_yi": 1269.23,
+      "change_pct": -0.1,
+      "up_count": 159,
+      "down_count": 227,
+      "member_count": 400,
+      "active_members": 400,
+      "limit_up_count": 3
+    },
+    {
+      "name": "AI智能体",
+      "amount_yi": 1244.82,
+      "change_pct": -0.18,
+      "up_count": 154,
+      "down_count": 237,
+      "member_count": 400,
+      "active_members": 400,
+      "limit_up_count": 1
+    },
+    {
+      "name": "英伟达",
+      "amount_yi": 1229.67,
+      "change_pct": 0.63,
+      "up_count": 52,
+      "down_count": 36,
+      "member_count": 91,
+      "active_members": 90,
+      "limit_up_count": 0
+    },
+    {
+      "name": "卫星导航",
+      "amount_yi": 1228.49,
+      "change_pct": 0.72,
+      "up_count": 170,
+      "down_count": 105,
+      "member_count": 283,
+      "active_members": 283,
+      "limit_up_count": 3
+    },
+    {
+      "name": "虚拟现实",
+      "amount_yi": 1224.63,
+      "change_pct": 0.37,
+      "up_count": 137,
+      "down_count": 124,
+      "member_count": 272,
+      "active_members": 272,
+      "limit_up_count": 3
+    },
+    {
+      "name": "汽车芯片",
+      "amount_yi": 1193.7,
+      "change_pct": 0.85,
+      "up_count": 73,
+      "down_count": 44,
+      "member_count": 121,
+      "active_members": 121,
+      "limit_up_count": 2
+    }
+  ],
+  "block_leader": [
+    {
+      "name": "锂矿",
+      "change_pct": 2.59,
+      "amount_yi": 471.57
+    },
+    {
+      "name": "黄金概念",
+      "change_pct": 2.38,
+      "amount_yi": 853.93
+    },
+    {
+      "name": "稀缺资源",
+      "change_pct": 2.12,
+      "amount_yi": 773.73
+    },
+    {
+      "name": "MLCC概念",
+      "change_pct": 1.96,
+      "amount_yi": 445.2
+    },
+    {
+      "name": "钴金属",
+      "change_pct": 1.71,
+      "amount_yi": 443.07
+    },
+    {
+      "name": "镍金属",
+      "change_pct": 1.64,
+      "amount_yi": 395.61
+    },
+    {
+      "name": "铜缆连接",
+      "change_pct": 1.5,
+      "amount_yi": 529.08
+    },
+    {
+      "name": "盐湖提锂",
+      "change_pct": 1.49,
+      "amount_yi": 310.9
+    },
+    {
+      "name": "CPO概念",
+      "change_pct": 1.46,
+      "amount_yi": 3642.62
+    },
+    {
+      "name": "6G概念",
+      "change_pct": 1.41,
+      "amount_yi": 965.61
+    },
+    {
+      "name": "ST板块",
+      "change_pct": 1.32,
+      "amount_yi": 117.15
+    },
+    {
+      "name": "钛金属",
+      "change_pct": 1.26,
+      "amount_yi": 62.63
+    },
+    {
+      "name": "数字货币",
+      "change_pct": 1.26,
+      "amount_yi": 301.05
+    },
+    {
+      "name": "新型烟草",
+      "change_pct": 1.25,
+      "amount_yi": 292.07
+    },
+    {
+      "name": "复合铜箔",
+      "change_pct": 1.24,
+      "amount_yi": 335.05
+    },
+    {
+      "name": "液冷服务",
+      "change_pct": 1.24,
+      "amount_yi": 1975.51
+    },
+    {
+      "name": "MiniLED",
+      "change_pct": 1.23,
+      "amount_yi": 894.36
+    },
+    {
+      "name": "PCB概念",
+      "change_pct": 1.22,
+      "amount_yi": 1923.76
+    },
+    {
+      "name": "固态电池",
+      "change_pct": 1.21,
+      "amount_yi": 1699.44
+    },
+    {
+      "name": "BC电池",
+      "change_pct": 1.19,
+      "amount_yi": 220.66
+    },
+    {
+      "name": "苹果概念",
+      "change_pct": 1.18,
+      "amount_yi": 1176.56
+    },
+    {
+      "name": "消费电子",
+      "change_pct": 1.18,
+      "amount_yi": 2303.39
+    },
+    {
+      "name": "超级电容",
+      "change_pct": 1.17,
+      "amount_yi": 314.72
+    },
+    {
+      "name": "折叠屏",
+      "change_pct": 1.17,
+      "amount_yi": 757.31
+    },
+    {
+      "name": "无线耳机",
+      "change_pct": 1.16,
+      "amount_yi": 709.71
+    },
+    {
+      "name": "超导概念",
+      "change_pct": 1.16,
+      "amount_yi": 252.02
+    },
+    {
+      "name": "锂电池",
+      "change_pct": 1.13,
+      "amount_yi": 2012.46
+    },
+    {
+      "name": "特斯拉",
+      "change_pct": 1.11,
+      "amount_yi": 1454.06
+    },
+    {
+      "name": "5G概念",
+      "change_pct": 1.08,
+      "amount_yi": 3783.24
+    },
+    {
+      "name": "PEEK材料",
+      "change_pct": 1.08,
+      "amount_yi": 227.74
+    },
+    {
+      "name": "可控核变",
+      "change_pct": 1.04,
+      "amount_yi": 602.45
+    },
+    {
+      "name": "TOPCon",
+      "change_pct": 1.01,
+      "amount_yi": 321.21
+    },
+    {
+      "name": "稀土永磁",
+      "change_pct": 1.01,
+      "amount_yi": 491.15
+    },
+    {
+      "name": "混合现实",
+      "change_pct": 1.01,
+      "amount_yi": 353.22
+    },
+    {
+      "name": "小米汽车",
+      "change_pct": 1.0,
+      "amount_yi": 557.09
+    },
+    {
+      "name": "HJT电池",
+      "change_pct": 0.99,
+      "amount_yi": 224.43
+    },
+    {
+      "name": "钙钛矿",
+      "change_pct": 0.98,
+      "amount_yi": 433.81
+    },
+    {
+      "name": "石墨烯",
+      "change_pct": 0.97,
+      "amount_yi": 526.27
+    },
+    {
+      "name": "新能源车",
+      "change_pct": 0.97,
+      "amount_yi": 1889.28
+    },
+    {
+      "name": "三代半导",
+      "change_pct": 0.96,
+      "amount_yi": 1545.65
+    },
+    {
+      "name": "光通信",
+      "change_pct": 0.96,
+      "amount_yi": 2704.15
+    },
+    {
+      "name": "储能",
+      "change_pct": 0.95,
+      "amount_yi": 1899.17
+    },
+    {
+      "name": "高压快充",
+      "change_pct": 0.94,
+      "amount_yi": 562.39
+    },
+    {
+      "name": "热管理",
+      "change_pct": 0.93,
+      "amount_yi": 349.87
+    },
+    {
+      "name": "光伏",
+      "change_pct": 0.91,
+      "amount_yi": 1808.79
+    },
+    {
+      "name": "MicroLED",
+      "change_pct": 0.91,
+      "amount_yi": 551.52
+    },
+    {
+      "name": "国防军工",
+      "change_pct": 0.9,
+      "amount_yi": 1586.71
+    },
+    {
+      "name": "一体压铸",
+      "change_pct": 0.9,
+      "amount_yi": 137.24
+    },
+    {
+      "name": "培育钻石",
+      "change_pct": 0.9,
+      "amount_yi": 90.82
+    },
+    {
+      "name": "毫米雷达",
+      "change_pct": 0.9,
+      "amount_yi": 980.38
+    }
+  ],
+  "block_laggard": [
+    {
+      "name": "种业",
+      "change_pct": -7.23,
+      "amount_yi": 53.68
+    },
+    {
+      "name": "减肥药",
+      "change_pct": -4.66,
+      "amount_yi": 458.49
+    },
+    {
+      "name": "仿制药",
+      "change_pct": -4.24,
+      "amount_yi": 368.65
+    },
+    {
+      "name": "肝炎概念",
+      "change_pct": -3.81,
+      "amount_yi": 523.23
+    },
+    {
+      "name": "免疫治疗",
+      "change_pct": -3.8,
+      "amount_yi": 445.69
+    },
+    {
+      "name": "创新药",
+      "change_pct": -3.76,
+      "amount_yi": 1455.17
+    },
+    {
+      "name": "CXO概念",
+      "change_pct": -3.58,
+      "amount_yi": 581.34
+    },
+    {
+      "name": "粮食概念",
+      "change_pct": -3.45,
+      "amount_yi": 153.38
+    },
+    {
+      "name": "维生素",
+      "change_pct": -3.08,
+      "amount_yi": 284.57
+    },
+    {
+      "name": "辅助生殖",
+      "change_pct": -2.99,
+      "amount_yi": 301.22
+    },
+    {
+      "name": "幽门菌",
+      "change_pct": -2.96,
+      "amount_yi": 196.64
+    },
+    {
+      "name": "生物疫苗",
+      "change_pct": -2.94,
+      "amount_yi": 349.7
+    },
+    {
+      "name": "代糖概念",
+      "change_pct": -2.65,
+      "amount_yi": 63.87
+    },
+    {
+      "name": "医美概念",
+      "change_pct": -2.6,
+      "amount_yi": 287.39
+    },
+    {
+      "name": "民营医院",
+      "change_pct": -2.53,
+      "amount_yi": 321.87
+    },
+    {
+      "name": "合成生物",
+      "change_pct": -2.44,
+      "amount_yi": 702.28
+    },
+    {
+      "name": "AI医疗",
+      "change_pct": -2.38,
+      "amount_yi": 665.51
+    },
+    {
+      "name": "土地流转",
+      "change_pct": -2.34,
+      "amount_yi": 82.85
+    },
+    {
+      "name": "基因概念",
+      "change_pct": -2.29,
+      "amount_yi": 625.5
+    },
+    {
+      "name": "NMN概念",
+      "change_pct": -2.29,
+      "amount_yi": 75.71
+    },
+    {
+      "name": "猪肉",
+      "change_pct": -2.14,
+      "amount_yi": 67.9
+    },
+    {
+      "name": "宠物经济",
+      "change_pct": -2.08,
+      "amount_yi": 250.26
+    },
+    {
+      "name": "工业大麻",
+      "change_pct": -1.9,
+      "amount_yi": 140.89
+    },
+    {
+      "name": "预制菜",
+      "change_pct": -1.58,
+      "amount_yi": 212.98
+    },
+    {
+      "name": "鸡肉",
+      "change_pct": -1.54,
+      "amount_yi": 36.58
+    },
+    {
+      "name": "赛马概念",
+      "change_pct": -1.49,
+      "amount_yi": 43.46
+    },
+    {
+      "name": "婴童概念",
+      "change_pct": -1.45,
+      "amount_yi": 405.75
+    },
+    {
+      "name": "智能医疗",
+      "change_pct": -1.42,
+      "amount_yi": 903.36
+    },
+    {
+      "name": "养老概念",
+      "change_pct": -1.38,
+      "amount_yi": 448.28
+    },
+    {
+      "name": "水产品",
+      "change_pct": -1.33,
+      "amount_yi": 23.53
+    },
+    {
+      "name": "人造肉",
+      "change_pct": -1.3,
+      "amount_yi": 76.65
+    },
+    {
+      "name": "分散染料",
+      "change_pct": -1.27,
+      "amount_yi": 28.93
+    },
+    {
+      "name": "草甘膦",
+      "change_pct": -1.26,
+      "amount_yi": 28.42
+    },
+    {
+      "name": "虫害防治",
+      "change_pct": -1.25,
+      "amount_yi": 46.0
+    },
+    {
+      "name": "家庭医生",
+      "change_pct": -1.23,
+      "amount_yi": 117.61
+    },
+    {
+      "name": "DRG-DIP",
+      "change_pct": -1.11,
+      "amount_yi": 25.08
+    },
+    {
+      "name": "新零售",
+      "change_pct": -1.02,
+      "amount_yi": 603.57
+    },
+    {
+      "name": "血氧仪",
+      "change_pct": -0.97,
+      "amount_yi": 229.52
+    },
+    {
+      "name": "白酒概念",
+      "change_pct": -0.95,
+      "amount_yi": 118.64
+    },
+    {
+      "name": "供销社",
+      "change_pct": -0.9,
+      "amount_yi": 43.73
+    },
+    {
+      "name": "乡村振兴",
+      "change_pct": -0.85,
+      "amount_yi": 821.85
+    },
+    {
+      "name": "网红经济",
+      "change_pct": -0.83,
+      "amount_yi": 184.72
+    },
+    {
+      "name": "海南自贸",
+      "change_pct": -0.8,
+      "amount_yi": 189.17
+    },
+    {
+      "name": "人脑工程",
+      "change_pct": -0.8,
+      "amount_yi": 439.9
+    },
+    {
+      "name": "次新股",
+      "change_pct": -0.76,
+      "amount_yi": 484.69
+    },
+    {
+      "name": "免税概念",
+      "change_pct": -0.71,
+      "amount_yi": 97.34
+    },
+    {
+      "name": "物业管理",
+      "change_pct": -0.69,
+      "amount_yi": 304.31
+    },
+    {
+      "name": "冷链物流",
+      "change_pct": -0.68,
+      "amount_yi": 383.51
+    },
+    {
+      "name": "含B股",
+      "change_pct": -0.67,
+      "amount_yi": 178.73
+    },
+    {
+      "name": "IP经济",
+      "change_pct": -0.67,
+      "amount_yi": 255.77
+    }
+  ],
+  "etf_top100_change": [
+    {
+      "name": "有色金属ETF",
+      "code": "512400",
+      "price": 1.946,
+      "change_pct": 3.29,
+      "amount_yi": 14.83,
+      "turnover": 5.85
+    },
+    {
+      "name": "创业板50ETF",
+      "code": "159949",
+      "price": 1.676,
+      "change_pct": 2.01,
+      "amount_yi": 16.72,
+      "turnover": 6.68
+    },
+    {
+      "name": "通信ETF",
+      "code": "515880",
+      "price": 0.677,
+      "change_pct": 1.96,
+      "amount_yi": 31.48,
+      "turnover": 7.47
+    },
+    {
+      "name": "黄金ETF",
+      "code": "518880",
+      "price": 9.388,
+      "change_pct": 1.67,
+      "amount_yi": 76.85,
+      "turnover": 7.26
+    },
+    {
+      "name": "黄金ETF",
+      "code": "518800",
+      "price": 9.838,
+      "change_pct": 1.64,
+      "amount_yi": 10.34,
+      "turnover": 2.87
+    },
+    {
+      "name": "新能源车ETF",
+      "code": "515030",
+      "price": 1.644,
+      "change_pct": 1.54,
+      "amount_yi": 1.29,
+      "turnover": 5.2
+    },
+    {
+      "name": "新能源ETF",
+      "code": "516160",
+      "price": 2.533,
+      "change_pct": 1.44,
+      "amount_yi": 1.36,
+      "turnover": 3.48
+    },
+    {
+      "name": "人工智能ETF",
+      "code": "515980",
+      "price": 1.024,
+      "change_pct": 1.39,
+      "amount_yi": 1.58,
+      "turnover": 2.5
+    },
+    {
+      "name": "创业板ETF",
+      "code": "159915",
+      "price": 3.56,
+      "change_pct": 1.37,
+      "amount_yi": 58.21,
+      "turnover": 9.03
+    },
+    {
+      "name": "智能电动车ETF",
+      "code": "515260",
+      "price": 0.844,
+      "change_pct": 1.08,
+      "amount_yi": 0.54,
+      "turnover": 7.13
+    },
+    {
+      "name": "军工ETF",
+      "code": "512660",
+      "price": 1.107,
+      "change_pct": 0.91,
+      "amount_yi": 2.26,
+      "turnover": 3.45
+    },
+    {
+      "name": "煤炭ETF",
+      "code": "515220",
+      "price": 1.277,
+      "change_pct": 0.71,
+      "amount_yi": 6.18,
+      "turnover": 4.39
+    },
+    {
+      "name": "国防ETF",
+      "code": "512670",
+      "price": 0.749,
+      "change_pct": 0.67,
+      "amount_yi": 0.93,
+      "turnover": 5.54
+    },
+    {
+      "name": "环保ETF",
+      "code": "512580",
+      "price": 1.2,
+      "change_pct": 0.67,
+      "amount_yi": 0.05,
+      "turnover": 0.79
+    },
+    {
+      "name": "智能制造ETF",
+      "code": "516800",
+      "price": 0.978,
+      "change_pct": 0.62,
+      "amount_yi": 0.05,
+      "turnover": 2.55
+    },
+    {
+      "name": "沪深300ETF",
+      "code": "510300",
+      "price": 4.68,
+      "change_pct": 0.58,
+      "amount_yi": 34.0,
+      "turnover": 3.06
+    },
+    {
+      "name": "金融科技ETF",
+      "code": "516920",
+      "price": 1.415,
+      "change_pct": 0.57,
+      "amount_yi": 0.27,
+      "turnover": 4.02
+    },
+    {
+      "name": "恒生科技ETF",
+      "code": "513130",
+      "price": 0.59,
+      "change_pct": 0.51,
+      "amount_yi": 18.97,
+      "turnover": 5.76
+    },
+    {
+      "name": "上证380ETF",
+      "code": "510380",
+      "price": 1.393,
+      "change_pct": 0.51,
+      "amount_yi": 0.01,
+      "turnover": 0.06
+    },
+    {
+      "name": "芯片ETF",
+      "code": "512760",
+      "price": 1.104,
+      "change_pct": 0.45,
+      "amount_yi": 2.98,
+      "turnover": 2.82
+    },
+    {
+      "name": "光伏ETF",
+      "code": "515790",
+      "price": 0.852,
+      "change_pct": 0.35,
+      "amount_yi": 1.55,
+      "turnover": 3.01
+    },
+    {
+      "name": "上证50ETF增强",
+      "code": "510760",
+      "price": 1.328,
+      "change_pct": 0.3,
+      "amount_yi": 1.99,
+      "turnover": 4.55
+    },
+    {
+      "name": "半导体ETF",
+      "code": "512480",
+      "price": 1.042,
+      "change_pct": 0.29,
+      "amount_yi": 11.04,
+      "turnover": 5.5
+    },
+    {
+      "name": "H股ETF",
+      "code": "510900",
+      "price": 1.062,
+      "change_pct": 0.28,
+      "amount_yi": 1.23,
+      "turnover": 3.58
+    },
+    {
+      "name": "智能汽车ETF",
+      "code": "515250",
+      "price": 0.925,
+      "change_pct": 0.22,
+      "amount_yi": 0.15,
+      "turnover": 4.94
+    },
+    {
+      "name": "中证1000ETF",
+      "code": "512100",
+      "price": 3.08,
+      "change_pct": 0.2,
+      "amount_yi": 24.91,
+      "turnover": 11.95
+    },
+    {
+      "name": "恒生互联网ETF",
+      "code": "513180",
+      "price": 0.598,
+      "change_pct": 0.17,
+      "amount_yi": 22.75,
+      "turnover": 5.5
+    },
+    {
+      "name": "上证50ETF",
+      "code": "510050",
+      "price": 2.993,
+      "change_pct": 0.17,
+      "amount_yi": 12.67,
+      "turnover": 5.81
+    },
+    {
+      "name": "上证180ETF",
+      "code": "510180",
+      "price": 3.953,
+      "change_pct": 0.15,
+      "amount_yi": 0.56,
+      "turnover": 0.32
+    },
+    {
+      "name": "金融ETF",
+      "code": "510230",
+      "price": 1.304,
+      "change_pct": 0.15,
+      "amount_yi": 0.85,
+      "turnover": 10.68
+    },
+    {
+      "name": "红利ETF",
+      "code": "510880",
+      "price": 3.387,
+      "change_pct": 0.15,
+      "amount_yi": 4.62,
+      "turnover": 2.28
+    },
+    {
+      "name": "科创50ETF龙头",
+      "code": "588090",
+      "price": 1.704,
+      "change_pct": 0.12,
+      "amount_yi": 1.28,
+      "turnover": 2.61
+    },
+    {
+      "name": "云计算ETF",
+      "code": "516510",
+      "price": 1.674,
+      "change_pct": 0.12,
+      "amount_yi": 1.28,
+      "turnover": 4.95
+    },
+    {
+      "name": "钢铁ETF",
+      "code": "515210",
+      "price": 1.161,
+      "change_pct": 0.09,
+      "amount_yi": 0.51,
+      "turnover": 4.73
+    },
+    {
+      "name": "科创芯片ETF",
+      "code": "588200",
+      "price": 1.173,
+      "change_pct": 0.09,
+      "amount_yi": 26.56,
+      "turnover": 5.3
+    },
+    {
+      "name": "科创50ETF",
+      "code": "588000",
+      "price": 1.745,
+      "change_pct": 0.06,
+      "amount_yi": 46.52,
+      "turnover": 5.34
+    },
+    {
+      "name": "中证500ETF",
+      "code": "510500",
+      "price": 7.866,
+      "change_pct": 0.04,
+      "amount_yi": 22.49,
+      "turnover": 5.65
+    },
+    {
+      "name": "券商ETF",
+      "code": "512000",
+      "price": 0.508,
+      "change_pct": 0.0,
+      "amount_yi": 9.56,
+      "turnover": 2.49
+    },
+    {
+      "name": "证券ETF",
+      "code": "512880",
+      "price": 1.063,
+      "change_pct": 0.0,
+      "amount_yi": 11.26,
+      "turnover": 1.8
+    },
+    {
+      "name": "游戏ETF",
+      "code": "516630",
+      "price": 1.637,
+      "change_pct": 0.0,
+      "amount_yi": 0.96,
+      "turnover": 11.27
+    },
+    {
+      "name": "标普500ETF",
+      "code": "513500",
+      "price": 2.672,
+      "change_pct": -0.11,
+      "amount_yi": 2.29,
+      "turnover": 0.84
+    },
+    {
+      "name": "计算机ETF",
+      "code": "512720",
+      "price": 1.161,
+      "change_pct": -0.17,
+      "amount_yi": 0.19,
+      "turnover": 4.5
+    },
+    {
+      "name": "大数据ETF",
+      "code": "515400",
+      "price": 0.856,
+      "change_pct": -0.35,
+      "amount_yi": 0.72,
+      "turnover": 5.17
+    },
+    {
+      "name": "银行ETF",
+      "code": "512800",
+      "price": 0.815,
+      "change_pct": -0.37,
+      "amount_yi": 7.25,
+      "turnover": 7.05
+    },
+    {
+      "name": "传媒ETF",
+      "code": "512980",
+      "price": 0.809,
+      "change_pct": -0.49,
+      "amount_yi": 1.31,
+      "turnover": 3.38
+    },
+    {
+      "name": "汽车ETF",
+      "code": "516110",
+      "price": 1.106,
+      "change_pct": -0.54,
+      "amount_yi": 0.11,
+      "turnover": 4.66
+    },
+    {
+      "name": "基建ETF",
+      "code": "516950",
+      "price": 1.026,
+      "change_pct": -0.68,
+      "amount_yi": 0.05,
+      "turnover": 4.12
+    },
+    {
+      "name": "纳斯达克ETF",
+      "code": "513100",
+      "price": 2.195,
+      "change_pct": -0.77,
+      "amount_yi": 3.0,
+      "turnover": 1.44
+    },
+    {
+      "name": "日经ETF",
+      "code": "513300",
+      "price": 2.664,
+      "change_pct": -0.78,
+      "amount_yi": 3.62,
+      "turnover": 2.57
+    },
+    {
+      "name": "恒生医疗ETF",
+      "code": "513060",
+      "price": 0.591,
+      "change_pct": -0.84,
+      "amount_yi": 5.98,
+      "turnover": 11.59
+    },
+    {
+      "name": "旅游ETF",
+      "code": "516010",
+      "price": 1.063,
+      "change_pct": -0.84,
+      "amount_yi": 0.65,
+      "turnover": 2.52
+    },
+    {
+      "name": "教育ETF",
+      "code": "513360",
+      "price": 0.461,
+      "change_pct": -0.86,
+      "amount_yi": 0.36,
+      "turnover": 12.48
+    },
+    {
+      "name": "地产ETF",
+      "code": "512200",
+      "price": 1.208,
+      "change_pct": -0.9,
+      "amount_yi": 1.15,
+      "turnover": 3.35
+    },
+    {
+      "name": "中概互联ETF",
+      "code": "513050",
+      "price": 1.119,
+      "change_pct": -1.06,
+      "amount_yi": 23.26,
+      "turnover": 6.17
+    },
+    {
+      "name": "消费50ETF",
+      "code": "515650",
+      "price": 1.058,
+      "change_pct": -1.21,
+      "amount_yi": 0.77,
+      "turnover": 2.35
+    },
+    {
+      "name": "食品饮料ETF",
+      "code": "515170",
+      "price": 0.462,
+      "change_pct": -1.49,
+      "amount_yi": 0.49,
+      "turnover": 1.24
+    },
+    {
+      "name": "酒ETF",
+      "code": "512690",
+      "price": 0.419,
+      "change_pct": -1.64,
+      "amount_yi": 3.27,
+      "turnover": 2.41
+    },
+    {
+      "name": "医疗ETF",
+      "code": "512170",
+      "price": 0.349,
+      "change_pct": -2.79,
+      "amount_yi": 7.2,
+      "turnover": 2.88
+    },
+    {
+      "name": "医药ETF",
+      "code": "512010",
+      "price": 0.388,
+      "change_pct": -3.0,
+      "amount_yi": 6.83,
+      "turnover": 4.31
+    },
+    {
+      "name": "医疗创新ETF",
+      "code": "516820",
+      "price": 0.356,
+      "change_pct": -3.26,
+      "amount_yi": 0.92,
+      "turnover": 5.56
+    },
+    {
+      "name": "消费龙头ETF",
+      "code": "515950",
+      "price": 0.968,
+      "change_pct": -3.49,
+      "amount_yi": 0.18,
+      "turnover": 3.5
+    }
+  ],
+  "etf_top100_amount": [
+    {
+      "name": "黄金ETF",
+      "code": "518880",
+      "price": 9.388,
+      "change_pct": 1.67,
+      "amount_yi": 76.85,
+      "turnover": 7.26
+    },
+    {
+      "name": "创业板ETF",
+      "code": "159915",
+      "price": 3.56,
+      "change_pct": 1.37,
+      "amount_yi": 58.21,
+      "turnover": 9.03
+    },
+    {
+      "name": "科创50ETF",
+      "code": "588000",
+      "price": 1.745,
+      "change_pct": 0.06,
+      "amount_yi": 46.52,
+      "turnover": 5.34
+    },
+    {
+      "name": "沪深300ETF",
+      "code": "510300",
+      "price": 4.68,
+      "change_pct": 0.58,
+      "amount_yi": 34.0,
+      "turnover": 3.06
+    },
+    {
+      "name": "通信ETF",
+      "code": "515880",
+      "price": 0.677,
+      "change_pct": 1.96,
+      "amount_yi": 31.48,
+      "turnover": 7.47
+    },
+    {
+      "name": "科创芯片ETF",
+      "code": "588200",
+      "price": 1.173,
+      "change_pct": 0.09,
+      "amount_yi": 26.56,
+      "turnover": 5.3
+    },
+    {
+      "name": "中证1000ETF",
+      "code": "512100",
+      "price": 3.08,
+      "change_pct": 0.2,
+      "amount_yi": 24.91,
+      "turnover": 11.95
+    },
+    {
+      "name": "中概互联ETF",
+      "code": "513050",
+      "price": 1.119,
+      "change_pct": -1.06,
+      "amount_yi": 23.26,
+      "turnover": 6.17
+    },
+    {
+      "name": "恒生互联网ETF",
+      "code": "513180",
+      "price": 0.598,
+      "change_pct": 0.17,
+      "amount_yi": 22.75,
+      "turnover": 5.5
+    },
+    {
+      "name": "中证500ETF",
+      "code": "510500",
+      "price": 7.866,
+      "change_pct": 0.04,
+      "amount_yi": 22.49,
+      "turnover": 5.65
+    },
+    {
+      "name": "恒生科技ETF",
+      "code": "513130",
+      "price": 0.59,
+      "change_pct": 0.51,
+      "amount_yi": 18.97,
+      "turnover": 5.76
+    },
+    {
+      "name": "创业板50ETF",
+      "code": "159949",
+      "price": 1.676,
+      "change_pct": 2.01,
+      "amount_yi": 16.72,
+      "turnover": 6.68
+    },
+    {
+      "name": "有色金属ETF",
+      "code": "512400",
+      "price": 1.946,
+      "change_pct": 3.29,
+      "amount_yi": 14.83,
+      "turnover": 5.85
+    },
+    {
+      "name": "上证50ETF",
+      "code": "510050",
+      "price": 2.993,
+      "change_pct": 0.17,
+      "amount_yi": 12.67,
+      "turnover": 5.81
+    },
+    {
+      "name": "证券ETF",
+      "code": "512880",
+      "price": 1.063,
+      "change_pct": 0.0,
+      "amount_yi": 11.26,
+      "turnover": 1.8
+    },
+    {
+      "name": "半导体ETF",
+      "code": "512480",
+      "price": 1.042,
+      "change_pct": 0.29,
+      "amount_yi": 11.04,
+      "turnover": 5.5
+    },
+    {
+      "name": "黄金ETF",
+      "code": "518800",
+      "price": 9.838,
+      "change_pct": 1.64,
+      "amount_yi": 10.34,
+      "turnover": 2.87
+    },
+    {
+      "name": "券商ETF",
+      "code": "512000",
+      "price": 0.508,
+      "change_pct": 0.0,
+      "amount_yi": 9.56,
+      "turnover": 2.49
+    },
+    {
+      "name": "银行ETF",
+      "code": "512800",
+      "price": 0.815,
+      "change_pct": -0.37,
+      "amount_yi": 7.25,
+      "turnover": 7.05
+    },
+    {
+      "name": "医疗ETF",
+      "code": "512170",
+      "price": 0.349,
+      "change_pct": -2.79,
+      "amount_yi": 7.2,
+      "turnover": 2.88
+    },
+    {
+      "name": "医药ETF",
+      "code": "512010",
+      "price": 0.388,
+      "change_pct": -3.0,
+      "amount_yi": 6.83,
+      "turnover": 4.31
+    },
+    {
+      "name": "煤炭ETF",
+      "code": "515220",
+      "price": 1.277,
+      "change_pct": 0.71,
+      "amount_yi": 6.18,
+      "turnover": 4.39
+    },
+    {
+      "name": "恒生医疗ETF",
+      "code": "513060",
+      "price": 0.591,
+      "change_pct": -0.84,
+      "amount_yi": 5.98,
+      "turnover": 11.59
+    },
+    {
+      "name": "红利ETF",
+      "code": "510880",
+      "price": 3.387,
+      "change_pct": 0.15,
+      "amount_yi": 4.62,
+      "turnover": 2.28
+    },
+    {
+      "name": "日经ETF",
+      "code": "513300",
+      "price": 2.664,
+      "change_pct": -0.78,
+      "amount_yi": 3.62,
+      "turnover": 2.57
+    },
+    {
+      "name": "酒ETF",
+      "code": "512690",
+      "price": 0.419,
+      "change_pct": -1.64,
+      "amount_yi": 3.27,
+      "turnover": 2.41
+    },
+    {
+      "name": "纳斯达克ETF",
+      "code": "513100",
+      "price": 2.195,
+      "change_pct": -0.77,
+      "amount_yi": 3.0,
+      "turnover": 1.44
+    },
+    {
+      "name": "芯片ETF",
+      "code": "512760",
+      "price": 1.104,
+      "change_pct": 0.45,
+      "amount_yi": 2.98,
+      "turnover": 2.82
+    },
+    {
+      "name": "标普500ETF",
+      "code": "513500",
+      "price": 2.672,
+      "change_pct": -0.11,
+      "amount_yi": 2.29,
+      "turnover": 0.84
+    },
+    {
+      "name": "军工ETF",
+      "code": "512660",
+      "price": 1.107,
+      "change_pct": 0.91,
+      "amount_yi": 2.26,
+      "turnover": 3.45
+    },
+    {
+      "name": "上证50ETF增强",
+      "code": "510760",
+      "price": 1.328,
+      "change_pct": 0.3,
+      "amount_yi": 1.99,
+      "turnover": 4.55
+    },
+    {
+      "name": "人工智能ETF",
+      "code": "515980",
+      "price": 1.024,
+      "change_pct": 1.39,
+      "amount_yi": 1.58,
+      "turnover": 2.5
+    },
+    {
+      "name": "光伏ETF",
+      "code": "515790",
+      "price": 0.852,
+      "change_pct": 0.35,
+      "amount_yi": 1.55,
+      "turnover": 3.01
+    },
+    {
+      "name": "新能源ETF",
+      "code": "516160",
+      "price": 2.533,
+      "change_pct": 1.44,
+      "amount_yi": 1.36,
+      "turnover": 3.48
+    },
+    {
+      "name": "传媒ETF",
+      "code": "512980",
+      "price": 0.809,
+      "change_pct": -0.49,
+      "amount_yi": 1.31,
+      "turnover": 3.38
+    },
+    {
+      "name": "新能源车ETF",
+      "code": "515030",
+      "price": 1.644,
+      "change_pct": 1.54,
+      "amount_yi": 1.29,
+      "turnover": 5.2
+    },
+    {
+      "name": "科创50ETF龙头",
+      "code": "588090",
+      "price": 1.704,
+      "change_pct": 0.12,
+      "amount_yi": 1.28,
+      "turnover": 2.61
+    },
+    {
+      "name": "云计算ETF",
+      "code": "516510",
+      "price": 1.674,
+      "change_pct": 0.12,
+      "amount_yi": 1.28,
+      "turnover": 4.95
+    },
+    {
+      "name": "H股ETF",
+      "code": "510900",
+      "price": 1.062,
+      "change_pct": 0.28,
+      "amount_yi": 1.23,
+      "turnover": 3.58
+    },
+    {
+      "name": "地产ETF",
+      "code": "512200",
+      "price": 1.208,
+      "change_pct": -0.9,
+      "amount_yi": 1.15,
+      "turnover": 3.35
+    },
+    {
+      "name": "游戏ETF",
+      "code": "516630",
+      "price": 1.637,
+      "change_pct": 0.0,
+      "amount_yi": 0.96,
+      "turnover": 11.27
+    },
+    {
+      "name": "国防ETF",
+      "code": "512670",
+      "price": 0.749,
+      "change_pct": 0.67,
+      "amount_yi": 0.93,
+      "turnover": 5.54
+    },
+    {
+      "name": "医疗创新ETF",
+      "code": "516820",
+      "price": 0.356,
+      "change_pct": -3.26,
+      "amount_yi": 0.92,
+      "turnover": 5.56
+    },
+    {
+      "name": "金融ETF",
+      "code": "510230",
+      "price": 1.304,
+      "change_pct": 0.15,
+      "amount_yi": 0.85,
+      "turnover": 10.68
+    },
+    {
+      "name": "消费50ETF",
+      "code": "515650",
+      "price": 1.058,
+      "change_pct": -1.21,
+      "amount_yi": 0.77,
+      "turnover": 2.35
+    },
+    {
+      "name": "大数据ETF",
+      "code": "515400",
+      "price": 0.856,
+      "change_pct": -0.35,
+      "amount_yi": 0.72,
+      "turnover": 5.17
+    },
+    {
+      "name": "旅游ETF",
+      "code": "516010",
+      "price": 1.063,
+      "change_pct": -0.84,
+      "amount_yi": 0.65,
+      "turnover": 2.52
+    },
+    {
+      "name": "上证180ETF",
+      "code": "510180",
+      "price": 3.953,
+      "change_pct": 0.15,
+      "amount_yi": 0.56,
+      "turnover": 0.32
+    },
+    {
+      "name": "智能电动车ETF",
+      "code": "515260",
+      "price": 0.844,
+      "change_pct": 1.08,
+      "amount_yi": 0.54,
+      "turnover": 7.13
+    },
+    {
+      "name": "钢铁ETF",
+      "code": "515210",
+      "price": 1.161,
+      "change_pct": 0.09,
+      "amount_yi": 0.51,
+      "turnover": 4.73
+    },
+    {
+      "name": "食品饮料ETF",
+      "code": "515170",
+      "price": 0.462,
+      "change_pct": -1.49,
+      "amount_yi": 0.49,
+      "turnover": 1.24
+    },
+    {
+      "name": "教育ETF",
+      "code": "513360",
+      "price": 0.461,
+      "change_pct": -0.86,
+      "amount_yi": 0.36,
+      "turnover": 12.48
+    },
+    {
+      "name": "金融科技ETF",
+      "code": "516920",
+      "price": 1.415,
+      "change_pct": 0.57,
+      "amount_yi": 0.27,
+      "turnover": 4.02
+    },
+    {
+      "name": "计算机ETF",
+      "code": "512720",
+      "price": 1.161,
+      "change_pct": -0.17,
+      "amount_yi": 0.19,
+      "turnover": 4.5
+    },
+    {
+      "name": "消费龙头ETF",
+      "code": "515950",
+      "price": 0.968,
+      "change_pct": -3.49,
+      "amount_yi": 0.18,
+      "turnover": 3.5
+    },
+    {
+      "name": "智能汽车ETF",
+      "code": "515250",
+      "price": 0.925,
+      "change_pct": 0.22,
+      "amount_yi": 0.15,
+      "turnover": 4.94
+    },
+    {
+      "name": "汽车ETF",
+      "code": "516110",
+      "price": 1.106,
+      "change_pct": -0.54,
+      "amount_yi": 0.11,
+      "turnover": 4.66
+    },
+    {
+      "name": "智能制造ETF",
+      "code": "516800",
+      "price": 0.978,
+      "change_pct": 0.62,
+      "amount_yi": 0.05,
+      "turnover": 2.55
+    },
+    {
+      "name": "基建ETF",
+      "code": "516950",
+      "price": 1.026,
+      "change_pct": -0.68,
+      "amount_yi": 0.05,
+      "turnover": 4.12
+    },
+    {
+      "name": "环保ETF",
+      "code": "512580",
+      "price": 1.2,
+      "change_pct": 0.67,
+      "amount_yi": 0.05,
+      "turnover": 0.79
+    },
+    {
+      "name": "上证380ETF",
+      "code": "510380",
+      "price": 1.393,
+      "change_pct": 0.51,
+      "amount_yi": 0.01,
+      "turnover": 0.06
+    }
+  ],
+  "bond_top100_change": [],
+  "bond_top100_amount": [],
+  "limit_up_stocks": [
+    {
+      "name": "深中华A",
+      "code": "17",
+      "price": 7.11,
+      "change_pct": 10.06,
+      "board_type": "主板",
+      "concepts": "粤港澳/含B股/黄金概念"
+    },
+    {
+      "name": "盛达资源",
+      "code": "603",
+      "price": 36.61,
+      "change_pct": 10.01,
+      "board_type": "主板",
+      "concepts": "黄金概念/镍金属"
+    },
+    {
+      "name": "高新发展",
+      "code": "628",
+      "price": 45.35,
+      "change_pct": 9.99,
+      "board_type": "主板",
+      "concepts": "物联网/创投概念/节能环保"
+    },
+    {
+      "name": "贝瑞基因",
+      "code": "710",
+      "price": 10.31,
+      "change_pct": 10.03,
+      "board_type": "主板",
+      "concepts": "基因概念/腾讯概念/大数据"
+    },
+    {
+      "name": "东信和平",
+      "code": "2017",
+      "price": 14.53,
+      "change_pct": 9.99,
+      "board_type": "主板",
+      "concepts": "一带一路/粤港澳/5G概念"
+    },
+    {
+      "name": "国光电器",
+      "code": "2045",
+      "price": 9.11,
+      "change_pct": 10.02,
+      "board_type": "主板",
+      "concepts": "粤港澳/创投概念/锂电池"
+    },
+    {
+      "name": "融捷股份",
+      "code": "2192",
+      "price": 72.51,
+      "change_pct": 10.0,
+      "board_type": "主板",
+      "concepts": "粤港澳/稀缺资源/锂电池"
+    },
+    {
+      "name": "达 意 隆",
+      "code": "2209",
+      "price": 13.16,
+      "change_pct": 10.03,
+      "board_type": "主板",
+      "concepts": "智能机器/工业互联/新型工业"
+    },
+    {
+      "name": "星网锐捷",
+      "code": "2396",
+      "price": 33.17,
+      "change_pct": 10.02,
+      "board_type": "主板",
+      "concepts": "海峡西岸/5G概念/物联网"
+    },
+    {
+      "name": "汉森制药",
+      "code": "2412",
+      "price": 10.19,
+      "change_pct": 10.04,
+      "board_type": "主板",
+      "concepts": "创新药/幽门菌/肝炎概念"
+    },
+    {
+      "name": "通鼎互联",
+      "code": "2491",
+      "price": 21.2,
+      "change_pct": 10.02,
+      "board_type": "主板",
+      "concepts": "5G概念/固态电池/信息安全"
+    },
+    {
+      "name": "飞龙股份",
+      "code": "2536",
+      "price": 46.97,
+      "change_pct": 10.0,
+      "board_type": "主板",
+      "concepts": "一带一路/国防军工/燃料电池"
+    },
+    {
+      "name": "德尔未来",
+      "code": "2631",
+      "price": 9.54,
+      "change_pct": 10.03,
+      "board_type": "主板",
+      "concepts": "节能环保/石墨烯/核污防治"
+    },
+    {
+      "name": "勤上股份",
+      "code": "2638",
+      "price": 4.13,
+      "change_pct": 10.13,
+      "board_type": "主板",
+      "concepts": "智慧城市/储能/车联网"
+    },
+    {
+      "name": "共达电声",
+      "code": "2655",
+      "price": 37.77,
+      "change_pct": 9.99,
+      "board_type": "主板",
+      "concepts": "苹果概念/小米概念/消费电子"
+    },
+    {
+      "name": "*ST威领",
+      "code": "2667",
+      "price": 19.21,
+      "change_pct": 10.02,
+      "board_type": "主板",
+      "concepts": "ST板块/高端装备/锂电池"
+    },
+    {
+      "name": "亿利达",
+      "code": "2686",
+      "price": 6.72,
+      "change_pct": 9.98,
+      "board_type": "主板",
+      "concepts": "水利建设/阿里概念/汽车电子"
+    },
+    {
+      "name": "湖南白银",
+      "code": "2716",
+      "price": 10.42,
+      "change_pct": 10.03,
+      "board_type": "主板",
+      "concepts": "黄金概念/稀土永磁"
+    },
+    {
+      "name": "沃特股份",
+      "code": "2886",
+      "price": 21.24,
+      "change_pct": 9.99,
+      "board_type": "主板",
+      "concepts": "国防军工/5G概念/核电核能"
+    },
+    {
+      "name": "宇环数控",
+      "code": "2903",
+      "price": 33.74,
+      "change_pct": 10.01,
+      "board_type": "主板",
+      "concepts": "苹果概念/小米概念/消费电子"
+    },
+    {
+      "name": "和远气体",
+      "code": "2971",
+      "price": 46.61,
+      "change_pct": 10.01,
+      "board_type": "主板",
+      "concepts": "燃料电池/氢能源/芯片"
+    },
+    {
+      "name": "豪美新材",
+      "code": "2988",
+      "price": 24.11,
+      "change_pct": 9.99,
+      "board_type": "主板",
+      "concepts": "含可转债/光伏/华为汽车"
+    },
+    {
+      "name": "金富科技",
+      "code": "3018",
+      "price": 43.02,
+      "change_pct": 10.0,
+      "board_type": "主板",
+      "concepts": "东数西算/液冷服务"
+    },
+    {
+      "name": "中瓷电子",
+      "code": "3031",
+      "price": 142.04,
+      "change_pct": 10.0,
+      "board_type": "主板",
+      "concepts": "5G概念/卫星导航/华为海思"
+    },
+    {
+      "name": "北陆药业",
+      "code": "300016",
+      "price": 10.44,
+      "change_pct": 20.0,
+      "board_type": "创业板",
+      "concepts": "创投概念/基因概念/创新药"
+    },
+    {
+      "name": "日科化学",
+      "code": "300214",
+      "price": 12.9,
+      "change_pct": 20.0,
+      "board_type": "创业板",
+      "concepts": "锂电池/数据中心/新材料"
+    },
+    {
+      "name": "*ST泉为",
+      "code": "300716",
+      "price": 19.03,
+      "change_pct": 17.61,
+      "board_type": "创业板",
+      "concepts": "ST板块/碳中和/光伏"
+    },
+    {
+      "name": "博汇股份",
+      "code": "300839",
+      "price": 12.47,
+      "change_pct": 20.02,
+      "board_type": "创业板",
+      "concepts": "氢能源/新材料/东数西算"
+    },
+    {
+      "name": "肯特股份",
+      "code": "301591",
+      "price": 37.78,
+      "change_pct": 20.01,
+      "board_type": "创业板",
+      "concepts": "国防军工/核电核能/风电"
+    },
+    {
+      "name": "诺德股份",
+      "code": "600110",
+      "price": 10.74,
+      "change_pct": 10.04,
+      "board_type": "主板",
+      "concepts": "粤港澳/国防军工/核电核能"
+    },
+    {
+      "name": "旭光电子",
+      "code": "600353",
+      "price": 38.28,
+      "change_pct": 10.0,
+      "board_type": "主板",
+      "concepts": "国防军工/5G概念/核电核能"
+    },
+    {
+      "name": "江钨装备",
+      "code": "600397",
+      "price": 18.14,
+      "change_pct": 10.01,
+      "board_type": "主板",
+      "concepts": ""
+    },
+    {
+      "name": "士兰微",
+      "code": "600460",
+      "price": 35.89,
+      "change_pct": 9.99,
+      "board_type": "主板",
+      "concepts": "光伏/风电/小米概念"
+    },
+    {
+      "name": "精达股份",
+      "code": "600577",
+      "price": 8.66,
+      "change_pct": 10.04,
+      "board_type": "主板",
+      "concepts": "国防军工/特斯拉/高压快充"
+    },
+    {
+      "name": "新华百货",
+      "code": "600785",
+      "price": 9.74,
+      "change_pct": 10.06,
+      "board_type": "主板",
+      "concepts": "新零售/抖音概念/粮食概念"
+    },
+    {
+      "name": "杭齿前进",
+      "code": "601177",
+      "price": 13.95,
+      "change_pct": 10.02,
+      "board_type": "主板",
+      "concepts": "核电核能/风电/工业互联"
+    },
+    {
+      "name": "福达合金",
+      "code": "603045",
+      "price": 57.24,
+      "change_pct": 9.99,
+      "board_type": "主板",
+      "concepts": "5G概念/黄金概念/高铁"
+    },
+    {
+      "name": "可川科技",
+      "code": "603052",
+      "price": 61.46,
+      "change_pct": 10.01,
+      "board_type": "主板",
+      "concepts": "固态电池/消费电子/OLED概念"
+    },
+    {
+      "name": "宿迁联盛",
+      "code": "603065",
+      "price": 17.33,
+      "change_pct": 10.03,
+      "board_type": "主板",
+      "concepts": "光伏/节能环保/职业教育"
+    },
+    {
+      "name": "圣达生物",
+      "code": "603079",
+      "price": 14.03,
+      "change_pct": 10.04,
+      "board_type": "主板",
+      "concepts": "维生素/合成生物"
+    },
+    {
+      "name": "越剑智能",
+      "code": "603095",
+      "price": 15.26,
+      "change_pct": 10.02,
+      "board_type": "主板",
+      "concepts": "高端装备/机器视觉/工业互联"
+    },
+    {
+      "name": "水发燃气",
+      "code": "603318",
+      "price": 9.54,
+      "change_pct": 10.03,
+      "board_type": "主板",
+      "concepts": "氢能源/天然气/绿色电力"
+    },
+    {
+      "name": "天洋新材",
+      "code": "603330",
+      "price": 9.97,
+      "change_pct": 10.04,
+      "board_type": "主板",
+      "concepts": "TOPCon/消费电子/汽车电子"
+    },
+    {
+      "name": "福华尚纬",
+      "code": "603333",
+      "price": 9.85,
+      "change_pct": 10.06,
+      "board_type": "主板",
+      "concepts": "核电核能/风电/水利建设"
+    },
+    {
+      "name": "科森科技",
+      "code": "603626",
+      "price": 18.65,
+      "change_pct": 10.03,
+      "board_type": "主板",
+      "concepts": "固态电池/苹果概念/消费电子"
+    },
+    {
+      "name": "秦安股份",
+      "code": "603758",
+      "price": 11.76,
+      "change_pct": 10.01,
+      "board_type": "主板",
+      "concepts": "消费电子/人形机器"
+    },
+    {
+      "name": "瑞斯康达",
+      "code": "603803",
+      "price": 11.32,
+      "change_pct": 10.01,
+      "board_type": "主板",
+      "concepts": "5G概念/边缘计算/信息安全"
+    },
+    {
+      "name": "*ST四通",
+      "code": "603838",
+      "price": 11.72,
+      "change_pct": 10.05,
+      "board_type": "主板",
+      "concepts": "ST板块/智能家居"
+    },
+    {
+      "name": "哈森股份",
+      "code": "603958",
+      "price": 20.55,
+      "change_pct": 10.01,
+      "board_type": "主板",
+      "concepts": "3D打印/苹果概念/消费电子"
+    },
+    {
+      "name": "近岸蛋白",
+      "code": "688137",
+      "price": 80.99,
+      "change_pct": 20.0,
+      "board_type": "科创板",
+      "concepts": "免疫治疗/CXO概念/合成生物"
+    },
+    {
+      "name": "康希诺",
+      "code": "688185",
+      "price": 77.32,
+      "change_pct": 20.01,
+      "board_type": "科创板",
+      "concepts": "含H股/生物疫苗/CXO概念"
+    },
+    {
+      "name": "深科达",
+      "code": "688328",
+      "price": 91.16,
+      "change_pct": 19.99,
+      "board_type": "科创板",
+      "concepts": "小米概念/存储芯片/智能穿戴"
+    },
+    {
+      "name": "键凯科技",
+      "code": "688356",
+      "price": 107.34,
+      "change_pct": 20.0,
+      "board_type": "科创板",
+      "concepts": "创新药/3D打印"
+    }
+  ],
+  "limit_down_stocks": [
+    {
+      "name": "京粮控股",
+      "code": "505",
+      "price": 6.74,
+      "change_pct": -10.01,
+      "board_type": "主板",
+      "concepts": "海南自贸/一带一路/含B股"
+    },
+    {
+      "name": "*ST萃华",
+      "code": "2731",
+      "price": 1.16,
+      "change_pct": -10.08,
+      "board_type": "主板",
+      "concepts": "ST板块/黄金概念/锂电池"
+    },
+    {
+      "name": "哈三联",
+      "code": "2900",
+      "price": 13.77,
+      "change_pct": -10.0,
+      "board_type": "主板",
+      "concepts": "仿制药/创新药/医美概念"
+    },
+    {
+      "name": "*ST易录",
+      "code": "300212",
+      "price": 7.67,
+      "change_pct": -11.74,
+      "board_type": "创业板",
+      "concepts": "一带一路/雄安新区/ST板块"
+    },
+    {
+      "name": "开开实业",
+      "code": "600272",
+      "price": 16.5,
+      "change_pct": -9.98,
+      "board_type": "主板",
+      "concepts": "上海自贸/含B股/民营医院"
+    },
+    {
+      "name": "万向德农",
+      "code": "600371",
+      "price": 7.74,
+      "change_pct": -10.0,
+      "board_type": "主板",
+      "concepts": "乡村振兴/种业/化肥概念"
+    },
+    {
+      "name": "哈药股份",
+      "code": "600664",
+      "price": 8.17,
+      "change_pct": -10.02,
+      "board_type": "主板",
+      "concepts": "基因概念/维生素/仿制药"
+    },
+    {
+      "name": "宝泰隆",
+      "code": "601011",
+      "price": 2.88,
+      "change_pct": -10.0,
+      "board_type": "主板",
+      "concepts": "碳中和/氢能源/石墨烯"
+    },
+    {
+      "name": "百合股份",
+      "code": "603102",
+      "price": 39.72,
+      "change_pct": -9.99,
+      "board_type": "主板",
+      "concepts": "维生素/婴童概念/NMN概念"
+    },
+    {
+      "name": "海阳科技",
+      "code": "603382",
+      "price": 20.34,
+      "change_pct": -10.0,
+      "board_type": "主板",
+      "concepts": "工业互联/绿色电力"
+    },
+    {
+      "name": "红四方",
+      "code": "603395",
+      "price": 27.58,
+      "change_pct": -9.99,
+      "board_type": "主板",
+      "concepts": "化肥概念"
+    },
+    {
+      "name": "美诺华",
+      "code": "603538",
+      "price": 28.51,
+      "change_pct": -10.01,
+      "board_type": "主板",
+      "concepts": "CXO概念/辅助生殖/肝炎概念"
+    },
+    {
+      "name": "百合花",
+      "code": "603823",
+      "price": 77.75,
+      "change_pct": -10.0,
+      "board_type": "主板",
+      "concepts": "钠电池/分散染料/光刻机"
+    },
+    {
+      "name": "一鸣食品",
+      "code": "605179",
+      "price": 31.55,
+      "change_pct": -9.99,
+      "board_type": "主板",
+      "concepts": "乡村振兴/婴童概念/新零售"
+    }
+  ],
+  "stock_top100_change": [
+    {
+      "name": "博汇股份",
+      "code": "300839",
+      "price": 12.47,
+      "change_pct": 20.02,
+      "amount_yi": 2.26,
+      "board_type": "创业板",
+      "concepts": "氢能源/新材料/东数西算"
+    },
+    {
+      "name": "肯特股份",
+      "code": "301591",
+      "price": 37.78,
+      "change_pct": 20.01,
+      "amount_yi": 3.81,
+      "board_type": "创业板",
+      "concepts": "国防军工/核电核能/风电"
+    },
+    {
+      "name": "康希诺",
+      "code": "688185",
+      "price": 77.32,
+      "change_pct": 20.01,
+      "amount_yi": 18.91,
+      "board_type": "科创板",
+      "concepts": "含H股/生物疫苗/CXO概念"
+    },
+    {
+      "name": "北陆药业",
+      "code": "300016",
+      "price": 10.44,
+      "change_pct": 20.0,
+      "amount_yi": 12.3,
+      "board_type": "创业板",
+      "concepts": "创投概念/基因概念/创新药"
+    },
+    {
+      "name": "日科化学",
+      "code": "300214",
+      "price": 12.9,
+      "change_pct": 20.0,
+      "amount_yi": 7.9,
+      "board_type": "创业板",
+      "concepts": "锂电池/数据中心/新材料"
+    },
+    {
+      "name": "近岸蛋白",
+      "code": "688137",
+      "price": 80.99,
+      "change_pct": 20.0,
+      "amount_yi": 7.95,
+      "board_type": "科创板",
+      "concepts": "免疫治疗/CXO概念/合成生物"
+    },
+    {
+      "name": "键凯科技",
+      "code": "688356",
+      "price": 107.34,
+      "change_pct": 20.0,
+      "amount_yi": 3.51,
+      "board_type": "科创板",
+      "concepts": "创新药/3D打印"
+    },
+    {
+      "name": "深科达",
+      "code": "688328",
+      "price": 91.16,
+      "change_pct": 19.99,
+      "amount_yi": 11.03,
+      "board_type": "科创板",
+      "concepts": "小米概念/存储芯片/智能穿戴"
+    },
+    {
+      "name": "*ST泉为",
+      "code": "300716",
+      "price": 19.03,
+      "change_pct": 17.61,
+      "amount_yi": 1.06,
+      "board_type": "创业板",
+      "concepts": "ST板块/碳中和/光伏"
+    },
+    {
+      "name": "南大环境",
+      "code": "300864",
+      "price": 24.1,
+      "change_pct": 14.98,
+      "amount_yi": 2.3,
+      "board_type": "创业板",
+      "concepts": "碳中和/水利建设/节能环保"
+    },
+    {
+      "name": "金博股份",
+      "code": "688598",
+      "price": 39.85,
+      "change_pct": 14.54,
+      "amount_yi": 12.72,
+      "board_type": "科创板",
+      "concepts": "固态电池/钠电池/氢能源"
+    },
+    {
+      "name": "金盘科技",
+      "code": "688676",
+      "price": 76.0,
+      "change_pct": 12.91,
+      "amount_yi": 27.53,
+      "board_type": "科创板",
+      "concepts": "海南自贸/含可转债/高端装备"
+    },
+    {
+      "name": "南风股份",
+      "code": "300004",
+      "price": 9.88,
+      "change_pct": 12.53,
+      "amount_yi": 9.25,
+      "board_type": "创业板",
+      "concepts": "一带一路/粤港澳/核电核能"
+    },
+    {
+      "name": "锦富技术",
+      "code": "300128",
+      "price": 4.95,
+      "change_pct": 12.5,
+      "amount_yi": 3.69,
+      "board_type": "创业板",
+      "concepts": "光伏/锂电池/BC电池"
+    },
+    {
+      "name": "熙菱信息",
+      "code": "300588",
+      "price": 22.45,
+      "change_pct": 11.47,
+      "amount_yi": 1.95,
+      "board_type": "创业板",
+      "concepts": "安防服务/信息安全/国产软件"
+    },
+    {
+      "name": "斯莱克",
+      "code": "300382",
+      "price": 17.58,
+      "change_pct": 10.84,
+      "amount_yi": 6.75,
+      "board_type": "创业板",
+      "concepts": "锂电池/新能源车/工业互联"
+    },
+    {
+      "name": "概伦电子",
+      "code": "688206",
+      "price": 43.3,
+      "change_pct": 10.8,
+      "amount_yi": 6.64,
+      "board_type": "科创板",
+      "concepts": "存储芯片/EDA概念"
+    },
+    {
+      "name": "华民股份",
+      "code": "300345",
+      "price": 9.37,
+      "change_pct": 10.63,
+      "amount_yi": 7.69,
+      "board_type": "创业板",
+      "concepts": "军民融合/碳中和/光伏"
+    },
+    {
+      "name": "族兴新材",
+      "code": "920078",
+      "price": 19.92,
+      "change_pct": 10.61,
+      "amount_yi": 1.21,
+      "board_type": "北交所",
+      "concepts": "次新股/核污防治"
+    },
+    {
+      "name": "天利科技",
+      "code": "300399",
+      "price": 18.71,
+      "change_pct": 10.51,
+      "amount_yi": 3.75,
+      "board_type": "创业板",
+      "concepts": "5G概念/创投概念/阿里概念"
+    },
+    {
+      "name": "国仪公司-U",
+      "code": "688828",
+      "price": 89.59,
+      "change_pct": 10.39,
+      "amount_yi": 10.24,
+      "board_type": "科创板",
+      "concepts": "次新股/高端装备/量子科技"
+    },
+    {
+      "name": "勤上股份",
+      "code": "2638",
+      "price": 4.13,
+      "change_pct": 10.13,
+      "amount_yi": 3.17,
+      "board_type": "主板",
+      "concepts": "智慧城市/储能/车联网"
+    },
+    {
+      "name": "深中华A",
+      "code": "17",
+      "price": 7.11,
+      "change_pct": 10.06,
+      "amount_yi": 2.94,
+      "board_type": "主板",
+      "concepts": "粤港澳/含B股/黄金概念"
+    },
+    {
+      "name": "新华百货",
+      "code": "600785",
+      "price": 9.74,
+      "change_pct": 10.06,
+      "amount_yi": 0.5,
+      "board_type": "主板",
+      "concepts": "新零售/抖音概念/粮食概念"
+    },
+    {
+      "name": "福华尚纬",
+      "code": "603333",
+      "price": 9.85,
+      "change_pct": 10.06,
+      "amount_yi": 1.82,
+      "board_type": "主板",
+      "concepts": "核电核能/风电/水利建设"
+    },
+    {
+      "name": "*ST四通",
+      "code": "603838",
+      "price": 11.72,
+      "change_pct": 10.05,
+      "amount_yi": 0.65,
+      "board_type": "主板",
+      "concepts": "ST板块/智能家居"
+    },
+    {
+      "name": "汉森制药",
+      "code": "2412",
+      "price": 10.19,
+      "change_pct": 10.04,
+      "amount_yi": 2.3,
+      "board_type": "主板",
+      "concepts": "创新药/幽门菌/肝炎概念"
+    },
+    {
+      "name": "诺德股份",
+      "code": "600110",
+      "price": 10.74,
+      "change_pct": 10.04,
+      "amount_yi": 22.85,
+      "board_type": "主板",
+      "concepts": "粤港澳/国防军工/核电核能"
+    },
+    {
+      "name": "精达股份",
+      "code": "600577",
+      "price": 8.66,
+      "change_pct": 10.04,
+      "amount_yi": 10.26,
+      "board_type": "主板",
+      "concepts": "国防军工/特斯拉/高压快充"
+    },
+    {
+      "name": "圣达生物",
+      "code": "603079",
+      "price": 14.03,
+      "change_pct": 10.04,
+      "amount_yi": 1.61,
+      "board_type": "主板",
+      "concepts": "维生素/合成生物"
+    },
+    {
+      "name": "天洋新材",
+      "code": "603330",
+      "price": 9.97,
+      "change_pct": 10.04,
+      "amount_yi": 11.27,
+      "board_type": "主板",
+      "concepts": "TOPCon/消费电子/汽车电子"
+    },
+    {
+      "name": "贝瑞基因",
+      "code": "710",
+      "price": 10.31,
+      "change_pct": 10.03,
+      "amount_yi": 5.92,
+      "board_type": "主板",
+      "concepts": "基因概念/腾讯概念/大数据"
+    },
+    {
+      "name": "达 意 隆",
+      "code": "2209",
+      "price": 13.16,
+      "change_pct": 10.03,
+      "amount_yi": 2.06,
+      "board_type": "主板",
+      "concepts": "智能机器/工业互联/新型工业"
+    },
+    {
+      "name": "德尔未来",
+      "code": "2631",
+      "price": 9.54,
+      "change_pct": 10.03,
+      "amount_yi": 3.77,
+      "board_type": "主板",
+      "concepts": "节能环保/石墨烯/核污防治"
+    },
+    {
+      "name": "湖南白银",
+      "code": "2716",
+      "price": 10.42,
+      "change_pct": 10.03,
+      "amount_yi": 43.13,
+      "board_type": "主板",
+      "concepts": "黄金概念/稀土永磁"
+    },
+    {
+      "name": "宿迁联盛",
+      "code": "603065",
+      "price": 17.33,
+      "change_pct": 10.03,
+      "amount_yi": 5.85,
+      "board_type": "主板",
+      "concepts": "光伏/节能环保/职业教育"
+    },
+    {
+      "name": "水发燃气",
+      "code": "603318",
+      "price": 9.54,
+      "change_pct": 10.03,
+      "amount_yi": 4.17,
+      "board_type": "主板",
+      "concepts": "氢能源/天然气/绿色电力"
+    },
+    {
+      "name": "科森科技",
+      "code": "603626",
+      "price": 18.65,
+      "change_pct": 10.03,
+      "amount_yi": 8.01,
+      "board_type": "主板",
+      "concepts": "固态电池/苹果概念/消费电子"
+    },
+    {
+      "name": "国光电器",
+      "code": "2045",
+      "price": 9.11,
+      "change_pct": 10.02,
+      "amount_yi": 4.9,
+      "board_type": "主板",
+      "concepts": "粤港澳/创投概念/锂电池"
+    },
+    {
+      "name": "星网锐捷",
+      "code": "2396",
+      "price": 33.17,
+      "change_pct": 10.02,
+      "amount_yi": 24.06,
+      "board_type": "主板",
+      "concepts": "海峡西岸/5G概念/物联网"
+    },
+    {
+      "name": "通鼎互联",
+      "code": "2491",
+      "price": 21.2,
+      "change_pct": 10.02,
+      "amount_yi": 72.63,
+      "board_type": "主板",
+      "concepts": "5G概念/固态电池/信息安全"
+    },
+    {
+      "name": "*ST威领",
+      "code": "2667",
+      "price": 19.21,
+      "change_pct": 10.02,
+      "amount_yi": 5.85,
+      "board_type": "主板",
+      "concepts": "ST板块/高端装备/锂电池"
+    },
+    {
+      "name": "杭齿前进",
+      "code": "601177",
+      "price": 13.95,
+      "change_pct": 10.02,
+      "amount_yi": 1.29,
+      "board_type": "主板",
+      "concepts": "核电核能/风电/工业互联"
+    },
+    {
+      "name": "越剑智能",
+      "code": "603095",
+      "price": 15.26,
+      "change_pct": 10.02,
+      "amount_yi": 1.17,
+      "board_type": "主板",
+      "concepts": "高端装备/机器视觉/工业互联"
+    },
+    {
+      "name": "盛达资源",
+      "code": "603",
+      "price": 36.61,
+      "change_pct": 10.01,
+      "amount_yi": 33.55,
+      "board_type": "主板",
+      "concepts": "黄金概念/镍金属"
+    },
+    {
+      "name": "宇环数控",
+      "code": "2903",
+      "price": 33.74,
+      "change_pct": 10.01,
+      "amount_yi": 8.57,
+      "board_type": "主板",
+      "concepts": "苹果概念/小米概念/消费电子"
+    },
+    {
+      "name": "和远气体",
+      "code": "2971",
+      "price": 46.61,
+      "change_pct": 10.01,
+      "amount_yi": 3.24,
+      "board_type": "主板",
+      "concepts": "燃料电池/氢能源/芯片"
+    },
+    {
+      "name": "江钨装备",
+      "code": "600397",
+      "price": 18.14,
+      "change_pct": 10.01,
+      "amount_yi": 18.13,
+      "board_type": "主板",
+      "concepts": ""
+    },
+    {
+      "name": "可川科技",
+      "code": "603052",
+      "price": 61.46,
+      "change_pct": 10.01,
+      "amount_yi": 2.72,
+      "board_type": "主板",
+      "concepts": "固态电池/消费电子/OLED概念"
+    },
+    {
+      "name": "秦安股份",
+      "code": "603758",
+      "price": 11.76,
+      "change_pct": 10.01,
+      "amount_yi": 3.83,
+      "board_type": "主板",
+      "concepts": "消费电子/人形机器"
+    },
+    {
+      "name": "瑞斯康达",
+      "code": "603803",
+      "price": 11.32,
+      "change_pct": 10.01,
+      "amount_yi": 2.61,
+      "board_type": "主板",
+      "concepts": "5G概念/边缘计算/信息安全"
+    },
+    {
+      "name": "哈森股份",
+      "code": "603958",
+      "price": 20.55,
+      "change_pct": 10.01,
+      "amount_yi": 3.13,
+      "board_type": "主板",
+      "concepts": "3D打印/苹果概念/消费电子"
+    },
+    {
+      "name": "融捷股份",
+      "code": "2192",
+      "price": 72.51,
+      "change_pct": 10.0,
+      "amount_yi": 19.72,
+      "board_type": "主板",
+      "concepts": "粤港澳/稀缺资源/锂电池"
+    },
+    {
+      "name": "飞龙股份",
+      "code": "2536",
+      "price": 46.97,
+      "change_pct": 10.0,
+      "amount_yi": 16.53,
+      "board_type": "主板",
+      "concepts": "一带一路/国防军工/燃料电池"
+    },
+    {
+      "name": "金富科技",
+      "code": "3018",
+      "price": 43.02,
+      "change_pct": 10.0,
+      "amount_yi": 3.76,
+      "board_type": "主板",
+      "concepts": "东数西算/液冷服务"
+    },
+    {
+      "name": "中瓷电子",
+      "code": "3031",
+      "price": 142.04,
+      "change_pct": 10.0,
+      "amount_yi": 22.03,
+      "board_type": "主板",
+      "concepts": "5G概念/卫星导航/华为海思"
+    },
+    {
+      "name": "旭光电子",
+      "code": "600353",
+      "price": 38.28,
+      "change_pct": 10.0,
+      "amount_yi": 37.83,
+      "board_type": "主板",
+      "concepts": "国防军工/5G概念/核电核能"
+    },
+    {
+      "name": "高新发展",
+      "code": "628",
+      "price": 45.35,
+      "change_pct": 9.99,
+      "amount_yi": 7.32,
+      "board_type": "主板",
+      "concepts": "物联网/创投概念/节能环保"
+    },
+    {
+      "name": "东信和平",
+      "code": "2017",
+      "price": 14.53,
+      "change_pct": 9.99,
+      "amount_yi": 4.71,
+      "board_type": "主板",
+      "concepts": "一带一路/粤港澳/5G概念"
+    },
+    {
+      "name": "共达电声",
+      "code": "2655",
+      "price": 37.77,
+      "change_pct": 9.99,
+      "amount_yi": 12.02,
+      "board_type": "主板",
+      "concepts": "苹果概念/小米概念/消费电子"
+    },
+    {
+      "name": "沃特股份",
+      "code": "2886",
+      "price": 21.24,
+      "change_pct": 9.99,
+      "amount_yi": 3.5,
+      "board_type": "主板",
+      "concepts": "国防军工/5G概念/核电核能"
+    },
+    {
+      "name": "豪美新材",
+      "code": "2988",
+      "price": 24.11,
+      "change_pct": 9.99,
+      "amount_yi": 2.8,
+      "board_type": "主板",
+      "concepts": "含可转债/光伏/华为汽车"
+    },
+    {
+      "name": "士兰微",
+      "code": "600460",
+      "price": 35.89,
+      "change_pct": 9.99,
+      "amount_yi": 26.99,
+      "board_type": "主板",
+      "concepts": "光伏/风电/小米概念"
+    },
+    {
+      "name": "福达合金",
+      "code": "603045",
+      "price": 57.24,
+      "change_pct": 9.99,
+      "amount_yi": 4.78,
+      "board_type": "主板",
+      "concepts": "5G概念/黄金概念/高铁"
+    },
+    {
+      "name": "亿利达",
+      "code": "2686",
+      "price": 6.72,
+      "change_pct": 9.98,
+      "amount_yi": 2.38,
+      "board_type": "主板",
+      "concepts": "水利建设/阿里概念/汽车电子"
+    },
+    {
+      "name": "楚天龙",
+      "code": "3040",
+      "price": 12.79,
+      "change_pct": 9.97,
+      "amount_yi": 3.98,
+      "board_type": "主板",
+      "concepts": "5G概念/物联网/华为鸿蒙"
+    },
+    {
+      "name": "*ST英飞",
+      "code": "2528",
+      "price": 5.63,
+      "change_pct": 9.96,
+      "amount_yi": 1.63,
+      "board_type": "主板",
+      "concepts": "ST板块/军民融合/5G概念"
+    },
+    {
+      "name": "国星光电",
+      "code": "2449",
+      "price": 7.07,
+      "change_pct": 9.95,
+      "amount_yi": 3.06,
+      "board_type": "主板",
+      "concepts": "小米概念/消费电子/汽车电子"
+    },
+    {
+      "name": "中 关 村",
+      "code": "931",
+      "price": 5.09,
+      "change_pct": 9.94,
+      "amount_yi": 3.19,
+      "board_type": "主板",
+      "concepts": "雄安新区/创投概念/仿制药"
+    },
+    {
+      "name": "双鹭药业",
+      "code": "2038",
+      "price": 7.08,
+      "change_pct": 9.94,
+      "amount_yi": 4.15,
+      "board_type": "主板",
+      "concepts": "创投概念/生物疫苗/基因概念"
+    },
+    {
+      "name": "白银有色",
+      "code": "601212",
+      "price": 6.09,
+      "change_pct": 9.93,
+      "amount_yi": 20.16,
+      "board_type": "主板",
+      "concepts": "黄金概念/超导概念/镍金属"
+    },
+    {
+      "name": "银禧科技",
+      "code": "300221",
+      "price": 14.4,
+      "change_pct": 9.84,
+      "amount_yi": 5.37,
+      "board_type": "创业板",
+      "concepts": "5G概念/创投概念/碳纤维"
+    },
+    {
+      "name": "海森药业",
+      "code": "1367",
+      "price": 21.8,
+      "change_pct": 9.16,
+      "amount_yi": 2.36,
+      "board_type": "主板",
+      "concepts": "合成生物"
+    },
+    {
+      "name": "上海艾录",
+      "code": "301062",
+      "price": 7.3,
+      "change_pct": 9.12,
+      "amount_yi": 1.19,
+      "board_type": "创业板",
+      "concepts": "含可转债/光伏/食品安全"
+    },
+    {
+      "name": "*ST集友",
+      "code": "603429",
+      "price": 9.05,
+      "change_pct": 9.04,
+      "amount_yi": 0.46,
+      "board_type": "主板",
+      "concepts": "ST板块/烟草概念/新型烟草"
+    },
+    {
+      "name": "*ST亚士",
+      "code": "603378",
+      "price": 6.13,
+      "change_pct": 8.88,
+      "amount_yi": 1.38,
+      "board_type": "主板",
+      "concepts": "ST板块/AI智能体"
+    },
+    {
+      "name": "金刚光伏",
+      "code": "300093",
+      "price": 25.93,
+      "change_pct": 8.86,
+      "amount_yi": 6.65,
+      "board_type": "创业板",
+      "concepts": "光伏/风电/HJT电池"
+    },
+    {
+      "name": "拓斯达",
+      "code": "300607",
+      "price": 35.57,
+      "change_pct": 8.81,
+      "amount_yi": 14.3,
+      "board_type": "创业板",
+      "concepts": "一带一路/物联网/高端装备"
+    },
+    {
+      "name": "ST云网",
+      "code": "2306",
+      "price": 2.12,
+      "change_pct": 8.72,
+      "amount_yi": 0.86,
+      "board_type": "主板",
+      "concepts": "ST板块/TOPCon/BC电池"
+    },
+    {
+      "name": "万润新能",
+      "code": "688275",
+      "price": 85.91,
+      "change_pct": 8.64,
+      "amount_yi": 7.0,
+      "board_type": "科创板",
+      "concepts": "碳中和/固态电池/钠电池"
+    },
+    {
+      "name": "力合微",
+      "code": "688589",
+      "price": 19.9,
+      "change_pct": 8.62,
+      "amount_yi": 2.26,
+      "board_type": "科创板",
+      "concepts": "粤港澳/含可转债/高铁"
+    },
+    {
+      "name": "晓程科技",
+      "code": "300139",
+      "price": 53.68,
+      "change_pct": 8.55,
+      "amount_yi": 35.58,
+      "board_type": "创业板",
+      "concepts": "一带一路/黄金概念/芯片"
+    },
+    {
+      "name": "朗威股份",
+      "code": "301202",
+      "price": 39.77,
+      "change_pct": 8.42,
+      "amount_yi": 2.13,
+      "board_type": "创业板",
+      "concepts": "腾讯概念/换电概念/云计算"
+    },
+    {
+      "name": "麦格米特",
+      "code": "2851",
+      "price": 128.06,
+      "change_pct": 8.27,
+      "amount_yi": 42.59,
+      "board_type": "主板",
+      "concepts": "一带一路/光伏/风电"
+    },
+    {
+      "name": "中化国际",
+      "code": "600500",
+      "price": 5.51,
+      "change_pct": 8.25,
+      "amount_yi": 14.76,
+      "board_type": "主板",
+      "concepts": "锂电池/代糖概念/虫害防治"
+    },
+    {
+      "name": "三元基因",
+      "code": "920344",
+      "price": 26.8,
+      "change_pct": 8.24,
+      "amount_yi": 3.47,
+      "board_type": "北交所",
+      "concepts": "基因概念/创新药/免疫治疗"
+    },
+    {
+      "name": "开勒股份",
+      "code": "301070",
+      "price": 69.07,
+      "change_pct": 8.23,
+      "amount_yi": 3.42,
+      "board_type": "创业板",
+      "concepts": "光伏/锂电池/华为算力"
+    },
+    {
+      "name": "福赛科技",
+      "code": "301529",
+      "price": 107.31,
+      "change_pct": 8.23,
+      "amount_yi": 5.52,
+      "board_type": "创业板",
+      "concepts": "5G概念/汽车电子/中俄贸易"
+    },
+    {
+      "name": "宁波精达",
+      "code": "603088",
+      "price": 9.61,
+      "change_pct": 8.22,
+      "amount_yi": 1.73,
+      "board_type": "主板",
+      "concepts": "高端装备/氢能源/小米概念"
+    },
+    {
+      "name": "华大智造",
+      "code": "688114",
+      "price": 74.79,
+      "change_pct": 8.22,
+      "amount_yi": 24.22,
+      "board_type": "科创板",
+      "concepts": "基因概念/人脑工程/合成生物"
+    },
+    {
+      "name": "国城矿业",
+      "code": "688",
+      "price": 33.28,
+      "change_pct": 8.19,
+      "amount_yi": 9.71,
+      "board_type": "主板",
+      "concepts": "黄金概念/锂电池/锂矿"
+    },
+    {
+      "name": "艾艾精工",
+      "code": "603580",
+      "price": 80.78,
+      "change_pct": 8.01,
+      "amount_yi": 14.43,
+      "board_type": "主板",
+      "concepts": "消费电子/聚氨酯"
+    },
+    {
+      "name": "川润股份",
+      "code": "2272",
+      "price": 15.59,
+      "change_pct": 7.96,
+      "amount_yi": 7.89,
+      "board_type": "主板",
+      "concepts": "碳中和/高端装备/核电核能"
+    },
+    {
+      "name": "国瓷材料",
+      "code": "300285",
+      "price": 67.86,
+      "change_pct": 7.85,
+      "amount_yi": 91.73,
+      "board_type": "创业板",
+      "concepts": "国防军工/5G概念/锂电池"
+    },
+    {
+      "name": "世名科技",
+      "code": "300522",
+      "price": 14.82,
+      "change_pct": 7.7,
+      "amount_yi": 3.53,
+      "board_type": "创业板",
+      "concepts": "5G概念/固态电池/光刻机"
+    },
+    {
+      "name": "天华新能",
+      "code": "300390",
+      "price": 65.47,
+      "change_pct": 7.68,
+      "amount_yi": 40.33,
+      "board_type": "创业板",
+      "concepts": "锂电池/固态电池/锂矿"
+    },
+    {
+      "name": "三维化学",
+      "code": "2469",
+      "price": 6.49,
+      "change_pct": 7.63,
+      "amount_yi": 2.06,
+      "board_type": "主板",
+      "concepts": "一带一路/氢能源/节能环保"
+    },
+    {
+      "name": "东田微",
+      "code": "301183",
+      "price": 242.41,
+      "change_pct": 7.56,
+      "amount_yi": 28.99,
+      "board_type": "创业板",
+      "concepts": "小米概念/消费电子/汽车电子"
+    },
+    {
+      "name": "航宇科技",
+      "code": "688239",
+      "price": 48.21,
+      "change_pct": 7.42,
+      "amount_yi": 4.51,
+      "board_type": "科创板",
+      "concepts": "含可转债/大飞机/高端装备"
+    },
+    {
+      "name": "宝光股份",
+      "code": "600379",
+      "price": 15.52,
+      "change_pct": 7.4,
+      "amount_yi": 4.2,
+      "board_type": "主板",
+      "concepts": "国防军工/风电/燃料电池"
+    }
+  ],
+  "stock_top100_drop": [
+    {
+      "name": "秋乐种业",
+      "code": "920087",
+      "price": 14.27,
+      "change_pct": -15.21,
+      "amount_yi": 3.35,
+      "board_type": "北交所",
+      "concepts": "乡村振兴/种业/粮食概念"
+    },
+    {
+      "name": "金利华电",
+      "code": "300069",
+      "price": 27.0,
+      "change_pct": -12.08,
+      "amount_yi": 6.6,
+      "board_type": "创业板",
+      "concepts": "核电核能/燃料电池/特高压"
+    },
+    {
+      "name": "华兰疫苗",
+      "code": "301207",
+      "price": 17.85,
+      "change_pct": -11.85,
+      "amount_yi": 4.0,
+      "board_type": "创业板",
+      "concepts": "生物疫苗/肝炎概念"
+    },
+    {
+      "name": "神农种业",
+      "code": "300189",
+      "price": 5.59,
+      "change_pct": -11.83,
+      "amount_yi": 15.1,
+      "board_type": "创业板",
+      "concepts": "海南自贸/水产品/乡村振兴"
+    },
+    {
+      "name": "华绿生物",
+      "code": "300970",
+      "price": 19.18,
+      "change_pct": -11.78,
+      "amount_yi": 5.78,
+      "board_type": "创业板",
+      "concepts": "乡村振兴/合成生物"
+    },
+    {
+      "name": "*ST易录",
+      "code": "300212",
+      "price": 7.67,
+      "change_pct": -11.74,
+      "amount_yi": 2.39,
+      "board_type": "创业板",
+      "concepts": "一带一路/雄安新区/ST板块"
+    },
+    {
+      "name": "安科生物",
+      "code": "300009",
+      "price": 8.97,
+      "change_pct": -11.63,
+      "amount_yi": 13.84,
+      "board_type": "创业板",
+      "concepts": "基因概念/创新药/免疫治疗"
+    },
+    {
+      "name": "莱美药业",
+      "code": "300006",
+      "price": 5.27,
+      "change_pct": -11.28,
+      "amount_yi": 7.19,
+      "board_type": "创业板",
+      "concepts": "创新药/免疫治疗/智能医疗"
+    },
+    {
+      "name": "博腾股份",
+      "code": "300363",
+      "price": 21.89,
+      "change_pct": -10.58,
+      "amount_yi": 14.98,
+      "board_type": "创业板",
+      "concepts": "创新药/免疫治疗/CXO概念"
+    },
+    {
+      "name": "*ST萃华",
+      "code": "2731",
+      "price": 1.16,
+      "change_pct": -10.08,
+      "amount_yi": 0.45,
+      "board_type": "主板",
+      "concepts": "ST板块/黄金概念/锂电池"
+    },
+    {
+      "name": "优宁维",
+      "code": "301166",
+      "price": 30.64,
+      "change_pct": -10.04,
+      "amount_yi": 3.36,
+      "board_type": "创业板",
+      "concepts": "基因概念/免疫治疗/跨境电商"
+    },
+    {
+      "name": "哈药股份",
+      "code": "600664",
+      "price": 8.17,
+      "change_pct": -10.02,
+      "amount_yi": 36.8,
+      "board_type": "主板",
+      "concepts": "基因概念/维生素/仿制药"
+    },
+    {
+      "name": "京粮控股",
+      "code": "505",
+      "price": 6.74,
+      "change_pct": -10.01,
+      "amount_yi": 4.25,
+      "board_type": "主板",
+      "concepts": "海南自贸/一带一路/含B股"
+    },
+    {
+      "name": "美诺华",
+      "code": "603538",
+      "price": 28.51,
+      "change_pct": -10.01,
+      "amount_yi": 12.36,
+      "board_type": "主板",
+      "concepts": "CXO概念/辅助生殖/肝炎概念"
+    },
+    {
+      "name": "哈三联",
+      "code": "2900",
+      "price": 13.77,
+      "change_pct": -10.0,
+      "amount_yi": 2.62,
+      "board_type": "主板",
+      "concepts": "仿制药/创新药/医美概念"
+    },
+    {
+      "name": "万向德农",
+      "code": "600371",
+      "price": 7.74,
+      "change_pct": -10.0,
+      "amount_yi": 2.31,
+      "board_type": "主板",
+      "concepts": "乡村振兴/种业/化肥概念"
+    },
+    {
+      "name": "宝泰隆",
+      "code": "601011",
+      "price": 2.88,
+      "change_pct": -10.0,
+      "amount_yi": 1.82,
+      "board_type": "主板",
+      "concepts": "碳中和/氢能源/石墨烯"
+    },
+    {
+      "name": "海阳科技",
+      "code": "603382",
+      "price": 20.34,
+      "change_pct": -10.0,
+      "amount_yi": 1.6,
+      "board_type": "主板",
+      "concepts": "工业互联/绿色电力"
+    },
+    {
+      "name": "百合花",
+      "code": "603823",
+      "price": 77.75,
+      "change_pct": -10.0,
+      "amount_yi": 8.03,
+      "board_type": "主板",
+      "concepts": "钠电池/分散染料/光刻机"
+    },
+    {
+      "name": "百合股份",
+      "code": "603102",
+      "price": 39.72,
+      "change_pct": -9.99,
+      "amount_yi": 2.84,
+      "board_type": "主板",
+      "concepts": "维生素/婴童概念/NMN概念"
+    },
+    {
+      "name": "红四方",
+      "code": "603395",
+      "price": 27.58,
+      "change_pct": -9.99,
+      "amount_yi": 2.73,
+      "board_type": "主板",
+      "concepts": "化肥概念"
+    },
+    {
+      "name": "一鸣食品",
+      "code": "605179",
+      "price": 31.55,
+      "change_pct": -9.99,
+      "amount_yi": 6.09,
+      "board_type": "主板",
+      "concepts": "乡村振兴/婴童概念/新零售"
+    },
+    {
+      "name": "开开实业",
+      "code": "600272",
+      "price": 16.5,
+      "change_pct": -9.98,
+      "amount_yi": 2.4,
+      "board_type": "主板",
+      "concepts": "上海自贸/含B股/民营医院"
+    },
+    {
+      "name": "传智教育",
+      "code": "3032",
+      "price": 10.76,
+      "change_pct": -9.96,
+      "amount_yi": 5.15,
+      "board_type": "主板",
+      "concepts": "阿里概念/华为鸿蒙/智能机器"
+    },
+    {
+      "name": "康泰生物",
+      "code": "300601",
+      "price": 13.03,
+      "change_pct": -9.95,
+      "amount_yi": 10.81,
+      "board_type": "创业板",
+      "concepts": "含可转债/生物疫苗/创新药"
+    },
+    {
+      "name": "陕西能源",
+      "code": "1286",
+      "price": 9.51,
+      "change_pct": -9.94,
+      "amount_yi": 7.25,
+      "board_type": "主板",
+      "concepts": "充电桩/换电概念/临界发电"
+    },
+    {
+      "name": "红棉股份",
+      "code": "523",
+      "price": 3.18,
+      "change_pct": -9.92,
+      "amount_yi": 4.77,
+      "board_type": "主板",
+      "concepts": "粤港澳/创投概念/代糖概念"
+    },
+    {
+      "name": "双英集团",
+      "code": "920059",
+      "price": 15.62,
+      "change_pct": -9.87,
+      "amount_yi": 2.15,
+      "board_type": "北交所",
+      "concepts": "次新股"
+    },
+    {
+      "name": "诚迈科技",
+      "code": "300598",
+      "price": 32.93,
+      "change_pct": -9.78,
+      "amount_yi": 7.85,
+      "board_type": "创业板",
+      "concepts": "物联网/水利建设/阿里概念"
+    },
+    {
+      "name": "任子行",
+      "code": "300311",
+      "price": 5.52,
+      "change_pct": -9.66,
+      "amount_yi": 4.03,
+      "board_type": "创业板",
+      "concepts": "创投概念/云计算/网络游戏"
+    },
+    {
+      "name": "义翘神州",
+      "code": "301047",
+      "price": 118.8,
+      "change_pct": -9.66,
+      "amount_yi": 20.84,
+      "board_type": "创业板",
+      "concepts": "免疫治疗/CXO概念/智能医疗"
+    },
+    {
+      "name": "圣湘生物",
+      "code": "688289",
+      "price": 15.78,
+      "change_pct": -9.57,
+      "amount_yi": 3.06,
+      "board_type": "科创板",
+      "concepts": "基因概念/创新药/阿里概念"
+    },
+    {
+      "name": "华特达因",
+      "code": "915",
+      "price": 23.7,
+      "change_pct": -9.54,
+      "amount_yi": 3.36,
+      "board_type": "主板",
+      "concepts": "维生素/创新药/婴童概念"
+    },
+    {
+      "name": "数据港",
+      "code": "603881",
+      "price": 27.33,
+      "change_pct": -9.5,
+      "amount_yi": 24.59,
+      "board_type": "主板",
+      "concepts": "雄安新区/阿里概念/腾讯概念"
+    },
+    {
+      "name": "天山生物",
+      "code": "300313",
+      "price": 12.8,
+      "change_pct": -9.48,
+      "amount_yi": 5.56,
+      "board_type": "创业板",
+      "concepts": "土地流转/赛马概念/新零售"
+    },
+    {
+      "name": "和元生物",
+      "code": "688238",
+      "price": 7.28,
+      "change_pct": -9.45,
+      "amount_yi": 5.3,
+      "board_type": "科创板",
+      "concepts": "上海自贸/基因概念/免疫治疗"
+    },
+    {
+      "name": "灵康药业",
+      "code": "603669",
+      "price": 5.48,
+      "change_pct": -9.42,
+      "amount_yi": 2.48,
+      "board_type": "主板",
+      "concepts": "含可转债/创新药/CXO概念"
+    },
+    {
+      "name": "康农种业",
+      "code": "920403",
+      "price": 19.31,
+      "change_pct": -9.39,
+      "amount_yi": 1.15,
+      "board_type": "北交所",
+      "concepts": "乡村振兴/种业/粮食概念"
+    },
+    {
+      "name": "太极集团",
+      "code": "600129",
+      "price": 15.07,
+      "change_pct": -9.38,
+      "amount_yi": 6.64,
+      "board_type": "主板",
+      "concepts": "维生素/仿制药/创新药"
+    },
+    {
+      "name": "前沿生物-U",
+      "code": "688221",
+      "price": 20.0,
+      "change_pct": -9.38,
+      "amount_yi": 5.14,
+      "board_type": "科创板",
+      "concepts": "创新药"
+    },
+    {
+      "name": "奥锐特",
+      "code": "605116",
+      "price": 19.95,
+      "change_pct": -9.32,
+      "amount_yi": 2.5,
+      "board_type": "主板",
+      "concepts": "含可转债/仿制药/创新药"
+    },
+    {
+      "name": "罗 牛 山",
+      "code": "735",
+      "price": 5.43,
+      "change_pct": -9.2,
+      "amount_yi": 6.77,
+      "board_type": "主板",
+      "concepts": "海南自贸/猪肉/鸡肉"
+    },
+    {
+      "name": "珍宝岛",
+      "code": "603567",
+      "price": 5.64,
+      "change_pct": -9.18,
+      "amount_yi": 3.51,
+      "board_type": "主板",
+      "concepts": "仿制药/创新药/AI医疗"
+    },
+    {
+      "name": "登海种业",
+      "code": "2041",
+      "price": 9.26,
+      "change_pct": -9.04,
+      "amount_yi": 4.8,
+      "board_type": "主板",
+      "concepts": "乡村振兴/人造肉/种业"
+    },
+    {
+      "name": "森萱医药",
+      "code": "920946",
+      "price": 10.19,
+      "change_pct": -9.02,
+      "amount_yi": 2.32,
+      "board_type": "北交所",
+      "concepts": ""
+    },
+    {
+      "name": "澳洋健康",
+      "code": "2172",
+      "price": 4.04,
+      "change_pct": -9.01,
+      "amount_yi": 7.1,
+      "board_type": "主板",
+      "concepts": "基因概念/婴童概念/养老概念"
+    },
+    {
+      "name": "北新建材",
+      "code": "786",
+      "price": 16.98,
+      "change_pct": -8.95,
+      "amount_yi": 10.7,
+      "board_type": "主板",
+      "concepts": "雄安新区/BIPV概念/装配建筑"
+    },
+    {
+      "name": "德力佳",
+      "code": "603092",
+      "price": 43.11,
+      "change_pct": -8.94,
+      "amount_yi": 1.79,
+      "board_type": "主板",
+      "concepts": "次新股/高端装备/风电"
+    },
+    {
+      "name": "浙江医药",
+      "code": "600216",
+      "price": 13.23,
+      "change_pct": -8.88,
+      "amount_yi": 8.38,
+      "board_type": "主板",
+      "concepts": "钠电池/维生素/创新药"
+    },
+    {
+      "name": "罗普斯金",
+      "code": "2333",
+      "price": 5.21,
+      "change_pct": -8.76,
+      "amount_yi": 2.23,
+      "board_type": "主板",
+      "concepts": "光伏/节能环保/苹果概念"
+    },
+    {
+      "name": "欧福蛋业",
+      "code": "920371",
+      "price": 7.41,
+      "change_pct": -8.74,
+      "amount_yi": 0.38,
+      "board_type": "北交所",
+      "concepts": "预制菜"
+    },
+    {
+      "name": "美迪西",
+      "code": "688202",
+      "price": 100.47,
+      "change_pct": -8.66,
+      "amount_yi": 9.26,
+      "board_type": "科创板",
+      "concepts": "仿制药/创新药/CXO概念"
+    },
+    {
+      "name": "聚星科技",
+      "code": "920111",
+      "price": 29.15,
+      "change_pct": -8.62,
+      "amount_yi": 1.61,
+      "board_type": "北交所",
+      "concepts": ""
+    },
+    {
+      "name": "迈威生物-U",
+      "code": "688062",
+      "price": 31.17,
+      "change_pct": -8.59,
+      "amount_yi": 4.33,
+      "board_type": "科创板",
+      "concepts": "含H股/创新药"
+    },
+    {
+      "name": "睿智医药",
+      "code": "300149",
+      "price": 10.38,
+      "change_pct": -8.55,
+      "amount_yi": 5.58,
+      "board_type": "创业板",
+      "concepts": "创新药/免疫治疗/CXO概念"
+    },
+    {
+      "name": "泰诺麦博-U",
+      "code": "688806",
+      "price": 25.56,
+      "change_pct": -8.55,
+      "amount_yi": 2.44,
+      "board_type": "科创板",
+      "concepts": "次新股/创新药"
+    },
+    {
+      "name": "山河药辅",
+      "code": "300452",
+      "price": 12.77,
+      "change_pct": -8.52,
+      "amount_yi": 2.15,
+      "board_type": "创业板",
+      "concepts": "含可转债/仿制药/医美概念"
+    },
+    {
+      "name": "金迪克",
+      "code": "688670",
+      "price": 15.95,
+      "change_pct": -8.49,
+      "amount_yi": 0.96,
+      "board_type": "科创板",
+      "concepts": "生物疫苗"
+    },
+    {
+      "name": "塞力医疗",
+      "code": "603716",
+      "price": 15.84,
+      "change_pct": -8.44,
+      "amount_yi": 4.0,
+      "board_type": "主板",
+      "concepts": "生物疫苗/创新药/免疫治疗"
+    },
+    {
+      "name": "博济医药",
+      "code": "300404",
+      "price": 14.43,
+      "change_pct": -8.32,
+      "amount_yi": 10.67,
+      "board_type": "创业板",
+      "concepts": "创新药/免疫治疗/CXO概念"
+    },
+    {
+      "name": "天味食品",
+      "code": "603317",
+      "price": 13.44,
+      "change_pct": -8.32,
+      "amount_yi": 2.86,
+      "board_type": "主板",
+      "concepts": ""
+    },
+    {
+      "name": "金能科技",
+      "code": "603113",
+      "price": 5.09,
+      "change_pct": -8.29,
+      "amount_yi": 2.31,
+      "board_type": "主板",
+      "concepts": "光伏/氢能源"
+    },
+    {
+      "name": "中诚咨询",
+      "code": "920003",
+      "price": 15.49,
+      "change_pct": -8.29,
+      "amount_yi": 0.19,
+      "board_type": "北交所",
+      "concepts": "次新股"
+    },
+    {
+      "name": "阿拉丁",
+      "code": "688179",
+      "price": 20.89,
+      "change_pct": -8.22,
+      "amount_yi": 5.17,
+      "board_type": "科创板",
+      "concepts": "新材料/合成生物"
+    },
+    {
+      "name": "爱丽家居",
+      "code": "603221",
+      "price": 26.26,
+      "change_pct": -8.18,
+      "amount_yi": 6.21,
+      "board_type": "主板",
+      "concepts": ""
+    },
+    {
+      "name": "鲁信创投",
+      "code": "600783",
+      "price": 17.1,
+      "change_pct": -8.16,
+      "amount_yi": 5.64,
+      "board_type": "主板",
+      "concepts": "创投概念/代糖概念"
+    },
+    {
+      "name": "福元医药",
+      "code": "601089",
+      "price": 16.66,
+      "change_pct": -8.16,
+      "amount_yi": 2.54,
+      "board_type": "主板",
+      "concepts": "创新药/辅助生殖"
+    },
+    {
+      "name": "中粮糖业",
+      "code": "600737",
+      "price": 14.56,
+      "change_pct": -8.14,
+      "amount_yi": 15.17,
+      "board_type": "主板",
+      "concepts": "乡村振兴"
+    },
+    {
+      "name": "贝达药业",
+      "code": "300558",
+      "price": 51.18,
+      "change_pct": -8.11,
+      "amount_yi": 15.95,
+      "board_type": "创业板",
+      "concepts": "基因概念/创新药/免疫治疗"
+    },
+    {
+      "name": "誉衡药业",
+      "code": "2437",
+      "price": 4.35,
+      "change_pct": -8.03,
+      "amount_yi": 29.95,
+      "board_type": "主板",
+      "concepts": "基因概念/维生素/创新药"
+    },
+    {
+      "name": "舒泰神",
+      "code": "300204",
+      "price": 22.18,
+      "change_pct": -7.89,
+      "amount_yi": 8.21,
+      "board_type": "创业板",
+      "concepts": "创新药/免疫治疗/辅助生殖"
+    },
+    {
+      "name": "凯莱英",
+      "code": "2821",
+      "price": 168.1,
+      "change_pct": -7.84,
+      "amount_yi": 35.07,
+      "board_type": "主板",
+      "concepts": "含H股/创新药/CXO概念"
+    },
+    {
+      "name": "奥赛康",
+      "code": "2755",
+      "price": 12.91,
+      "change_pct": -7.79,
+      "amount_yi": 3.49,
+      "board_type": "主板",
+      "concepts": "仿制药/创新药/幽门菌"
+    },
+    {
+      "name": "张  裕Ａ",
+      "code": "869",
+      "price": 16.0,
+      "change_pct": -7.78,
+      "amount_yi": 0.83,
+      "board_type": "主板",
+      "concepts": "含B股/旅游概念"
+    },
+    {
+      "name": "诚达药业",
+      "code": "301201",
+      "price": 35.8,
+      "change_pct": -7.66,
+      "amount_yi": 5.71,
+      "board_type": "创业板",
+      "concepts": "创新药/免疫治疗/CXO概念"
+    },
+    {
+      "name": "悦康药业",
+      "code": "688658",
+      "price": 14.31,
+      "change_pct": -7.62,
+      "amount_yi": 7.44,
+      "board_type": "科创板",
+      "concepts": "仿制药/创新药/免疫治疗"
+    },
+    {
+      "name": "亨迪药业",
+      "code": "301211",
+      "price": 12.47,
+      "change_pct": -7.49,
+      "amount_yi": 4.38,
+      "board_type": "创业板",
+      "concepts": "维生素/CXO概念/肝炎概念"
+    },
+    {
+      "name": "君实生物-U",
+      "code": "688180",
+      "price": 37.42,
+      "change_pct": -7.49,
+      "amount_yi": 11.76,
+      "board_type": "科创板",
+      "concepts": "上海自贸/含H股/生物疫苗"
+    },
+    {
+      "name": "超研股份",
+      "code": "301602",
+      "price": 16.64,
+      "change_pct": -7.45,
+      "amount_yi": 1.94,
+      "board_type": "创业板",
+      "concepts": "核电核能/水利建设/宠物经济"
+    },
+    {
+      "name": "神州细胞",
+      "code": "688520",
+      "price": 37.89,
+      "change_pct": -7.45,
+      "amount_yi": 2.55,
+      "board_type": "科创板",
+      "concepts": "生物疫苗/基因概念/创新药"
+    },
+    {
+      "name": "红太阳",
+      "code": "525",
+      "price": 4.26,
+      "change_pct": -7.39,
+      "amount_yi": 1.98,
+      "board_type": "主板",
+      "concepts": "维生素/草甘膦/乡村振兴"
+    },
+    {
+      "name": "上海新阳",
+      "code": "300236",
+      "price": 88.7,
+      "change_pct": -7.38,
+      "amount_yi": 15.48,
+      "board_type": "创业板",
+      "concepts": "芯片/存储芯片/智能穿戴"
+    },
+    {
+      "name": "深粮控股",
+      "code": "19",
+      "price": 6.36,
+      "change_pct": -7.29,
+      "amount_yi": 2.07,
+      "board_type": "主板",
+      "concepts": "一带一路/含B股/预制菜"
+    },
+    {
+      "name": "中石科技",
+      "code": "300684",
+      "price": 84.1,
+      "change_pct": -7.25,
+      "amount_yi": 20.87,
+      "board_type": "创业板",
+      "concepts": "一带一路/5G概念/石墨烯"
+    },
+    {
+      "name": "镇海股份",
+      "code": "603637",
+      "price": 13.04,
+      "change_pct": -7.25,
+      "amount_yi": 2.3,
+      "board_type": "主板",
+      "concepts": "碳中和/氢能源/节能环保"
+    },
+    {
+      "name": "百克生物",
+      "code": "688276",
+      "price": 17.36,
+      "change_pct": -7.22,
+      "amount_yi": 3.67,
+      "board_type": "科创板",
+      "concepts": "生物疫苗"
+    },
+    {
+      "name": "金 螳 螂",
+      "code": "2081",
+      "price": 5.15,
+      "change_pct": -7.21,
+      "amount_yi": 21.28,
+      "board_type": "主板",
+      "concepts": "一带一路/数据中心/芯片"
+    },
+    {
+      "name": "诺诚健华",
+      "code": "688428",
+      "price": 29.6,
+      "change_pct": -7.21,
+      "amount_yi": 4.1,
+      "board_type": "科创板",
+      "concepts": "含H股/创新药"
+    },
+    {
+      "name": "海普瑞",
+      "code": "2399",
+      "price": 10.47,
+      "change_pct": -7.18,
+      "amount_yi": 2.49,
+      "board_type": "主板",
+      "concepts": "含H股/生物疫苗/创新药"
+    },
+    {
+      "name": "金戈新材",
+      "code": "920083",
+      "price": 41.04,
+      "change_pct": -7.15,
+      "amount_yi": 2.54,
+      "board_type": "北交所",
+      "concepts": "粤港澳/次新股/CPO概念"
+    },
+    {
+      "name": "昂利康",
+      "code": "2940",
+      "price": 26.39,
+      "change_pct": -7.11,
+      "amount_yi": 5.69,
+      "board_type": "主板",
+      "concepts": "维生素/创新药/幽门菌"
+    },
+    {
+      "name": "新赣江",
+      "code": "920367",
+      "price": 27.53,
+      "change_pct": -7.09,
+      "amount_yi": 2.04,
+      "board_type": "北交所",
+      "concepts": "维生素/创新药"
+    },
+    {
+      "name": "普蕊斯",
+      "code": "301257",
+      "price": 48.52,
+      "change_pct": -7.07,
+      "amount_yi": 2.9,
+      "board_type": "创业板",
+      "concepts": "创新药/免疫治疗/CXO概念"
+    },
+    {
+      "name": "泽璟制药-U",
+      "code": "688266",
+      "price": 128.71,
+      "change_pct": -6.96,
+      "amount_yi": 11.35,
+      "board_type": "科创板",
+      "concepts": "创新药/免疫治疗/智能医疗"
+    },
+    {
+      "name": "*ST卓然",
+      "code": "688121",
+      "price": 1.74,
+      "change_pct": -6.95,
+      "amount_yi": 0.16,
+      "board_type": "科创板",
+      "concepts": "ST板块/碳中和"
+    },
+    {
+      "name": "燕京啤酒",
+      "code": "729",
+      "price": 11.41,
+      "change_pct": -6.93,
+      "amount_yi": 7.43,
+      "board_type": "主板",
+      "concepts": ""
+    },
+    {
+      "name": "九典制药",
+      "code": "300705",
+      "price": 11.57,
+      "change_pct": -6.92,
+      "amount_yi": 2.85,
+      "board_type": "创业板",
+      "concepts": "含可转债/创新药/CXO概念"
+    },
+    {
+      "name": "麒麟信安",
+      "code": "688152",
+      "price": 33.1,
+      "change_pct": -6.87,
+      "amount_yi": 2.2,
+      "board_type": "科创板",
+      "concepts": "云计算/信息安全/养老概念"
+    },
+    {
+      "name": "西藏药业",
+      "code": "600211",
+      "price": 38.99,
+      "change_pct": -6.86,
+      "amount_yi": 5.68,
+      "board_type": "主板",
+      "concepts": "生物疫苗/基因概念/创新药"
+    },
+    {
+      "name": "*ST特迅",
+      "code": "2227",
+      "price": 6.33,
+      "change_pct": -6.77,
+      "amount_yi": 0.46,
+      "board_type": "主板",
+      "concepts": "ST板块/核电核能/风电"
+    }
+  ],
+  "stock_top100_amount": [
+    {
+      "name": "中际旭创",
+      "code": "300308",
+      "price": 943.0,
+      "change_pct": 4.29,
+      "amount_yi": 266.86,
+      "board_type": "创业板",
+      "concepts": "通达信88/含H股/5G概念"
+    },
+    {
+      "name": "新易盛",
+      "code": "300502",
+      "price": 442.0,
+      "change_pct": 6.76,
+      "amount_yi": 207.93,
+      "board_type": "创业板",
+      "concepts": "通达信88/5G概念/数据中心"
+    },
+    {
+      "name": "长鑫科技",
+      "code": "688825",
+      "price": 58.0,
+      "change_pct": 0.75,
+      "amount_yi": 161.08,
+      "board_type": "科创板",
+      "concepts": "次新股/阿里概念/腾讯概念"
+    },
+    {
+      "name": "天孚通信",
+      "code": "300394",
+      "price": 273.08,
+      "change_pct": -1.15,
+      "amount_yi": 140.56,
+      "board_type": "创业板",
+      "concepts": "通达信88/5G概念/数据中心"
+    },
+    {
+      "name": "兆易创新",
+      "code": "603986",
+      "price": 409.06,
+      "change_pct": 1.38,
+      "amount_yi": 138.68,
+      "board_type": "主板",
+      "concepts": "含H股/小米概念/汽车电子"
+    },
+    {
+      "name": "寒武纪",
+      "code": "688256",
+      "price": 1035.0,
+      "change_pct": 2.39,
+      "amount_yi": 124.47,
+      "board_type": "科创板",
+      "concepts": "通达信88/阿里概念/边缘计算"
+    },
+    {
+      "name": "东山精密",
+      "code": "2384",
+      "price": 201.08,
+      "change_pct": 1.73,
+      "amount_yi": 104.02,
+      "board_type": "主板",
+      "concepts": "通达信88/5G概念/苹果概念"
+    },
+    {
+      "name": "XD紫金矿",
+      "code": "601899",
+      "price": 34.74,
+      "change_pct": 2.69,
+      "amount_yi": 103.39,
+      "board_type": "主板",
+      "concepts": "通达信88/含H股/稀缺资源"
+    },
+    {
+      "name": "亨通光电",
+      "code": "600487",
+      "price": 62.18,
+      "change_pct": 0.26,
+      "amount_yi": 102.64,
+      "board_type": "主板",
+      "concepts": "5G概念/物联网/创投概念"
+    },
+    {
+      "name": "药明康德",
+      "code": "603259",
+      "price": 162.86,
+      "change_pct": -3.0,
+      "amount_yi": 93.85,
+      "board_type": "主板",
+      "concepts": "通达信88/含H股/基因概念"
+    },
+    {
+      "name": "国瓷材料",
+      "code": "300285",
+      "price": 67.86,
+      "change_pct": 7.85,
+      "amount_yi": 91.73,
+      "board_type": "创业板",
+      "concepts": "国防军工/5G概念/锂电池"
+    },
+    {
+      "name": "生益科技",
+      "code": "600183",
+      "price": 132.8,
+      "change_pct": 5.16,
+      "amount_yi": 87.23,
+      "board_type": "主板",
+      "concepts": "5G概念/石墨烯/汽车电子"
+    },
+    {
+      "name": "中国巨石",
+      "code": "600176",
+      "price": 42.04,
+      "change_pct": 1.5,
+      "amount_yi": 85.94,
+      "board_type": "主板",
+      "concepts": "光伏/风电/新材料"
+    },
+    {
+      "name": "沃森生物",
+      "code": "300142",
+      "price": 16.1,
+      "change_pct": 6.48,
+      "amount_yi": 81.79,
+      "board_type": "创业板",
+      "concepts": "生物疫苗/创新药/合成生物"
+    },
+    {
+      "name": "宁德时代",
+      "code": "300750",
+      "price": 391.15,
+      "change_pct": 1.6,
+      "amount_yi": 80.14,
+      "board_type": "创业板",
+      "concepts": "通达信88/海峡西岸/含H股"
+    },
+    {
+      "name": "京东方Ａ",
+      "code": "725",
+      "price": 6.0,
+      "change_pct": 1.69,
+      "amount_yi": 77.89,
+      "board_type": "主板",
+      "concepts": "含B股/物联网/光伏"
+    },
+    {
+      "name": "太辰光",
+      "code": "300570",
+      "price": 214.46,
+      "change_pct": 0.5,
+      "amount_yi": 76.68,
+      "board_type": "创业板",
+      "concepts": "5G概念/数据中心/芯片"
+    },
+    {
+      "name": "长电科技",
+      "code": "600584",
+      "price": 78.57,
+      "change_pct": -1.14,
+      "amount_yi": 76.46,
+      "board_type": "主板",
+      "concepts": "物联网/苹果概念/华为海思"
+    },
+    {
+      "name": "通鼎互联",
+      "code": "2491",
+      "price": 21.2,
+      "change_pct": 10.02,
+      "amount_yi": 72.63,
+      "board_type": "主板",
+      "concepts": "5G概念/固态电池/信息安全"
+    },
+    {
+      "name": "风华高科",
+      "code": "636",
+      "price": 54.67,
+      "change_pct": 2.98,
+      "amount_yi": 67.81,
+      "board_type": "主板",
+      "concepts": "粤港澳/5G概念/创投概念"
+    },
+    {
+      "name": "通富微电",
+      "code": "2156",
+      "price": 63.88,
+      "change_pct": 1.16,
+      "amount_yi": 62.37,
+      "board_type": "主板",
+      "concepts": "物联网/创投概念/华为海思"
+    },
+    {
+      "name": "云南锗业",
+      "code": "2428",
+      "price": 100.88,
+      "change_pct": -2.59,
+      "amount_yi": 62.31,
+      "board_type": "主板",
+      "concepts": "稀缺资源/光伏/卫星导航"
+    },
+    {
+      "name": "德明利",
+      "code": "1309",
+      "price": 415.12,
+      "change_pct": 4.28,
+      "amount_yi": 62.08,
+      "board_type": "主板",
+      "concepts": "粤港澳/汽车电子/数据中心"
+    },
+    {
+      "name": "恒瑞医药",
+      "code": "600276",
+      "price": 47.74,
+      "change_pct": -3.56,
+      "amount_yi": 61.09,
+      "board_type": "主板",
+      "concepts": "通达信88/含H股/创投概念"
+    },
+    {
+      "name": "光迅科技",
+      "code": "2281",
+      "price": 178.58,
+      "change_pct": 3.14,
+      "amount_yi": 60.43,
+      "board_type": "主板",
+      "concepts": "5G概念/阿里概念/腾讯概念"
+    },
+    {
+      "name": "沪电股份",
+      "code": "2463",
+      "price": 121.21,
+      "change_pct": 6.03,
+      "amount_yi": 59.52,
+      "board_type": "主板",
+      "concepts": "通达信88/5G概念/汽车电子"
+    },
+    {
+      "name": "中国平安",
+      "code": "601318",
+      "price": 53.35,
+      "change_pct": 2.32,
+      "amount_yi": 59.41,
+      "board_type": "主板",
+      "concepts": "含H股/智能医疗/家庭医生"
+    },
+    {
+      "name": "普冉股份",
+      "code": "688766",
+      "price": 463.65,
+      "change_pct": -3.48,
+      "amount_yi": 58.95,
+      "board_type": "科创板",
+      "concepts": "小米概念/汽车电子/MCU芯片"
+    },
+    {
+      "name": "胜宏科技",
+      "code": "300476",
+      "price": 253.74,
+      "change_pct": 0.11,
+      "amount_yi": 57.99,
+      "board_type": "创业板",
+      "concepts": "通达信88/粤港澳/含H股"
+    },
+    {
+      "name": "中钨高新",
+      "code": "657",
+      "price": 68.14,
+      "change_pct": 5.73,
+      "amount_yi": 55.8,
+      "board_type": "主板",
+      "concepts": "海南自贸/国防军工/创投概念"
+    },
+    {
+      "name": "XD有研新",
+      "code": "600206",
+      "price": 54.24,
+      "change_pct": -4.27,
+      "amount_yi": 55.76,
+      "board_type": "主板",
+      "concepts": "国防军工/5G概念/稀土永磁"
+    },
+    {
+      "name": "紫光股份",
+      "code": "938",
+      "price": 36.44,
+      "change_pct": 2.19,
+      "amount_yi": 55.1,
+      "board_type": "主板",
+      "concepts": "5G概念/物联网/阿里概念"
+    },
+    {
+      "name": "源杰科技",
+      "code": "688498",
+      "price": 1587.0,
+      "change_pct": 2.72,
+      "amount_yi": 54.66,
+      "board_type": "科创板",
+      "concepts": "汽车芯片/CPO概念/光通信"
+    },
+    {
+      "name": "XD山东黄",
+      "code": "600547",
+      "price": 37.05,
+      "change_pct": 4.96,
+      "amount_yi": 54.4,
+      "board_type": "主板",
+      "concepts": "含H股/稀缺资源/黄金概念"
+    },
+    {
+      "name": "立讯精密",
+      "code": "2475",
+      "price": 54.65,
+      "change_pct": 2.46,
+      "amount_yi": 53.83,
+      "board_type": "主板",
+      "concepts": "通达信88/粤港澳/含H股"
+    },
+    {
+      "name": "中微公司",
+      "code": "688012",
+      "price": 362.5,
+      "change_pct": -0.82,
+      "amount_yi": 53.3,
+      "board_type": "科创板",
+      "concepts": "存储芯片/MiniLED/区块链"
+    },
+    {
+      "name": "海光信息",
+      "code": "688041",
+      "price": 246.21,
+      "change_pct": -0.05,
+      "amount_yi": 52.56,
+      "board_type": "科创板",
+      "concepts": "通达信88/水利建设/阿里概念"
+    },
+    {
+      "name": "C宇树-W",
+      "code": "688836",
+      "price": 672.41,
+      "change_pct": -2.12,
+      "amount_yi": 51.39,
+      "board_type": "科创板",
+      "concepts": "次新股/高端装备"
+    },
+    {
+      "name": "中天科技",
+      "code": "600522",
+      "price": 33.43,
+      "change_pct": 1.8,
+      "amount_yi": 51.31,
+      "board_type": "主板",
+      "concepts": "5G概念/碳中和/航运概念"
+    },
+    {
+      "name": "兴业银锡",
+      "code": "426",
+      "price": 40.88,
+      "change_pct": 6.02,
+      "amount_yi": 50.61,
+      "board_type": "主板",
+      "concepts": "黄金概念/钴金属/镍金属"
+    },
+    {
+      "name": "工业富联",
+      "code": "601138",
+      "price": 62.84,
+      "change_pct": 1.14,
+      "amount_yi": 49.62,
+      "board_type": "主板",
+      "concepts": "5G概念/物联网/创投概念"
+    },
+    {
+      "name": "赤峰黄金",
+      "code": "600988",
+      "price": 49.43,
+      "change_pct": 7.22,
+      "amount_yi": 49.24,
+      "board_type": "主板",
+      "concepts": "含H股/稀缺资源/黄金概念"
+    },
+    {
+      "name": "剑桥科技",
+      "code": "603083",
+      "price": 180.97,
+      "change_pct": 1.05,
+      "amount_yi": 48.34,
+      "board_type": "主板",
+      "concepts": "含H股/5G概念/边缘计算"
+    },
+    {
+      "name": "三环集团",
+      "code": "300408",
+      "price": 113.9,
+      "change_pct": 2.14,
+      "amount_yi": 48.05,
+      "board_type": "创业板",
+      "concepts": "含H股/5G概念/燃料电池"
+    },
+    {
+      "name": "仕佳光子",
+      "code": "688313",
+      "price": 158.0,
+      "change_pct": -3.66,
+      "amount_yi": 46.76,
+      "board_type": "科创板",
+      "concepts": "CPO概念/光通信"
+    },
+    {
+      "name": "华正新材",
+      "code": "603186",
+      "price": 172.37,
+      "change_pct": 5.1,
+      "amount_yi": 46.32,
+      "board_type": "主板",
+      "concepts": "5G概念/固态电池/消费电子"
+    },
+    {
+      "name": "永鼎股份",
+      "code": "600105",
+      "price": 39.72,
+      "change_pct": 2.24,
+      "amount_yi": 45.71,
+      "board_type": "主板",
+      "concepts": "国防军工/5G概念/核电核能"
+    },
+    {
+      "name": "康龙化成",
+      "code": "300759",
+      "price": 47.98,
+      "change_pct": -5.74,
+      "amount_yi": 44.93,
+      "board_type": "创业板",
+      "concepts": "含H股/创新药/CXO概念"
+    },
+    {
+      "name": "多氟多",
+      "code": "2407",
+      "price": 36.15,
+      "change_pct": 0.39,
+      "amount_yi": 44.33,
+      "board_type": "主板",
+      "concepts": "创投概念/锂电池/固态电池"
+    },
+    {
+      "name": "兴森科技",
+      "code": "2436",
+      "price": 35.35,
+      "change_pct": 4.55,
+      "amount_yi": 44.11,
+      "board_type": "主板",
+      "concepts": "粤港澳/5G概念/华为海思"
+    },
+    {
+      "name": "烽火通信",
+      "code": "600498",
+      "price": 40.7,
+      "change_pct": 5.71,
+      "amount_yi": 43.26,
+      "board_type": "主板",
+      "concepts": "国防军工/5G概念/高铁"
+    },
+    {
+      "name": "湖南白银",
+      "code": "2716",
+      "price": 10.42,
+      "change_pct": 10.03,
+      "amount_yi": 43.13,
+      "board_type": "主板",
+      "concepts": "黄金概念/稀土永磁"
+    },
+    {
+      "name": "利通电子",
+      "code": "603629",
+      "price": 125.97,
+      "change_pct": -3.52,
+      "amount_yi": 43.13,
+      "board_type": "主板",
+      "concepts": "腾讯概念/小米概念/消费电子"
+    },
+    {
+      "name": "贵州茅台",
+      "code": "600519",
+      "price": 1272.83,
+      "change_pct": -1.45,
+      "amount_yi": 42.78,
+      "board_type": "主板",
+      "concepts": "通达信88/白酒概念/乡村振兴"
+    },
+    {
+      "name": "澜起科技",
+      "code": "688008",
+      "price": 200.55,
+      "change_pct": 0.72,
+      "amount_yi": 42.6,
+      "board_type": "科创板",
+      "concepts": "含H股/云计算/存储芯片"
+    },
+    {
+      "name": "麦格米特",
+      "code": "2851",
+      "price": 128.06,
+      "change_pct": 8.27,
+      "amount_yi": 42.59,
+      "board_type": "主板",
+      "concepts": "一带一路/光伏/风电"
+    },
+    {
+      "name": "佰维存储",
+      "code": "688525",
+      "price": 238.96,
+      "change_pct": 1.83,
+      "amount_yi": 41.83,
+      "board_type": "科创板",
+      "concepts": "阿里概念/小米概念/汽车芯片"
+    },
+    {
+      "name": "太极实业",
+      "code": "600667",
+      "price": 21.44,
+      "change_pct": 1.08,
+      "amount_yi": 41.81,
+      "board_type": "主板",
+      "concepts": "存储芯片/OLED概念/BIPV概念"
+    },
+    {
+      "name": "北方华创",
+      "code": "2371",
+      "price": 714.43,
+      "change_pct": 0.26,
+      "amount_yi": 41.54,
+      "board_type": "主板",
+      "concepts": "通达信88/锂电池/华为海思"
+    },
+    {
+      "name": "景旺电子",
+      "code": "603228",
+      "price": 94.84,
+      "change_pct": 6.3,
+      "amount_yi": 41.12,
+      "board_type": "主板",
+      "concepts": "5G概念/卫星导航/特斯拉"
+    },
+    {
+      "name": "国际复材",
+      "code": "301526",
+      "price": 32.43,
+      "change_pct": -0.18,
+      "amount_yi": 40.53,
+      "board_type": "创业板",
+      "concepts": "5G概念/光伏/风电"
+    },
+    {
+      "name": "天华新能",
+      "code": "300390",
+      "price": 65.47,
+      "change_pct": 7.68,
+      "amount_yi": 40.33,
+      "board_type": "创业板",
+      "concepts": "锂电池/固态电池/锂矿"
+    },
+    {
+      "name": "江波龙",
+      "code": "301308",
+      "price": 380.66,
+      "change_pct": 0.44,
+      "amount_yi": 39.71,
+      "board_type": "创业板",
+      "concepts": "小米概念/消费电子/数据中心"
+    },
+    {
+      "name": "长芯博创",
+      "code": "300548",
+      "price": 197.42,
+      "change_pct": -3.23,
+      "amount_yi": 39.68,
+      "board_type": "创业板",
+      "concepts": "5G概念/数据中心/芯片"
+    },
+    {
+      "name": "浪潮信息",
+      "code": "977",
+      "price": 76.35,
+      "change_pct": 1.69,
+      "amount_yi": 39.65,
+      "board_type": "主板",
+      "concepts": "水利建设/腾讯概念/百度概念"
+    },
+    {
+      "name": "歌尔股份",
+      "code": "2241",
+      "price": 23.4,
+      "change_pct": 6.27,
+      "amount_yi": 39.46,
+      "board_type": "主板",
+      "concepts": "物联网/创投概念/3D打印"
+    },
+    {
+      "name": "中船特气",
+      "code": "688146",
+      "price": 263.09,
+      "change_pct": 0.85,
+      "amount_yi": 38.86,
+      "board_type": "科创板",
+      "concepts": "固态电池/氟概念/工业气体"
+    },
+    {
+      "name": "长盈通",
+      "code": "688143",
+      "price": 158.8,
+      "change_pct": 6.22,
+      "amount_yi": 38.48,
+      "board_type": "科创板",
+      "concepts": "特高压/热管理/CPO概念"
+    },
+    {
+      "name": "蓝思科技",
+      "code": "300433",
+      "price": 37.19,
+      "change_pct": -2.08,
+      "amount_yi": 38.35,
+      "board_type": "创业板",
+      "concepts": "含H股/光伏/TOPCon"
+    },
+    {
+      "name": "中芯国际",
+      "code": "688981",
+      "price": 124.8,
+      "change_pct": -0.56,
+      "amount_yi": 38.31,
+      "board_type": "科创板",
+      "concepts": "上海自贸/含H股/汽车电子"
+    },
+    {
+      "name": "招商轮船",
+      "code": "601872",
+      "price": 19.78,
+      "change_pct": 7.15,
+      "amount_yi": 38.08,
+      "board_type": "主板",
+      "concepts": "上海自贸/航运概念/冷链物流"
+    },
+    {
+      "name": "旭光电子",
+      "code": "600353",
+      "price": 38.28,
+      "change_pct": 10.0,
+      "amount_yi": 37.83,
+      "board_type": "主板",
+      "concepts": "国防军工/5G概念/核电核能"
+    },
+    {
+      "name": "华工科技",
+      "code": "988",
+      "price": 106.78,
+      "change_pct": 2.5,
+      "amount_yi": 36.99,
+      "board_type": "主板",
+      "concepts": "国防军工/大飞机/5G概念"
+    },
+    {
+      "name": "哈药股份",
+      "code": "600664",
+      "price": 8.17,
+      "change_pct": -10.02,
+      "amount_yi": 36.8,
+      "board_type": "主板",
+      "concepts": "基因概念/维生素/仿制药"
+    },
+    {
+      "name": "远东股份",
+      "code": "600869",
+      "price": 16.92,
+      "change_pct": 1.93,
+      "amount_yi": 35.98,
+      "board_type": "主板",
+      "concepts": "国防军工/军民融合/高端装备"
+    },
+    {
+      "name": "长川科技",
+      "code": "300604",
+      "price": 279.42,
+      "change_pct": 1.33,
+      "amount_yi": 35.88,
+      "board_type": "创业板",
+      "concepts": "芯片/存储芯片"
+    },
+    {
+      "name": "晓程科技",
+      "code": "300139",
+      "price": 53.68,
+      "change_pct": 8.55,
+      "amount_yi": 35.58,
+      "board_type": "创业板",
+      "concepts": "一带一路/黄金概念/芯片"
+    },
+    {
+      "name": "XD长飞光",
+      "code": "601869",
+      "price": 363.6,
+      "change_pct": 1.65,
+      "amount_yi": 35.46,
+      "board_type": "主板",
+      "concepts": "含H股/5G概念/风电"
+    },
+    {
+      "name": "凯莱英",
+      "code": "2821",
+      "price": 168.1,
+      "change_pct": -7.84,
+      "amount_yi": 35.07,
+      "board_type": "主板",
+      "concepts": "含H股/创新药/CXO概念"
+    },
+    {
+      "name": "拓荆科技",
+      "code": "688072",
+      "price": 673.5,
+      "change_pct": 0.33,
+      "amount_yi": 34.55,
+      "board_type": "科创板",
+      "concepts": "高端装备/存储芯片/先进封装"
+    },
+    {
+      "name": "阳光电源",
+      "code": "300274",
+      "price": 113.08,
+      "change_pct": 1.97,
+      "amount_yi": 34.12,
+      "board_type": "创业板",
+      "concepts": "通达信88/光伏/风电"
+    },
+    {
+      "name": "君正股份",
+      "code": "300223",
+      "price": 138.48,
+      "change_pct": 0.13,
+      "amount_yi": 34.04,
+      "board_type": "创业板",
+      "concepts": "物联网/3D打印/小米概念"
+    },
+    {
+      "name": "盛达资源",
+      "code": "603",
+      "price": 36.61,
+      "change_pct": 10.01,
+      "amount_yi": 33.55,
+      "board_type": "主板",
+      "concepts": "黄金概念/镍金属"
+    },
+    {
+      "name": "江海股份",
+      "code": "2484",
+      "price": 64.33,
+      "change_pct": 7.27,
+      "amount_yi": 33.34,
+      "board_type": "主板",
+      "concepts": "5G概念/新能源车/智能机器"
+    },
+    {
+      "name": "厦门钨业",
+      "code": "600549",
+      "price": 55.58,
+      "change_pct": 4.3,
+      "amount_yi": 33.0,
+      "board_type": "主板",
+      "concepts": "海峡西岸/国防军工/稀缺资源"
+    },
+    {
+      "name": "赣锋锂业",
+      "code": "2460",
+      "price": 54.12,
+      "change_pct": 5.56,
+      "amount_yi": 32.92,
+      "board_type": "主板",
+      "concepts": "含H股/光伏/锂电池"
+    },
+    {
+      "name": "中金黄金",
+      "code": "600489",
+      "price": 27.18,
+      "change_pct": 3.07,
+      "amount_yi": 32.84,
+      "board_type": "主板",
+      "concepts": "稀缺资源/黄金概念"
+    },
+    {
+      "name": "洛阳钼业",
+      "code": "603993",
+      "price": 18.62,
+      "change_pct": 1.92,
+      "amount_yi": 32.55,
+      "board_type": "主板",
+      "concepts": "通达信88/含H股/稀缺资源"
+    },
+    {
+      "name": "炬光科技",
+      "code": "688167",
+      "price": 281.07,
+      "change_pct": -0.68,
+      "amount_yi": 32.06,
+      "board_type": "科创板",
+      "concepts": "3D打印/存储芯片/机器视觉"
+    },
+    {
+      "name": "华虹宏力",
+      "code": "688347",
+      "price": 233.22,
+      "change_pct": 0.23,
+      "amount_yi": 32.04,
+      "board_type": "科创板",
+      "concepts": "含H股/存储芯片"
+    },
+    {
+      "name": "昆仑万维",
+      "code": "300418",
+      "price": 43.82,
+      "change_pct": -2.73,
+      "amount_yi": 32.0,
+      "board_type": "创业板",
+      "concepts": "创投概念/阿里概念/华为算力"
+    },
+    {
+      "name": "天齐锂业",
+      "code": "2466",
+      "price": 48.38,
+      "change_pct": 5.11,
+      "amount_yi": 31.66,
+      "board_type": "主板",
+      "concepts": "含H股/锂电池/固态电池"
+    },
+    {
+      "name": "莲花控股",
+      "code": "600186",
+      "price": 11.62,
+      "change_pct": 5.44,
+      "amount_yi": 31.6,
+      "board_type": "主板",
+      "concepts": "新零售/人造肉/预制菜"
+    },
+    {
+      "name": "铜冠铜箔",
+      "code": "301217",
+      "price": 114.8,
+      "change_pct": 1.42,
+      "amount_yi": 31.15,
+      "board_type": "创业板",
+      "concepts": "5G概念/锂电池/固态电池"
+    },
+    {
+      "name": "光库科技",
+      "code": "300620",
+      "price": 305.03,
+      "change_pct": -1.91,
+      "amount_yi": 30.91,
+      "board_type": "创业板",
+      "concepts": "一带一路/粤港澳/5G概念"
+    },
+    {
+      "name": "长光华芯",
+      "code": "688048",
+      "price": 307.23,
+      "change_pct": 1.77,
+      "amount_yi": 30.77,
+      "board_type": "科创板",
+      "concepts": "汽车芯片/无人驾驶/三代半导"
+    },
+    {
+      "name": "香农芯创",
+      "code": "300475",
+      "price": 158.1,
+      "change_pct": 0.6,
+      "amount_yi": 30.54,
+      "board_type": "创业板",
+      "concepts": "阿里概念/腾讯概念/数据中心"
+    },
+    {
+      "name": "金风科技",
+      "code": "2202",
+      "price": 19.19,
+      "change_pct": -3.28,
+      "amount_yi": 30.43,
+      "board_type": "主板",
+      "concepts": "含H股/碳中和/风电"
+    },
+    {
+      "name": "誉衡药业",
+      "code": "2437",
+      "price": 4.35,
+      "change_pct": -8.03,
+      "amount_yi": 29.95,
+      "board_type": "主板",
+      "concepts": "基因概念/维生素/创新药"
+    },
+    {
+      "name": "天通股份",
+      "code": "600330",
+      "price": 27.27,
+      "change_pct": -2.22,
+      "amount_yi": 29.89,
+      "board_type": "主板",
+      "concepts": "国防军工/5G概念/创投概念"
+    }
+  ]
+}

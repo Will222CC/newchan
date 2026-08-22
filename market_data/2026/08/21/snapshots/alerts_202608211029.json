@@ -1,0 +1,37 @@
+{
+  "snapshot_time": "10:29",
+  "previous_snapshot_time": null,
+  "has_alerts": true,
+  "high_priority_count": 1,
+  "medium_priority_count": 1,
+  "low_priority_count": 0,
+  "high_priority": [
+    {
+      "level": "high_priority",
+      "category": "sector",
+      "type": "sector_concentration",
+      "message": "板块极端集中：其他板块涨停29只，占全部涨停56%",
+      "metric": "sector_其他_concentration",
+      "current_value": 55.769230769230774,
+      "previous_value": 0,
+      "change_pct": 55.769230769230774,
+      "threshold": 40,
+      "timestamp": "10:29"
+    }
+  ],
+  "medium_priority": [
+    {
+      "level": "medium_priority",
+      "category": "volume",
+      "type": "trillion_break",
+      "message": "成交额突破万亿：91308亿元",
+      "metric": "total_amount",
+      "current_value": 91308.10162999999,
+      "previous_value": 0,
+      "change_pct": 91308.10162999999,
+      "threshold": 10000,
+      "timestamp": "10:29"
+    }
+  ],
+  "low_priority": []
+}

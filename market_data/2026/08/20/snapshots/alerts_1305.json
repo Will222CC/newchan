@@ -1,0 +1,49 @@
+{
+  "snapshot_time": "13:05",
+  "previous_snapshot_time": null,
+  "has_alerts": true,
+  "high_priority_count": 1,
+  "medium_priority_count": 2,
+  "low_priority_count": 0,
+  "high_priority": [
+    {
+      "level": "high_priority",
+      "category": "stock",
+      "type": "limit_up_20cm_surge",
+      "message": "20cm涨停激增：22 只",
+      "metric": "limit_up_20cm_count",
+      "current_value": 22,
+      "previous_value": 0,
+      "change_pct": 22,
+      "threshold": 10,
+      "timestamp": "13:05"
+    }
+  ],
+  "medium_priority": [
+    {
+      "level": "medium_priority",
+      "category": "sector",
+      "type": "sector_concentration",
+      "message": "板块极端集中：其他板块涨停53只，占全部涨停42%",
+      "metric": "sector_其他_concentration",
+      "current_value": 41.732283464566926,
+      "previous_value": 0,
+      "change_pct": 41.732283464566926,
+      "threshold": 40,
+      "timestamp": "13:05"
+    },
+    {
+      "level": "medium_priority",
+      "category": "volume",
+      "type": "trillion_break",
+      "message": "成交额突破万亿：69733亿元",
+      "metric": "total_amount",
+      "current_value": 69732.629932,
+      "previous_value": 0,
+      "change_pct": 69732.629932,
+      "threshold": 10000,
+      "timestamp": "13:05"
+    }
+  ],
+  "low_priority": []
+}

@@ -1,0 +1,37 @@
+{
+  "snapshot_time": "13:45",
+  "previous_snapshot_time": null,
+  "has_alerts": true,
+  "high_priority_count": 1,
+  "medium_priority_count": 1,
+  "low_priority_count": 0,
+  "high_priority": [
+    {
+      "level": "high_priority",
+      "category": "stock",
+      "type": "limit_up_20cm_surge",
+      "message": "20cm涨停激增：21 只",
+      "metric": "limit_up_20cm_count",
+      "current_value": 21,
+      "previous_value": 0,
+      "change_pct": 21,
+      "threshold": 10,
+      "timestamp": "13:45"
+    }
+  ],
+  "medium_priority": [
+    {
+      "level": "medium_priority",
+      "category": "volume",
+      "type": "trillion_break",
+      "message": "成交额突破万亿：80126亿元",
+      "metric": "total_amount",
+      "current_value": 80126.392068,
+      "previous_value": 0,
+      "change_pct": 80126.392068,
+      "threshold": 10000,
+      "timestamp": "13:45"
+    }
+  ],
+  "low_priority": []
+}
